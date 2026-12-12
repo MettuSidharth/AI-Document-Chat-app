@@ -1,0 +1,9 @@
+fastapi>=0.115,<1
+uvicorn>=0.32,<1
+pypdf>=5,<8
+python-multipart>=0.0.20,<1
+numpy>=1.26,<3
+faiss-cpu>=1.9,<2
+scikit-learn>=1.5,<2
+streamlit>=1.42,<2
+requests>=2.32,<3
