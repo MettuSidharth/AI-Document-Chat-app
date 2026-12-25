@@ -1,0 +1,20 @@
+{
+ "source": "https://science.nasa.gov/wp-content/uploads/2024/03/45585_mars_2020_landing_press_kit.pdf",
+ "sha256": "ebf82bfe195b328c01a173ac27ca2c0f8e1589ad0af534fc674be14dfd4e52e2",
+ "description": "NASA Mars 2020 Perseverance landing press kit, January 2021, 72 pages. Hand-labelled factual passage questions with acceptable page numbers and deliberately absent questions. No document text redistributed.",
+ "cases": [
+  {"id":"N1","question":"What was the diameter of the Perseverance parachute in meters?","pages":[21,38],"answers":["21.5 meters"]},
+  {"id":"N2","question":"How many watts will the Perseverance power system produce at the start of the mission?","pages":[13,40],"answers":["110 watts"]},
+  {"id":"N3","question":"How much does Ingenuity weigh in kilograms?","pages":[50],"answers":["1.8 kilograms"]},
+  {"id":"N4","question":"How many chemical elements can PIXL detect?","pages":[58],"answers":["20 chemical elements"]},
+  {"id":"N5","question":"Who is the Mars 2020 Perseverance project manager at JPL?","pages":[65],"answers":["John McNamee"]},
+  {"id":"N6","question":"How many photos did Mariner 4 return?","pages":[69],"answers":["21 photos"]},
+  {"id":"N7","question":"How many microphones does the Perseverance rover have?","pages":[26,35],"answers":["two microphones"]},
+  {"id":"N8","question":"How many Earth days does a Mars year take?","pages":[14,15,16,25],"answers":["687 Earth days"]},
+  {"id":"N9","question":"What time EDT was the Mars 2020 launch?","pages":[14,16],"answers":["7:50 a.m. EDT"]},
+  {"id":"N10","question":"What percentage of Martian landing attempts had succeeded?","pages":[5],"answers":["about 50%","50%"]},
+  {"id":"N11","question":"What is the Wi-Fi password for the Perseverance rover?","pages":[],"answers":[]},
+  {"id":"N12","question":"What is the final 2026 cricket world championship score?","pages":[],"answers":[]},
+  {"id":"N13","question":"What was the actual total 2025 revenue from the Perseverance rover ticket sales?","pages":[],"answers":[]}
+ ]
+}

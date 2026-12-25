@@ -1,0 +1,49 @@
+{
+ "description":"Separate fictional documents and questions; fixed before revised algorithm evaluation. No public benchmark or real documents.",
+ "documents":[
+  {"id":"event","pages":[
+   "Volunteers for the Mountain Film Festival register at the east gate. Visitors enter through the west gate. Registration opens at 07:20.",
+   "The festival screening room seats 84 people. The outdoor theater seats 150 people. The accessible entrance is located beside the screening room.",
+   "The festival rehearsal begins at 18:10 on Thursday. The award ceremony begins at 20:30 on Saturday. Staff must arrive fifteen minutes early.",
+   "Festival ticket refunds require the original booking receipt. Refunds close on 8 August. Replacement tickets can be collected at the information desk.",
+   "The festival stores camera equipment in locker C17. Audio equipment is stored in locker B04. The festival does not provide parking permits."
+  ]},
+  {"id":"energy","pages":[
+   "The Elm campus solar installation has a rated capacity of 72 kilowatts. The Oak campus installation has a rated capacity of 54 kilowatts. Both installations use a monitoring gateway.",
+   "Elm campus meter readings are sampled every 15 minutes. Oak campus meter readings are sampled every 30 minutes. Raw readings are archived for two years.",
+   "The Elm campus inverter inspection is scheduled for 22 September. The Oak campus inspection is scheduled for 25 September. The technician must isolate the power supply before inspection.",
+   "The Elm campus replacement inverter cost is 48,000 rupees. The Oak campus replacement inverter cost is 39,000 rupees. These are fictional planning figures.",
+   "The Elm campus storage battery warranty lasts five years. Oak campus storage battery warranty lasts four years. Warranty does not cover improper handling."
+  ]},
+  {"id":"course","pages":[
+   "The Atlas robotics course requires Python programming experience. The Orion robotics course requires C programming experience. Atlas meets on Monday.",
+   "The Atlas course assignment submission deadline is 3 November. The Orion course assignment submission deadline is 10 November. Late work receives written feedback.",
+   "The Atlas course team project carries 35 percent of the grade. The Orion course team project carries 25 percent. Attendance is not graded.",
+   "The Atlas course practical exam duration is ninety minutes. The Orion course practical exam duration is sixty minutes. The practical exam requires an offline editor.",
+   "The Atlas course laboratory is in room E204. The Orion course laboratory is in room F108. The library contains reference manuals for both courses."
+  ]}
+ ],
+ "cases":[
+  {"id":"E1","doc":"event","question":"Where do Mountain Film Festival volunteers register?","page":1,"answer":"east gate"},
+  {"id":"E2","doc":"event","question":"How many people can the festival screening room seat?","page":2,"answer":"84"},
+  {"id":"E3","doc":"event","question":"When does the festival award ceremony begin?","page":3,"answer":"20:30"},
+  {"id":"E4","doc":"event","question":"What do festival ticket refunds require?","page":4,"answer":"original booking receipt"},
+  {"id":"E5","doc":"event","question":"Where is festival camera equipment stored?","page":5,"answer":"locker C17"},
+  {"id":"E6","doc":"event","question":"What is the Mountain Film Festival director's email address?","page":null,"answer":null},
+  {"id":"E7","doc":"event","question":"What are the festival ticket prices?","page":null,"answer":null},
+  {"id":"S1","doc":"energy","question":"What is the Elm campus solar installation capacity?","page":1,"answer":"72 kilowatts"},
+  {"id":"S2","doc":"energy","question":"How often are Oak campus meter readings sampled?","page":2,"answer":"30 minutes"},
+  {"id":"S3","doc":"energy","question":"When is the Elm campus inverter inspection scheduled?","page":3,"answer":"22 September"},
+  {"id":"S4","doc":"energy","question":"How much does the Oak replacement inverter cost?","page":4,"answer":"39,000 rupees"},
+  {"id":"S5","doc":"energy","question":"How long is the Elm storage battery warranty?","page":5,"answer":"five years"},
+  {"id":"S6","doc":"energy","question":"What was the Elm campus net profit last quarter?","page":null,"answer":null},
+  {"id":"S7","doc":"energy","question":"What is the festival screening room capacity?","page":null,"answer":null},
+  {"id":"C1","doc":"course","question":"What programming experience does the Atlas robotics course require?","page":1,"answer":"Python"},
+  {"id":"C2","doc":"course","question":"What is the Orion course assignment submission deadline?","page":2,"answer":"10 November"},
+  {"id":"C3","doc":"course","question":"What percentage of the grade is the Atlas team project?","page":3,"answer":"35 percent"},
+  {"id":"C4","doc":"course","question":"What is the Orion course practical exam duration?","page":4,"answer":"sixty minutes"},
+  {"id":"C5","doc":"course","question":"Where is the Atlas course laboratory located?","page":5,"answer":"room E204"},
+  {"id":"C6","doc":"course","question":"Who teaches the Atlas robotics course?","page":null,"answer":null},
+  {"id":"C7","doc":"course","question":"What is the Atlas course tuition fee?","page":null,"answer":null}
+ ]
+}
