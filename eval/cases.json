@@ -1,0 +1,59 @@
+{
+  "description": "Fictional teaching PDFs and hand-labelled questions, frozen before running model evaluation. Not real-world domain benchmark.",
+  "documents": [
+    {"id":"library", "pages":[
+      "The Willow library opens at 08:30 on weekdays. The River branch opens at 09:00. The Willow library has twelve study desks.",
+      "The Willow library membership fee is 240 rupees per year. The River branch membership fee is 120 rupees. Membership covers borrowing but excludes printing.",
+      "The Willow library return period is fourteen days. The River branch return period is seven days. The maximum number of borrowed books is four.",
+      "The Willow library archive room is closed on Friday. The museum archive is open on Friday. The library printer charges two rupees per page."
+    ]},
+    {"id":"workshop", "pages":[
+      "The Delta workshop has three diagnostic bays. The repair floor has five service bays. Bay A is reserved for inspections.",
+      "The Delta workshop inspection fee is 350 rupees. The Amber workshop inspection fee is 500 rupees. The price excludes replacement parts.",
+      "The Delta workshop technician shift starts at 07:45. The Amber technician shift starts at 09:15. Each shift includes a thirty-minute break.",
+      "The Delta workshop order deadline is 16 June. The Amber workshop order deadline is 20 June. All completed invoices are stored locally."
+    ]},
+    {"id":"research", "pages":[
+      "The Cedar glacier survey used a radar telescope. The Birch glacier survey used a thermal camera. Both instruments were mounted on tripods.",
+      "The Cedar glacier survey collected 180 readings. The Birch glacier survey collected 90 readings. The measurements were retained in a local archive.",
+      "The Cedar glacier survey accuracy threshold was 0.85. The Birch glacier survey accuracy threshold was 0.70. Thresholds were configured before evaluation.",
+      "The Cedar glacier survey started on 12 March. The Birch glacier survey started on 14 March. The project did not record snowfall."
+    ]},
+    {"id":"fleet", "pages":[
+      "The Nimbus shuttle has a battery capacity of 48 kilowatt-hours. The Cirrus shuttle has a battery capacity of 36 kilowatt-hours. Both vehicles have five seats.",
+      "The Nimbus shuttle charging duration is forty minutes. The Cirrus shuttle charging duration is sixty minutes. Charging occurs at the central depot.",
+      "The Nimbus shuttle daily route is 112 kilometers. The Cirrus shuttle daily route is 85 kilometers. The route includes two scheduled stops.",
+      "The Nimbus shuttle maintenance interval is six months. The Cirrus shuttle maintenance interval is three months. The depot closes at 21:00."
+    ]}
+  ],
+  "cases":[
+    {"id":"L1","doc":"library","question":"When does the Willow library open on weekdays?","page":1,"answer":"08:30"},
+    {"id":"L2","doc":"library","question":"What is the Willow library membership fee?","page":2,"answer":"240 rupees"},
+    {"id":"L3","doc":"library","question":"How long is the River branch return period?","page":3,"answer":"seven days"},
+    {"id":"L4","doc":"library","question":"Which day is the Willow library archive room closed?","page":4,"answer":"Friday"},
+    {"id":"L5","doc":"library","question":"How much is the annual subscription at Willow?","page":2,"answer":"240 rupees"},
+    {"id":"L6","doc":"library","question":"What is the Willow library Wi-Fi password?","page":null,"answer":null},
+    {"id":"L7","doc":"library","question":"What is the Nimbus shuttle battery capacity?","page":null,"answer":null},
+    {"id":"W1","doc":"workshop","question":"How many diagnostic bays does the Delta workshop have?","page":1,"answer":"three"},
+    {"id":"W2","doc":"workshop","question":"What is the Amber workshop inspection fee?","page":2,"answer":"500 rupees"},
+    {"id":"W3","doc":"workshop","question":"When does the Delta workshop technician shift start?","page":3,"answer":"07:45"},
+    {"id":"W4","doc":"workshop","question":"What is the Delta workshop order deadline?","page":4,"answer":"16 June"},
+    {"id":"W5","doc":"workshop","question":"When must the Delta workshop orders be submitted?","page":4,"answer":"16 June"},
+    {"id":"W6","doc":"workshop","question":"What is the Delta workshop owner phone number?","page":null,"answer":null},
+    {"id":"W7","doc":"workshop","question":"What is the annual revenue of the Delta workshop?","page":null,"answer":null},
+    {"id":"R1","doc":"research","question":"What instrument did the Cedar glacier survey use?","page":1,"answer":"radar telescope"},
+    {"id":"R2","doc":"research","question":"How many readings did the Cedar glacier survey collect?","page":2,"answer":"180 readings"},
+    {"id":"R3","doc":"research","question":"What was the Birch glacier survey accuracy threshold?","page":3,"answer":"0.70"},
+    {"id":"R4","doc":"research","question":"When did the Cedar glacier survey start?","page":4,"answer":"12 March"},
+    {"id":"R5","doc":"research","question":"How many observations were gathered by Cedar?","page":2,"answer":"180 readings"},
+    {"id":"R6","doc":"research","question":"Who funded the Cedar glacier survey?","page":null,"answer":null},
+    {"id":"R7","doc":"research","question":"How much snowfall did the Cedar glacier survey record?","page":null,"answer":null},
+    {"id":"F1","doc":"fleet","question":"What is the Nimbus shuttle battery capacity?","page":1,"answer":"48 kilowatt-hours"},
+    {"id":"F2","doc":"fleet","question":"What is the Cirrus shuttle charging duration?","page":2,"answer":"sixty minutes"},
+    {"id":"F3","doc":"fleet","question":"How far is the Nimbus shuttle daily route?","page":3,"answer":"112 kilometers"},
+    {"id":"F4","doc":"fleet","question":"What is the Nimbus shuttle maintenance interval?","page":4,"answer":"six months"},
+    {"id":"F5","doc":"fleet","question":"How frequently is Nimbus serviced?","page":4,"answer":"six months"},
+    {"id":"F6","doc":"fleet","question":"What is the Nimbus shuttle purchase price?","page":null,"answer":null},
+    {"id":"F7","doc":"fleet","question":"Who won the football match?","page":null,"answer":null}
+  ]
+}

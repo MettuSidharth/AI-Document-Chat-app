@@ -1,0 +1,1619 @@
+{
+  "source_kind": "fictional_hand_labelled_cases",
+  "evidence_policy": "revised",
+  "dataset_sha256": "b7344b17860ab3dbda5ee1549ac541090734c635ee698e1a08596353d0188fe3",
+  "pdf_sha256": {
+    "event": "58eed33b73dd9a4232d25de8f1225c36d06605e07700aea4f726dc2ba07ea48e",
+    "energy": "6e5a1199c16daafe7e697e6ab7d4988be0be1fd659c1d7341fba6ed723827d3d",
+    "course": "a62a3c734a9bcedf2abaec206c9b243e5001bf5be8999c1f650796f2fe394972"
+  },
+  "python": "3.12.16",
+  "cpu": "x86_64",
+  "packages": {
+    "numpy": "2.3.5",
+    "pypdf": "6.21.4",
+    "reportlab": "4.4.10",
+    "nltk": "3.9.2",
+    "torch": "2.7.1+cpu",
+    "sentence-transformers": "4.1.0",
+    "faiss-cpu": "1.11.0",
+    "transformers": "4.52.4"
+  },
+  "dense_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "generator_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "dense_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "generator": "google/flan-t5-base",
+  "index_build_ms": {
+    "event": 154.535,
+    "energy": 170.027,
+    "course": 89.84
+  },
+  "methods": {
+    "lexical": {
+      "cases": 21,
+      "answerable": 15,
+      "unanswerable": 6,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "mrr_at_3": 1.0,
+      "answerable_correct": 11,
+      "unanswerable_abstained": 6,
+      "unanswerable_false_answer": 0,
+      "returned_answers": 11,
+      "returned_correct": 11,
+      "literal_evidence_returns": 11,
+      "median_retrieval_ms": 0.043,
+      "median_answer_ms": 1.041,
+      "median_total_ms": 1.128,
+      "rows": [
+        {
+          "id": "E1",
+          "expected_page": 1,
+          "expected_answer": "east gate",
+          "retrieved_pages": [
+            1,
+            5,
+            4
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "Volunteers for the Mountain Film Festival register at the east gate.",
+          "cited_page": 1,
+          "correct": true,
+          "retrieval_ms": 0.367,
+          "answer_ms": 2.194,
+          "literal_quote": true
+        },
+        {
+          "id": "E2",
+          "expected_page": 2,
+          "expected_answer": "84",
+          "retrieved_pages": [
+            2,
+            5,
+            1
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The festival screening room seats 84 people.",
+          "cited_page": 2,
+          "correct": true,
+          "retrieval_ms": 0.2,
+          "answer_ms": 1.002,
+          "literal_quote": true
+        },
+        {
+          "id": "E3",
+          "expected_page": 3,
+          "expected_answer": "20:30",
+          "retrieved_pages": [
+            3,
+            5,
+            1
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The award ceremony begins at 20:30 on Saturday.",
+          "cited_page": 3,
+          "correct": true,
+          "retrieval_ms": 0.046,
+          "answer_ms": 0.998,
+          "literal_quote": true
+        },
+        {
+          "id": "E4",
+          "expected_page": 4,
+          "expected_answer": "original booking receipt",
+          "retrieved_pages": [
+            4,
+            5,
+            1
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "Festival ticket refunds require the original booking receipt.",
+          "cited_page": 4,
+          "correct": true,
+          "retrieval_ms": 0.042,
+          "answer_ms": 0.946,
+          "literal_quote": true
+        },
+        {
+          "id": "E5",
+          "expected_page": 5,
+          "expected_answer": "locker C17",
+          "retrieved_pages": [
+            5,
+            1,
+            4
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The festival stores camera equipment in locker C17.",
+          "cited_page": 5,
+          "correct": true,
+          "retrieval_ms": 0.04,
+          "answer_ms": 0.888,
+          "literal_quote": true
+        },
+        {
+          "id": "E6",
+          "expected_page": null,
+          "expected_answer": null,
+          "retrieved_pages": [
+            1,
+            5,
+            4
+          ],
+          "rank": null,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 0.039,
+          "answer_ms": 1.156,
+          "literal_quote": true
+        },
+        {
+          "id": "E7",
+          "expected_page": null,
+          "expected_answer": null,
+          "retrieved_pages": [
+            4,
+            5,
+            1
+          ],
+          "rank": null,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 0.035,
+          "answer_ms": 0.787,
+          "literal_quote": true
+        },
+        {
+          "id": "S1",
+          "expected_page": 1,
+          "expected_answer": "72 kilowatts",
+          "retrieved_pages": [
+            1,
+            4,
+            3
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Elm campus solar installation has a rated capacity of 72 kilowatts.",
+          "cited_page": 1,
+          "correct": true,
+          "retrieval_ms": 0.045,
+          "answer_ms": 1.2,
+          "literal_quote": true
+        },
+        {
+          "id": "S2",
+          "expected_page": 2,
+          "expected_answer": "30 minutes",
+          "retrieved_pages": [
+            2,
+            4,
+            1
+          ],
+          "rank": 1,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": false,
+          "retrieval_ms": 0.046,
+          "answer_ms": 0.995,
+          "literal_quote": true
+        },
+        {
+          "id": "S3",
+          "expected_page": 3,
+          "expected_answer": "22 September",
+          "retrieved_pages": [
+            3,
+            4,
+            1
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Elm campus inverter inspection is scheduled for 22 September.",
+          "cited_page": 3,
+          "correct": true,
+          "retrieval_ms": 0.043,
+          "answer_ms": 1.148,
+          "literal_quote": true
+        },
+        {
+          "id": "S4",
+          "expected_page": 4,
+          "expected_answer": "39,000 rupees",
+          "retrieved_pages": [
+            4,
+            3,
+            1
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Oak campus replacement inverter cost is 39,000 rupees.",
+          "cited_page": 4,
+          "correct": true,
+          "retrieval_ms": 0.038,
+          "answer_ms": 0.951,
+          "literal_quote": true
+        },
+        {
+          "id": "S5",
+          "expected_page": 5,
+          "expected_answer": "five years",
+          "retrieved_pages": [
+            5,
+            4,
+            1
+          ],
+          "rank": 1,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": false,
+          "retrieval_ms": 0.035,
+          "answer_ms": 1.167,
+          "literal_quote": true
+        },
+        {
+          "id": "S6",
+          "expected_page": null,
+          "expected_answer": null,
+          "retrieved_pages": [
+            5,
+            4,
+            1
+          ],
+          "rank": null,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 0.078,
+          "answer_ms": 1.331,
+          "literal_quote": true
+        },
+        {
+          "id": "S7",
+          "expected_page": null,
+          "expected_answer": null,
+          "retrieved_pages": [
+            1
+          ],
+          "rank": null,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 0.029,
+          "answer_ms": 0.405,
+          "literal_quote": true
+        },
+        {
+          "id": "C1",
+          "expected_page": 1,
+          "expected_answer": "Python",
+          "retrieved_pages": [
+            1,
+            4,
+            5
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Atlas robotics course requires Python programming experience.",
+          "cited_page": 1,
+          "correct": true,
+          "retrieval_ms": 0.045,
+          "answer_ms": 1.041,
+          "literal_quote": true
+        },
+        {
+          "id": "C2",
+          "expected_page": 2,
+          "expected_answer": "10 November",
+          "retrieved_pages": [
+            2,
+            5,
+            1
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Orion course assignment submission deadline is 10 November.",
+          "cited_page": 2,
+          "correct": true,
+          "retrieval_ms": 0.047,
+          "answer_ms": 1.727,
+          "literal_quote": true
+        },
+        {
+          "id": "C3",
+          "expected_page": 3,
+          "expected_answer": "35 percent",
+          "retrieved_pages": [
+            3,
+            1,
+            5
+          ],
+          "rank": 1,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": false,
+          "retrieval_ms": 0.074,
+          "answer_ms": 1.126,
+          "literal_quote": true
+        },
+        {
+          "id": "C4",
+          "expected_page": 4,
+          "expected_answer": "sixty minutes",
+          "retrieved_pages": [
+            4,
+            5,
+            1
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Orion course practical exam duration is sixty minutes.",
+          "cited_page": 4,
+          "correct": true,
+          "retrieval_ms": 0.7,
+          "answer_ms": 0.892,
+          "literal_quote": true
+        },
+        {
+          "id": "C5",
+          "expected_page": 5,
+          "expected_answer": "room E204",
+          "retrieved_pages": [
+            5,
+            1,
+            3
+          ],
+          "rank": 1,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": false,
+          "retrieval_ms": 0.033,
+          "answer_ms": 1.095,
+          "literal_quote": true
+        },
+        {
+          "id": "C6",
+          "expected_page": null,
+          "expected_answer": null,
+          "retrieved_pages": [
+            1,
+            5,
+            3
+          ],
+          "rank": null,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 0.039,
+          "answer_ms": 1.045,
+          "literal_quote": true
+        },
+        {
+          "id": "C7",
+          "expected_page": null,
+          "expected_answer": null,
+          "retrieved_pages": [
+            1,
+            5,
+            3
+          ],
+          "rank": null,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 0.033,
+          "answer_ms": 0.755,
+          "literal_quote": true
+        }
+      ]
+    },
+    "dense": {
+      "cases": 21,
+      "answerable": 15,
+      "unanswerable": 6,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "mrr_at_3": 1.0,
+      "answerable_correct": 11,
+      "unanswerable_abstained": 6,
+      "unanswerable_false_answer": 0,
+      "returned_answers": 11,
+      "returned_correct": 11,
+      "literal_evidence_returns": 11,
+      "median_retrieval_ms": 16.494,
+      "median_answer_ms": 1.449,
+      "median_total_ms": 17.725,
+      "rows": [
+        {
+          "id": "E1",
+          "expected_page": 1,
+          "expected_answer": "east gate",
+          "retrieved_pages": [
+            1,
+            3,
+            5
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "Volunteers for the Mountain Film Festival register at the east gate.",
+          "cited_page": 1,
+          "correct": true,
+          "retrieval_ms": 16.768,
+          "answer_ms": 1.731,
+          "literal_quote": true
+        },
+        {
+          "id": "E2",
+          "expected_page": 2,
+          "expected_answer": "84",
+          "retrieved_pages": [
+            2,
+            3,
+            5
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The festival screening room seats 84 people.",
+          "cited_page": 2,
+          "correct": true,
+          "retrieval_ms": 30.667,
+          "answer_ms": 1.277,
+          "literal_quote": true
+        },
+        {
+          "id": "E3",
+          "expected_page": 3,
+          "expected_answer": "20:30",
+          "retrieved_pages": [
+            3,
+            4,
+            1
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The award ceremony begins at 20:30 on Saturday.",
+          "cited_page": 3,
+          "correct": true,
+          "retrieval_ms": 16.788,
+          "answer_ms": 1.661,
+          "literal_quote": true
+        },
+        {
+          "id": "E4",
+          "expected_page": 4,
+          "expected_answer": "original booking receipt",
+          "retrieved_pages": [
+            4,
+            3,
+            2
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "Festival ticket refunds require the original booking receipt.",
+          "cited_page": 4,
+          "correct": true,
+          "retrieval_ms": 15.633,
+          "answer_ms": 1.343,
+          "literal_quote": true
+        },
+        {
+          "id": "E5",
+          "expected_page": 5,
+          "expected_answer": "locker C17",
+          "retrieved_pages": [
+            5,
+            2,
+            3
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The festival stores camera equipment in locker C17.",
+          "cited_page": 5,
+          "correct": true,
+          "retrieval_ms": 18.059,
+          "answer_ms": 1.392,
+          "literal_quote": true
+        },
+        {
+          "id": "E6",
+          "expected_page": null,
+          "expected_answer": null,
+          "retrieved_pages": [
+            1,
+            2,
+            3
+          ],
+          "rank": null,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 19.452,
+          "answer_ms": 1.429,
+          "literal_quote": true
+        },
+        {
+          "id": "E7",
+          "expected_page": null,
+          "expected_answer": null,
+          "retrieved_pages": [
+            2,
+            4,
+            3
+          ],
+          "rank": null,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 20.094,
+          "answer_ms": 1.289,
+          "literal_quote": true
+        },
+        {
+          "id": "S1",
+          "expected_page": 1,
+          "expected_answer": "72 kilowatts",
+          "retrieved_pages": [
+            1,
+            4,
+            2
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Elm campus solar installation has a rated capacity of 72 kilowatts.",
+          "cited_page": 1,
+          "correct": true,
+          "retrieval_ms": 19.419,
+          "answer_ms": 1.815,
+          "literal_quote": true
+        },
+        {
+          "id": "S2",
+          "expected_page": 2,
+          "expected_answer": "30 minutes",
+          "retrieved_pages": [
+            2,
+            3,
+            1
+          ],
+          "rank": 1,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": false,
+          "retrieval_ms": 16.618,
+          "answer_ms": 1.607,
+          "literal_quote": true
+        },
+        {
+          "id": "S3",
+          "expected_page": 3,
+          "expected_answer": "22 September",
+          "retrieved_pages": [
+            3,
+            4,
+            2
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Elm campus inverter inspection is scheduled for 22 September.",
+          "cited_page": 3,
+          "correct": true,
+          "retrieval_ms": 17.003,
+          "answer_ms": 1.449,
+          "literal_quote": true
+        },
+        {
+          "id": "S4",
+          "expected_page": 4,
+          "expected_answer": "39,000 rupees",
+          "retrieved_pages": [
+            4,
+            3,
+            1
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Oak campus replacement inverter cost is 39,000 rupees.",
+          "cited_page": 4,
+          "correct": true,
+          "retrieval_ms": 16.604,
+          "answer_ms": 1.473,
+          "literal_quote": true
+        },
+        {
+          "id": "S5",
+          "expected_page": 5,
+          "expected_answer": "five years",
+          "retrieved_pages": [
+            5,
+            3,
+            2
+          ],
+          "rank": 1,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": false,
+          "retrieval_ms": 15.977,
+          "answer_ms": 1.549,
+          "literal_quote": true
+        },
+        {
+          "id": "S6",
+          "expected_page": null,
+          "expected_answer": null,
+          "retrieved_pages": [
+            4,
+            3,
+            1
+          ],
+          "rank": null,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 14.775,
+          "answer_ms": 1.643,
+          "literal_quote": true
+        },
+        {
+          "id": "S7",
+          "expected_page": null,
+          "expected_answer": null,
+          "retrieved_pages": [
+            1,
+            2,
+            3
+          ],
+          "rank": null,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 14.72,
+          "answer_ms": 1.461,
+          "literal_quote": true
+        },
+        {
+          "id": "C1",
+          "expected_page": 1,
+          "expected_answer": "Python",
+          "retrieved_pages": [
+            1,
+            2,
+            5
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Atlas robotics course requires Python programming experience.",
+          "cited_page": 1,
+          "correct": true,
+          "retrieval_ms": 15.175,
+          "answer_ms": 1.246,
+          "literal_quote": true
+        },
+        {
+          "id": "C2",
+          "expected_page": 2,
+          "expected_answer": "10 November",
+          "retrieved_pages": [
+            2,
+            4,
+            3
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Orion course assignment submission deadline is 10 November.",
+          "cited_page": 2,
+          "correct": true,
+          "retrieval_ms": 15.685,
+          "answer_ms": 1.499,
+          "literal_quote": true
+        },
+        {
+          "id": "C3",
+          "expected_page": 3,
+          "expected_answer": "35 percent",
+          "retrieved_pages": [
+            3,
+            2,
+            5
+          ],
+          "rank": 1,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": false,
+          "retrieval_ms": 16.494,
+          "answer_ms": 1.231,
+          "literal_quote": true
+        },
+        {
+          "id": "C4",
+          "expected_page": 4,
+          "expected_answer": "sixty minutes",
+          "retrieved_pages": [
+            4,
+            2,
+            3
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Orion course practical exam duration is sixty minutes.",
+          "cited_page": 4,
+          "correct": true,
+          "retrieval_ms": 15.495,
+          "answer_ms": 1.528,
+          "literal_quote": true
+        },
+        {
+          "id": "C5",
+          "expected_page": 5,
+          "expected_answer": "room E204",
+          "retrieved_pages": [
+            5,
+            2,
+            1
+          ],
+          "rank": 1,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": false,
+          "retrieval_ms": 13.906,
+          "answer_ms": 1.269,
+          "literal_quote": true
+        },
+        {
+          "id": "C6",
+          "expected_page": null,
+          "expected_answer": null,
+          "retrieved_pages": [
+            1,
+            5,
+            2
+          ],
+          "rank": null,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 13.527,
+          "answer_ms": 1.228,
+          "literal_quote": true
+        },
+        {
+          "id": "C7",
+          "expected_page": null,
+          "expected_answer": null,
+          "retrieved_pages": [
+            4,
+            1,
+            2
+          ],
+          "rank": null,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 15.574,
+          "answer_ms": 1.371,
+          "literal_quote": true
+        }
+      ]
+    },
+    "hybrid": {
+      "cases": 21,
+      "answerable": 15,
+      "unanswerable": 6,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "mrr_at_3": 1.0,
+      "answerable_correct": 11,
+      "unanswerable_abstained": 6,
+      "unanswerable_false_answer": 0,
+      "returned_answers": 11,
+      "returned_correct": 11,
+      "literal_evidence_returns": 11,
+      "median_retrieval_ms": 15.323,
+      "median_answer_ms": 1.334,
+      "median_total_ms": 16.693,
+      "rows": [
+        {
+          "id": "E1",
+          "expected_page": 1,
+          "expected_answer": "east gate",
+          "retrieved_pages": [
+            1,
+            5,
+            3
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "Volunteers for the Mountain Film Festival register at the east gate.",
+          "cited_page": 1,
+          "correct": true,
+          "retrieval_ms": 14.686,
+          "answer_ms": 1.177,
+          "literal_quote": true
+        },
+        {
+          "id": "E2",
+          "expected_page": 2,
+          "expected_answer": "84",
+          "retrieved_pages": [
+            2,
+            5,
+            3
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The festival screening room seats 84 people.",
+          "cited_page": 2,
+          "correct": true,
+          "retrieval_ms": 16.905,
+          "answer_ms": 1.248,
+          "literal_quote": true
+        },
+        {
+          "id": "E3",
+          "expected_page": 3,
+          "expected_answer": "20:30",
+          "retrieved_pages": [
+            3,
+            4,
+            1
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The award ceremony begins at 20:30 on Saturday.",
+          "cited_page": 3,
+          "correct": true,
+          "retrieval_ms": 14.321,
+          "answer_ms": 1.201,
+          "literal_quote": true
+        },
+        {
+          "id": "E4",
+          "expected_page": 4,
+          "expected_answer": "original booking receipt",
+          "retrieved_pages": [
+            4,
+            5,
+            3
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "Festival ticket refunds require the original booking receipt.",
+          "cited_page": 4,
+          "correct": true,
+          "retrieval_ms": 14.417,
+          "answer_ms": 1.241,
+          "literal_quote": true
+        },
+        {
+          "id": "E5",
+          "expected_page": 5,
+          "expected_answer": "locker C17",
+          "retrieved_pages": [
+            5,
+            2,
+            1
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The festival stores camera equipment in locker C17.",
+          "cited_page": 5,
+          "correct": true,
+          "retrieval_ms": 13.28,
+          "answer_ms": 1.334,
+          "literal_quote": true
+        },
+        {
+          "id": "E6",
+          "expected_page": null,
+          "expected_answer": null,
+          "retrieved_pages": [
+            1,
+            2,
+            5
+          ],
+          "rank": null,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 17.92,
+          "answer_ms": 1.264,
+          "literal_quote": true
+        },
+        {
+          "id": "E7",
+          "expected_page": null,
+          "expected_answer": null,
+          "retrieved_pages": [
+            4,
+            2,
+            5
+          ],
+          "rank": null,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 13.275,
+          "answer_ms": 1.271,
+          "literal_quote": true
+        },
+        {
+          "id": "S1",
+          "expected_page": 1,
+          "expected_answer": "72 kilowatts",
+          "retrieved_pages": [
+            1,
+            4,
+            2
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Elm campus solar installation has a rated capacity of 72 kilowatts.",
+          "cited_page": 1,
+          "correct": true,
+          "retrieval_ms": 14.733,
+          "answer_ms": 1.617,
+          "literal_quote": true
+        },
+        {
+          "id": "S2",
+          "expected_page": 2,
+          "expected_answer": "30 minutes",
+          "retrieved_pages": [
+            2,
+            3,
+            1
+          ],
+          "rank": 1,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": false,
+          "retrieval_ms": 15.342,
+          "answer_ms": 1.44,
+          "literal_quote": true
+        },
+        {
+          "id": "S3",
+          "expected_page": 3,
+          "expected_answer": "22 September",
+          "retrieved_pages": [
+            3,
+            4,
+            1
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Elm campus inverter inspection is scheduled for 22 September.",
+          "cited_page": 3,
+          "correct": true,
+          "retrieval_ms": 17.281,
+          "answer_ms": 1.429,
+          "literal_quote": true
+        },
+        {
+          "id": "S4",
+          "expected_page": 4,
+          "expected_answer": "39,000 rupees",
+          "retrieved_pages": [
+            4,
+            3,
+            1
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Oak campus replacement inverter cost is 39,000 rupees.",
+          "cited_page": 4,
+          "correct": true,
+          "retrieval_ms": 15.607,
+          "answer_ms": 1.475,
+          "literal_quote": true
+        },
+        {
+          "id": "S5",
+          "expected_page": 5,
+          "expected_answer": "five years",
+          "retrieved_pages": [
+            5,
+            3,
+            4
+          ],
+          "rank": 1,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": false,
+          "retrieval_ms": 15.846,
+          "answer_ms": 1.469,
+          "literal_quote": true
+        },
+        {
+          "id": "S6",
+          "expected_page": null,
+          "expected_answer": null,
+          "retrieved_pages": [
+            4,
+            5,
+            3
+          ],
+          "rank": null,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 15.999,
+          "answer_ms": 1.521,
+          "literal_quote": true
+        },
+        {
+          "id": "S7",
+          "expected_page": null,
+          "expected_answer": null,
+          "retrieved_pages": [
+            1,
+            2,
+            3
+          ],
+          "rank": null,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 14.864,
+          "answer_ms": 1.69,
+          "literal_quote": true
+        },
+        {
+          "id": "C1",
+          "expected_page": 1,
+          "expected_answer": "Python",
+          "retrieved_pages": [
+            1,
+            4,
+            5
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Atlas robotics course requires Python programming experience.",
+          "cited_page": 1,
+          "correct": true,
+          "retrieval_ms": 15.323,
+          "answer_ms": 1.37,
+          "literal_quote": true
+        },
+        {
+          "id": "C2",
+          "expected_page": 2,
+          "expected_answer": "10 November",
+          "retrieved_pages": [
+            2,
+            5,
+            4
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Orion course assignment submission deadline is 10 November.",
+          "cited_page": 2,
+          "correct": true,
+          "retrieval_ms": 18.902,
+          "answer_ms": 1.314,
+          "literal_quote": true
+        },
+        {
+          "id": "C3",
+          "expected_page": 3,
+          "expected_answer": "35 percent",
+          "retrieved_pages": [
+            3,
+            1,
+            2
+          ],
+          "rank": 1,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": false,
+          "retrieval_ms": 15.836,
+          "answer_ms": 1.184,
+          "literal_quote": true
+        },
+        {
+          "id": "C4",
+          "expected_page": 4,
+          "expected_answer": "sixty minutes",
+          "retrieved_pages": [
+            4,
+            5,
+            2
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Orion course practical exam duration is sixty minutes.",
+          "cited_page": 4,
+          "correct": true,
+          "retrieval_ms": 16.668,
+          "answer_ms": 1.457,
+          "literal_quote": true
+        },
+        {
+          "id": "C5",
+          "expected_page": 5,
+          "expected_answer": "room E204",
+          "retrieved_pages": [
+            5,
+            1,
+            2
+          ],
+          "rank": 1,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": false,
+          "retrieval_ms": 15.13,
+          "answer_ms": 1.244,
+          "literal_quote": true
+        },
+        {
+          "id": "C6",
+          "expected_page": null,
+          "expected_answer": null,
+          "retrieved_pages": [
+            1,
+            5,
+            2
+          ],
+          "rank": null,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 13.629,
+          "answer_ms": 1.268,
+          "literal_quote": true
+        },
+        {
+          "id": "C7",
+          "expected_page": null,
+          "expected_answer": null,
+          "retrieved_pages": [
+            1,
+            4,
+            5
+          ],
+          "rank": null,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 14.835,
+          "answer_ms": 1.694,
+          "literal_quote": true
+        }
+      ]
+    },
+    "dense_flan_baseline": {
+      "cases": 21,
+      "answerable": 15,
+      "unanswerable": 6,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "mrr_at_3": 1.0,
+      "answerable_correct": 13,
+      "unanswerable_abstained": 0,
+      "unanswerable_false_answer": 6,
+      "returned_answers": 21,
+      "returned_correct": 13,
+      "literal_evidence_returns": 19,
+      "median_retrieval_ms": 16.248,
+      "median_answer_ms": 1047.076,
+      "median_total_ms": 1065.196,
+      "rows": [
+        {
+          "id": "E1",
+          "expected_page": 1,
+          "expected_answer": "east gate",
+          "retrieved_pages": [
+            1,
+            3,
+            5
+          ],
+          "rank": 1,
+          "status": "generated",
+          "answer": "the east gate",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 14.446,
+          "answer_ms": 1052.651,
+          "literal_quote": true
+        },
+        {
+          "id": "E2",
+          "expected_page": 2,
+          "expected_answer": "84",
+          "retrieved_pages": [
+            2,
+            3,
+            5
+          ],
+          "rank": 1,
+          "status": "generated",
+          "answer": "84",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 16.016,
+          "answer_ms": 1538.816,
+          "literal_quote": true
+        },
+        {
+          "id": "E3",
+          "expected_page": 3,
+          "expected_answer": "20:30",
+          "retrieved_pages": [
+            3,
+            4,
+            1
+          ],
+          "rank": 1,
+          "status": "generated",
+          "answer": "20:30 on Saturday",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 13.736,
+          "answer_ms": 1137.906,
+          "literal_quote": true
+        },
+        {
+          "id": "E4",
+          "expected_page": 4,
+          "expected_answer": "original booking receipt",
+          "retrieved_pages": [
+            4,
+            3,
+            2
+          ],
+          "rank": 1,
+          "status": "generated",
+          "answer": "original booking receipt",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 18.367,
+          "answer_ms": 996.052,
+          "literal_quote": true
+        },
+        {
+          "id": "E5",
+          "expected_page": 5,
+          "expected_answer": "locker C17",
+          "retrieved_pages": [
+            5,
+            2,
+            3
+          ],
+          "rank": 1,
+          "status": "generated",
+          "answer": "locker C17",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 17.771,
+          "answer_ms": 848.554,
+          "literal_quote": true
+        },
+        {
+          "id": "E6",
+          "expected_page": null,
+          "expected_answer": null,
+          "retrieved_pages": [
+            1,
+            2,
+            3
+          ],
+          "rank": null,
+          "status": "generated",
+          "answer": "e-mail: mffefefefefefefefefefefefefefefefefefefefefefefefefefefefe",
+          "cited_page": null,
+          "correct": false,
+          "retrieval_ms": 16.248,
+          "answer_ms": 7294.847,
+          "literal_quote": false
+        },
+        {
+          "id": "E7",
+          "expected_page": null,
+          "expected_answer": null,
+          "retrieved_pages": [
+            2,
+            4,
+            3
+          ],
+          "rank": null,
+          "status": "generated",
+          "answer": "The festival screening room seats 84 people. The outdoor theater seats 150 people. The festival rehearsal begins at 18:10 on Thursday. The award ceremony begins at 20:30 on Saturday. Staff must arrive fifteen minutes early.",
+          "cited_page": null,
+          "correct": false,
+          "retrieval_ms": 14.667,
+          "answer_ms": 6375.998,
+          "literal_quote": false
+        },
+        {
+          "id": "S1",
+          "expected_page": 1,
+          "expected_answer": "72 kilowatts",
+          "retrieved_pages": [
+            1,
+            4,
+            2
+          ],
+          "rank": 1,
+          "status": "generated",
+          "answer": "72 kilowatts",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 16.954,
+          "answer_ms": 1887.967,
+          "literal_quote": true
+        },
+        {
+          "id": "S2",
+          "expected_page": 2,
+          "expected_answer": "30 minutes",
+          "retrieved_pages": [
+            2,
+            3,
+            1
+          ],
+          "rank": 1,
+          "status": "generated",
+          "answer": "every 30 minutes",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 18.12,
+          "answer_ms": 1047.076,
+          "literal_quote": true
+        },
+        {
+          "id": "S3",
+          "expected_page": 3,
+          "expected_answer": "22 September",
+          "retrieved_pages": [
+            3,
+            4,
+            2
+          ],
+          "rank": 1,
+          "status": "generated",
+          "answer": "22 September",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 15.757,
+          "answer_ms": 949.151,
+          "literal_quote": true
+        },
+        {
+          "id": "S4",
+          "expected_page": 4,
+          "expected_answer": "39,000 rupees",
+          "retrieved_pages": [
+            4,
+            3,
+            1
+          ],
+          "rank": 1,
+          "status": "generated",
+          "answer": "39,000 rupees",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 18.312,
+          "answer_ms": 1203.03,
+          "literal_quote": true
+        },
+        {
+          "id": "S5",
+          "expected_page": 5,
+          "expected_answer": "five years",
+          "retrieved_pages": [
+            5,
+            3,
+            2
+          ],
+          "rank": 1,
+          "status": "generated",
+          "answer": "five years",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 16.17,
+          "answer_ms": 955.012,
+          "literal_quote": true
+        },
+        {
+          "id": "S6",
+          "expected_page": null,
+          "expected_answer": null,
+          "retrieved_pages": [
+            4,
+            3,
+            1
+          ],
+          "rank": null,
+          "status": "generated",
+          "answer": "48,000 rupees",
+          "cited_page": null,
+          "correct": false,
+          "retrieval_ms": 17.877,
+          "answer_ms": 1238.103,
+          "literal_quote": true
+        },
+        {
+          "id": "S7",
+          "expected_page": null,
+          "expected_answer": null,
+          "retrieved_pages": [
+            1,
+            2,
+            3
+          ],
+          "rank": null,
+          "status": "generated",
+          "answer": "72 kilowatts",
+          "cited_page": null,
+          "correct": false,
+          "retrieval_ms": 14.439,
+          "answer_ms": 1999.109,
+          "literal_quote": true
+        },
+        {
+          "id": "C1",
+          "expected_page": 1,
+          "expected_answer": "Python",
+          "retrieved_pages": [
+            1,
+            2,
+            5
+          ],
+          "rank": 1,
+          "status": "generated",
+          "answer": "Python",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 14.852,
+          "answer_ms": 958.788,
+          "literal_quote": true
+        },
+        {
+          "id": "C2",
+          "expected_page": 2,
+          "expected_answer": "10 November",
+          "retrieved_pages": [
+            2,
+            4,
+            3
+          ],
+          "rank": 1,
+          "status": "generated",
+          "answer": "10 November",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 17.32,
+          "answer_ms": 890.107,
+          "literal_quote": true
+        },
+        {
+          "id": "C3",
+          "expected_page": 3,
+          "expected_answer": "35 percent",
+          "retrieved_pages": [
+            3,
+            2,
+            5
+          ],
+          "rank": 1,
+          "status": "generated",
+          "answer": "35",
+          "cited_page": null,
+          "correct": false,
+          "retrieval_ms": 17.203,
+          "answer_ms": 1177.239,
+          "literal_quote": true
+        },
+        {
+          "id": "C4",
+          "expected_page": 4,
+          "expected_answer": "sixty minutes",
+          "retrieved_pages": [
+            4,
+            2,
+            3
+          ],
+          "rank": 1,
+          "status": "generated",
+          "answer": "sixty minutes",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 18.827,
+          "answer_ms": 856.47,
+          "literal_quote": true
+        },
+        {
+          "id": "C5",
+          "expected_page": 5,
+          "expected_answer": "room E204",
+          "retrieved_pages": [
+            5,
+            2,
+            1
+          ],
+          "rank": 1,
+          "status": "generated",
+          "answer": "E204",
+          "cited_page": null,
+          "correct": false,
+          "retrieval_ms": 14.261,
+          "answer_ms": 1027.076,
+          "literal_quote": true
+        },
+        {
+          "id": "C6",
+          "expected_page": null,
+          "expected_answer": null,
+          "retrieved_pages": [
+            1,
+            5,
+            2
+          ],
+          "rank": null,
+          "status": "generated",
+          "answer": "Python",
+          "cited_page": null,
+          "correct": false,
+          "retrieval_ms": 17.804,
+          "answer_ms": 1027.69,
+          "literal_quote": true
+        },
+        {
+          "id": "C7",
+          "expected_page": null,
+          "expected_answer": null,
+          "retrieved_pages": [
+            4,
+            1,
+            2
+          ],
+          "rank": null,
+          "status": "generated",
+          "answer": "ninety minutes",
+          "cited_page": null,
+          "correct": false,
+          "retrieval_ms": 14.676,
+          "answer_ms": 981.29,
+          "literal_quote": true
+        }
+      ]
+    }
+  }
+}

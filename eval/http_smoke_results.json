@@ -1,0 +1,14 @@
+{
+  "mode": "hybrid",
+  "home": 200,
+  "upload_1_ms_including_model_start": 12369.354,
+  "upload_2_ms_warm": 35.136,
+  "same_filename_isolated": true,
+  "citation_page": 2,
+  "unanswerable_abstained": true,
+  "deleted_document_404": true,
+  "answer_backend_latency_ms": [
+    548.677,
+    42.971
+  ]
+}

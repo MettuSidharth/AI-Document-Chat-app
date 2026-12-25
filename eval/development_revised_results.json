@@ -1,0 +1,1596 @@
+{
+  "source_kind": "fictional_hand_labelled_cases",
+  "evidence_policy": "revised",
+  "dataset_sha256": "e011f883c4ec4d89701c354f911346b1d4259392b436609cf02cf933a62c843e",
+  "pdf_sha256": {
+    "library": "fc8e2b93f38f4312cd22ad7024fede56d761e687fd151fb667a6e56f4ba5cc13",
+    "workshop": "67a3eab929af258e56508653dcfb4ef6755477ff1d915a660cb028f41da094f7",
+    "research": "71d9950ba34955994d0fe7b582a8b588cf0fea65fc26c3b86bef7eff7e16a609",
+    "fleet": "ff958c8e32ec66878980f7bd68e3f19b6ee87f07714805e358a6d2e9831f3a6f"
+  },
+  "python": "3.12.16",
+  "cpu": "x86_64",
+  "packages": {
+    "numpy": "2.3.5",
+    "pypdf": "6.21.4",
+    "reportlab": "4.4.10",
+    "nltk": "3.9.2",
+    "torch": "2.7.1+cpu",
+    "sentence-transformers": "4.1.0",
+    "faiss-cpu": "1.11.0",
+    "transformers": "4.52.4"
+  },
+  "dense_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "generator_revision": null,
+  "dense_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "generator": null,
+  "index_build_ms": {
+    "library": 115.876,
+    "workshop": 61.934,
+    "research": 78.108,
+    "fleet": 83.581
+  },
+  "methods": {
+    "lexical": {
+      "cases": 28,
+      "answerable": 20,
+      "unanswerable": 8,
+      "recall_at_1": 0.8,
+      "recall_at_3": 0.95,
+      "mrr_at_3": 0.8666666666666666,
+      "answerable_correct": 14,
+      "unanswerable_abstained": 8,
+      "unanswerable_false_answer": 0,
+      "returned_answers": 14,
+      "returned_correct": 14,
+      "literal_evidence_returns": 14,
+      "median_retrieval_ms": 0.03,
+      "median_answer_ms": 0.809,
+      "median_total_ms": 0.838,
+      "rows": [
+        {
+          "id": "L1",
+          "expected_page": 1,
+          "expected_answer": "08:30",
+          "retrieved_pages": [
+            1,
+            4,
+            3
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Willow library opens at 08:30 on weekdays.",
+          "cited_page": 1,
+          "correct": true,
+          "retrieval_ms": 0.099,
+          "answer_ms": 1.331,
+          "literal_quote": true
+        },
+        {
+          "id": "L2",
+          "expected_page": 2,
+          "expected_answer": "240 rupees",
+          "retrieved_pages": [
+            2,
+            1,
+            4
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Willow library membership fee is 240 rupees per year.",
+          "cited_page": 2,
+          "correct": true,
+          "retrieval_ms": 0.039,
+          "answer_ms": 0.863,
+          "literal_quote": true
+        },
+        {
+          "id": "L3",
+          "expected_page": 3,
+          "expected_answer": "seven days",
+          "retrieved_pages": [
+            3,
+            1,
+            2
+          ],
+          "rank": 1,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": false,
+          "retrieval_ms": 0.032,
+          "answer_ms": 1.478,
+          "literal_quote": true
+        },
+        {
+          "id": "L4",
+          "expected_page": 4,
+          "expected_answer": "Friday",
+          "retrieved_pages": [
+            4,
+            1,
+            3
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Willow library archive room is closed on Friday.",
+          "cited_page": 4,
+          "correct": true,
+          "retrieval_ms": 0.079,
+          "answer_ms": 0.757,
+          "literal_quote": true
+        },
+        {
+          "id": "L5",
+          "expected_page": 2,
+          "expected_answer": "240 rupees",
+          "retrieved_pages": [
+            1,
+            3,
+            4
+          ],
+          "rank": null,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": false,
+          "retrieval_ms": 0.021,
+          "answer_ms": 1.069,
+          "literal_quote": true
+        },
+        {
+          "id": "L6",
+          "expected_page": null,
+          "expected_answer": null,
+          "retrieved_pages": [
+            1,
+            4,
+            3
+          ],
+          "rank": null,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 0.03,
+          "answer_ms": 0.776,
+          "literal_quote": true
+        },
+        {
+          "id": "L7",
+          "expected_page": null,
+          "expected_answer": null,
+          "retrieved_pages": [],
+          "rank": null,
+          "status": "abstained",
+          "answer": "No sufficiently specific supporting passage found.",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 0.014,
+          "answer_ms": 0.037,
+          "literal_quote": true
+        },
+        {
+          "id": "W1",
+          "expected_page": 1,
+          "expected_answer": "three",
+          "retrieved_pages": [
+            1,
+            2,
+            4
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Delta workshop has three diagnostic bays.",
+          "cited_page": 1,
+          "correct": true,
+          "retrieval_ms": 0.034,
+          "answer_ms": 1.284,
+          "literal_quote": true
+        },
+        {
+          "id": "W2",
+          "expected_page": 2,
+          "expected_answer": "500 rupees",
+          "retrieved_pages": [
+            2,
+            1,
+            4
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Amber workshop inspection fee is 500 rupees.",
+          "cited_page": 2,
+          "correct": true,
+          "retrieval_ms": 0.04,
+          "answer_ms": 0.707,
+          "literal_quote": true
+        },
+        {
+          "id": "W3",
+          "expected_page": 3,
+          "expected_answer": "07:45",
+          "retrieved_pages": [
+            3,
+            2,
+            4
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Delta workshop technician shift starts at 07:45.",
+          "cited_page": 3,
+          "correct": true,
+          "retrieval_ms": 0.028,
+          "answer_ms": 0.827,
+          "literal_quote": true
+        },
+        {
+          "id": "W4",
+          "expected_page": 4,
+          "expected_answer": "16 June",
+          "retrieved_pages": [
+            4,
+            2,
+            1
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Delta workshop order deadline is 16 June.",
+          "cited_page": 4,
+          "correct": true,
+          "retrieval_ms": 0.029,
+          "answer_ms": 0.74,
+          "literal_quote": true
+        },
+        {
+          "id": "W5",
+          "expected_page": 4,
+          "expected_answer": "16 June",
+          "retrieved_pages": [
+            4,
+            2,
+            1
+          ],
+          "rank": 1,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": false,
+          "retrieval_ms": 0.026,
+          "answer_ms": 0.814,
+          "literal_quote": true
+        },
+        {
+          "id": "W6",
+          "expected_page": null,
+          "expected_answer": null,
+          "retrieved_pages": [
+            2,
+            4,
+            1
+          ],
+          "rank": null,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 0.029,
+          "answer_ms": 0.804,
+          "literal_quote": true
+        },
+        {
+          "id": "W7",
+          "expected_page": null,
+          "expected_answer": null,
+          "retrieved_pages": [
+            2,
+            4,
+            1
+          ],
+          "rank": null,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 0.027,
+          "answer_ms": 0.693,
+          "literal_quote": true
+        },
+        {
+          "id": "R1",
+          "expected_page": 1,
+          "expected_answer": "radar telescope",
+          "retrieved_pages": [
+            1,
+            2,
+            4
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Cedar glacier survey used a radar telescope.",
+          "cited_page": 1,
+          "correct": true,
+          "retrieval_ms": 0.034,
+          "answer_ms": 0.86,
+          "literal_quote": true
+        },
+        {
+          "id": "R2",
+          "expected_page": 2,
+          "expected_answer": "180 readings",
+          "retrieved_pages": [
+            2,
+            1,
+            4
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Cedar glacier survey collected 180 readings.",
+          "cited_page": 2,
+          "correct": true,
+          "retrieval_ms": 0.033,
+          "answer_ms": 0.772,
+          "literal_quote": true
+        },
+        {
+          "id": "R3",
+          "expected_page": 3,
+          "expected_answer": "0.70",
+          "retrieved_pages": [
+            3,
+            1,
+            2
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Birch glacier survey accuracy threshold was 0.70.",
+          "cited_page": 3,
+          "correct": true,
+          "retrieval_ms": 0.03,
+          "answer_ms": 1.406,
+          "literal_quote": true
+        },
+        {
+          "id": "R4",
+          "expected_page": 4,
+          "expected_answer": "12 March",
+          "retrieved_pages": [
+            1,
+            2,
+            4
+          ],
+          "rank": 3,
+          "status": "evidence",
+          "answer": "The Cedar glacier survey started on 12 March.",
+          "cited_page": 4,
+          "correct": true,
+          "retrieval_ms": 0.037,
+          "answer_ms": 0.739,
+          "literal_quote": true
+        },
+        {
+          "id": "R5",
+          "expected_page": 2,
+          "expected_answer": "180 readings",
+          "retrieved_pages": [
+            1,
+            2,
+            4
+          ],
+          "rank": 2,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": false,
+          "retrieval_ms": 0.019,
+          "answer_ms": 0.797,
+          "literal_quote": true
+        },
+        {
+          "id": "R6",
+          "expected_page": null,
+          "expected_answer": null,
+          "retrieved_pages": [
+            1,
+            2,
+            4
+          ],
+          "rank": null,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 0.028,
+          "answer_ms": 0.755,
+          "literal_quote": true
+        },
+        {
+          "id": "R7",
+          "expected_page": null,
+          "expected_answer": null,
+          "retrieved_pages": [
+            4,
+            1,
+            2
+          ],
+          "rank": null,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 0.03,
+          "answer_ms": 1.764,
+          "literal_quote": true
+        },
+        {
+          "id": "F1",
+          "expected_page": 1,
+          "expected_answer": "48 kilowatt-hours",
+          "retrieved_pages": [
+            1,
+            2,
+            4
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Nimbus shuttle has a battery capacity of 48 kilowatt-hours.",
+          "cited_page": 1,
+          "correct": true,
+          "retrieval_ms": 0.039,
+          "answer_ms": 0.789,
+          "literal_quote": true
+        },
+        {
+          "id": "F2",
+          "expected_page": 2,
+          "expected_answer": "sixty minutes",
+          "retrieved_pages": [
+            2,
+            4,
+            3
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Cirrus shuttle charging duration is sixty minutes.",
+          "cited_page": 2,
+          "correct": true,
+          "retrieval_ms": 0.04,
+          "answer_ms": 0.917,
+          "literal_quote": true
+        },
+        {
+          "id": "F3",
+          "expected_page": 3,
+          "expected_answer": "112 kilometers",
+          "retrieved_pages": [
+            3,
+            2,
+            4
+          ],
+          "rank": 1,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": false,
+          "retrieval_ms": 0.032,
+          "answer_ms": 0.924,
+          "literal_quote": true
+        },
+        {
+          "id": "F4",
+          "expected_page": 4,
+          "expected_answer": "six months",
+          "retrieved_pages": [
+            4,
+            2,
+            3
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Nimbus shuttle maintenance interval is six months.",
+          "cited_page": 4,
+          "correct": true,
+          "retrieval_ms": 0.032,
+          "answer_ms": 0.836,
+          "literal_quote": true
+        },
+        {
+          "id": "F5",
+          "expected_page": 4,
+          "expected_answer": "six months",
+          "retrieved_pages": [
+            2,
+            4,
+            3
+          ],
+          "rank": 2,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": false,
+          "retrieval_ms": 0.024,
+          "answer_ms": 0.796,
+          "literal_quote": true
+        },
+        {
+          "id": "F6",
+          "expected_page": null,
+          "expected_answer": null,
+          "retrieved_pages": [
+            2,
+            4,
+            3
+          ],
+          "rank": null,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 0.029,
+          "answer_ms": 1.149,
+          "literal_quote": true
+        },
+        {
+          "id": "F7",
+          "expected_page": null,
+          "expected_answer": null,
+          "retrieved_pages": [],
+          "rank": null,
+          "status": "abstained",
+          "answer": "No sufficiently specific supporting passage found.",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 0.015,
+          "answer_ms": 0.074,
+          "literal_quote": true
+        }
+      ]
+    },
+    "dense": {
+      "cases": 28,
+      "answerable": 20,
+      "unanswerable": 8,
+      "recall_at_1": 0.95,
+      "recall_at_3": 1.0,
+      "mrr_at_3": 0.975,
+      "answerable_correct": 14,
+      "unanswerable_abstained": 8,
+      "unanswerable_false_answer": 0,
+      "returned_answers": 14,
+      "returned_correct": 14,
+      "literal_evidence_returns": 14,
+      "median_retrieval_ms": 14.866,
+      "median_answer_ms": 1.263,
+      "median_total_ms": 16.152,
+      "rows": [
+        {
+          "id": "L1",
+          "expected_page": 1,
+          "expected_answer": "08:30",
+          "retrieved_pages": [
+            1,
+            4,
+            3
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Willow library opens at 08:30 on weekdays.",
+          "cited_page": 1,
+          "correct": true,
+          "retrieval_ms": 16.969,
+          "answer_ms": 1.301,
+          "literal_quote": true
+        },
+        {
+          "id": "L2",
+          "expected_page": 2,
+          "expected_answer": "240 rupees",
+          "retrieved_pages": [
+            2,
+            3,
+            4
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Willow library membership fee is 240 rupees per year.",
+          "cited_page": 2,
+          "correct": true,
+          "retrieval_ms": 14.556,
+          "answer_ms": 1.439,
+          "literal_quote": true
+        },
+        {
+          "id": "L3",
+          "expected_page": 3,
+          "expected_answer": "seven days",
+          "retrieved_pages": [
+            3,
+            2,
+            1
+          ],
+          "rank": 1,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": false,
+          "retrieval_ms": 16.415,
+          "answer_ms": 1.354,
+          "literal_quote": true
+        },
+        {
+          "id": "L4",
+          "expected_page": 4,
+          "expected_answer": "Friday",
+          "retrieved_pages": [
+            4,
+            1,
+            3
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Willow library archive room is closed on Friday.",
+          "cited_page": 4,
+          "correct": true,
+          "retrieval_ms": 15.734,
+          "answer_ms": 1.63,
+          "literal_quote": true
+        },
+        {
+          "id": "L5",
+          "expected_page": 2,
+          "expected_answer": "240 rupees",
+          "retrieved_pages": [
+            2,
+            3,
+            1
+          ],
+          "rank": 1,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": false,
+          "retrieval_ms": 15.095,
+          "answer_ms": 1.34,
+          "literal_quote": true
+        },
+        {
+          "id": "L6",
+          "expected_page": null,
+          "expected_answer": null,
+          "retrieved_pages": [
+            2,
+            1,
+            4
+          ],
+          "rank": null,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 15.135,
+          "answer_ms": 1.288,
+          "literal_quote": true
+        },
+        {
+          "id": "L7",
+          "expected_page": null,
+          "expected_answer": null,
+          "retrieved_pages": [
+            4,
+            2,
+            3
+          ],
+          "rank": null,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 14.921,
+          "answer_ms": 1.385,
+          "literal_quote": true
+        },
+        {
+          "id": "W1",
+          "expected_page": 1,
+          "expected_answer": "three",
+          "retrieved_pages": [
+            1,
+            2,
+            4
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Delta workshop has three diagnostic bays.",
+          "cited_page": 1,
+          "correct": true,
+          "retrieval_ms": 14.81,
+          "answer_ms": 1.196,
+          "literal_quote": true
+        },
+        {
+          "id": "W2",
+          "expected_page": 2,
+          "expected_answer": "500 rupees",
+          "retrieved_pages": [
+            2,
+            4,
+            3
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Amber workshop inspection fee is 500 rupees.",
+          "cited_page": 2,
+          "correct": true,
+          "retrieval_ms": 13.571,
+          "answer_ms": 1.256,
+          "literal_quote": true
+        },
+        {
+          "id": "W3",
+          "expected_page": 3,
+          "expected_answer": "07:45",
+          "retrieved_pages": [
+            3,
+            4,
+            1
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Delta workshop technician shift starts at 07:45.",
+          "cited_page": 3,
+          "correct": true,
+          "retrieval_ms": 14.515,
+          "answer_ms": 1.221,
+          "literal_quote": true
+        },
+        {
+          "id": "W4",
+          "expected_page": 4,
+          "expected_answer": "16 June",
+          "retrieved_pages": [
+            4,
+            3,
+            2
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Delta workshop order deadline is 16 June.",
+          "cited_page": 4,
+          "correct": true,
+          "retrieval_ms": 13.487,
+          "answer_ms": 1.256,
+          "literal_quote": true
+        },
+        {
+          "id": "W5",
+          "expected_page": 4,
+          "expected_answer": "16 June",
+          "retrieved_pages": [
+            4,
+            3,
+            2
+          ],
+          "rank": 1,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": false,
+          "retrieval_ms": 14.584,
+          "answer_ms": 1.229,
+          "literal_quote": true
+        },
+        {
+          "id": "W6",
+          "expected_page": null,
+          "expected_answer": null,
+          "retrieved_pages": [
+            4,
+            2,
+            3
+          ],
+          "rank": null,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 14.651,
+          "answer_ms": 1.224,
+          "literal_quote": true
+        },
+        {
+          "id": "W7",
+          "expected_page": null,
+          "expected_answer": null,
+          "retrieved_pages": [
+            2,
+            4,
+            3
+          ],
+          "rank": null,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 15.445,
+          "answer_ms": 1.224,
+          "literal_quote": true
+        },
+        {
+          "id": "R1",
+          "expected_page": 1,
+          "expected_answer": "radar telescope",
+          "retrieved_pages": [
+            2,
+            1,
+            3
+          ],
+          "rank": 2,
+          "status": "evidence",
+          "answer": "The Cedar glacier survey used a radar telescope.",
+          "cited_page": 1,
+          "correct": true,
+          "retrieval_ms": 14.669,
+          "answer_ms": 1.248,
+          "literal_quote": true
+        },
+        {
+          "id": "R2",
+          "expected_page": 2,
+          "expected_answer": "180 readings",
+          "retrieved_pages": [
+            2,
+            3,
+            4
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Cedar glacier survey collected 180 readings.",
+          "cited_page": 2,
+          "correct": true,
+          "retrieval_ms": 15.455,
+          "answer_ms": 1.316,
+          "literal_quote": true
+        },
+        {
+          "id": "R3",
+          "expected_page": 3,
+          "expected_answer": "0.70",
+          "retrieved_pages": [
+            3,
+            2,
+            4
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Birch glacier survey accuracy threshold was 0.70.",
+          "cited_page": 3,
+          "correct": true,
+          "retrieval_ms": 14.504,
+          "answer_ms": 1.342,
+          "literal_quote": true
+        },
+        {
+          "id": "R4",
+          "expected_page": 4,
+          "expected_answer": "12 March",
+          "retrieved_pages": [
+            4,
+            2,
+            3
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Cedar glacier survey started on 12 March.",
+          "cited_page": 4,
+          "correct": true,
+          "retrieval_ms": 13.772,
+          "answer_ms": 1.244,
+          "literal_quote": true
+        },
+        {
+          "id": "R5",
+          "expected_page": 2,
+          "expected_answer": "180 readings",
+          "retrieved_pages": [
+            2,
+            1,
+            4
+          ],
+          "rank": 1,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": false,
+          "retrieval_ms": 14.998,
+          "answer_ms": 1.203,
+          "literal_quote": true
+        },
+        {
+          "id": "R6",
+          "expected_page": null,
+          "expected_answer": null,
+          "retrieved_pages": [
+            2,
+            4,
+            3
+          ],
+          "rank": null,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 13.504,
+          "answer_ms": 1.265,
+          "literal_quote": true
+        },
+        {
+          "id": "R7",
+          "expected_page": null,
+          "expected_answer": null,
+          "retrieved_pages": [
+            2,
+            4,
+            3
+          ],
+          "rank": null,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 16.076,
+          "answer_ms": 1.184,
+          "literal_quote": true
+        },
+        {
+          "id": "F1",
+          "expected_page": 1,
+          "expected_answer": "48 kilowatt-hours",
+          "retrieved_pages": [
+            1,
+            2,
+            3
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Nimbus shuttle has a battery capacity of 48 kilowatt-hours.",
+          "cited_page": 1,
+          "correct": true,
+          "retrieval_ms": 15.356,
+          "answer_ms": 1.379,
+          "literal_quote": true
+        },
+        {
+          "id": "F2",
+          "expected_page": 2,
+          "expected_answer": "sixty minutes",
+          "retrieved_pages": [
+            2,
+            1,
+            4
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Cirrus shuttle charging duration is sixty minutes.",
+          "cited_page": 2,
+          "correct": true,
+          "retrieval_ms": 14.789,
+          "answer_ms": 1.315,
+          "literal_quote": true
+        },
+        {
+          "id": "F3",
+          "expected_page": 3,
+          "expected_answer": "112 kilometers",
+          "retrieved_pages": [
+            3,
+            4,
+            2
+          ],
+          "rank": 1,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": false,
+          "retrieval_ms": 15.656,
+          "answer_ms": 1.261,
+          "literal_quote": true
+        },
+        {
+          "id": "F4",
+          "expected_page": 4,
+          "expected_answer": "six months",
+          "retrieved_pages": [
+            4,
+            3,
+            1
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Nimbus shuttle maintenance interval is six months.",
+          "cited_page": 4,
+          "correct": true,
+          "retrieval_ms": 15.213,
+          "answer_ms": 1.295,
+          "literal_quote": true
+        },
+        {
+          "id": "F5",
+          "expected_page": 4,
+          "expected_answer": "six months",
+          "retrieved_pages": [
+            4,
+            2,
+            3
+          ],
+          "rank": 1,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": false,
+          "retrieval_ms": 13.742,
+          "answer_ms": 1.257,
+          "literal_quote": true
+        },
+        {
+          "id": "F6",
+          "expected_page": null,
+          "expected_answer": null,
+          "retrieved_pages": [
+            3,
+            1,
+            4
+          ],
+          "rank": null,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 15.495,
+          "answer_ms": 1.206,
+          "literal_quote": true
+        },
+        {
+          "id": "F7",
+          "expected_page": null,
+          "expected_answer": null,
+          "retrieved_pages": [
+            3,
+            1,
+            2
+          ],
+          "rank": null,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 13.998,
+          "answer_ms": 1.297,
+          "literal_quote": true
+        }
+      ]
+    },
+    "hybrid": {
+      "cases": 28,
+      "answerable": 20,
+      "unanswerable": 8,
+      "recall_at_1": 0.85,
+      "recall_at_3": 1.0,
+      "mrr_at_3": 0.9166666666666666,
+      "answerable_correct": 14,
+      "unanswerable_abstained": 8,
+      "unanswerable_false_answer": 0,
+      "returned_answers": 14,
+      "returned_correct": 14,
+      "literal_evidence_returns": 14,
+      "median_retrieval_ms": 15.265,
+      "median_answer_ms": 1.28,
+      "median_total_ms": 16.57,
+      "rows": [
+        {
+          "id": "L1",
+          "expected_page": 1,
+          "expected_answer": "08:30",
+          "retrieved_pages": [
+            1,
+            4,
+            3
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Willow library opens at 08:30 on weekdays.",
+          "cited_page": 1,
+          "correct": true,
+          "retrieval_ms": 14.412,
+          "answer_ms": 1.251,
+          "literal_quote": true
+        },
+        {
+          "id": "L2",
+          "expected_page": 2,
+          "expected_answer": "240 rupees",
+          "retrieved_pages": [
+            2,
+            1,
+            3
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Willow library membership fee is 240 rupees per year.",
+          "cited_page": 2,
+          "correct": true,
+          "retrieval_ms": 13.564,
+          "answer_ms": 1.262,
+          "literal_quote": true
+        },
+        {
+          "id": "L3",
+          "expected_page": 3,
+          "expected_answer": "seven days",
+          "retrieved_pages": [
+            3,
+            1,
+            2
+          ],
+          "rank": 1,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": false,
+          "retrieval_ms": 14.75,
+          "answer_ms": 1.283,
+          "literal_quote": true
+        },
+        {
+          "id": "L4",
+          "expected_page": 4,
+          "expected_answer": "Friday",
+          "retrieved_pages": [
+            4,
+            1,
+            3
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Willow library archive room is closed on Friday.",
+          "cited_page": 4,
+          "correct": true,
+          "retrieval_ms": 15.626,
+          "answer_ms": 1.278,
+          "literal_quote": true
+        },
+        {
+          "id": "L5",
+          "expected_page": 2,
+          "expected_answer": "240 rupees",
+          "retrieved_pages": [
+            1,
+            3,
+            2
+          ],
+          "rank": 3,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": false,
+          "retrieval_ms": 14.521,
+          "answer_ms": 1.296,
+          "literal_quote": true
+        },
+        {
+          "id": "L6",
+          "expected_page": null,
+          "expected_answer": null,
+          "retrieved_pages": [
+            1,
+            2,
+            4
+          ],
+          "rank": null,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 15.602,
+          "answer_ms": 1.301,
+          "literal_quote": true
+        },
+        {
+          "id": "L7",
+          "expected_page": null,
+          "expected_answer": null,
+          "retrieved_pages": [
+            4,
+            2,
+            3
+          ],
+          "rank": null,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 15.169,
+          "answer_ms": 1.383,
+          "literal_quote": true
+        },
+        {
+          "id": "W1",
+          "expected_page": 1,
+          "expected_answer": "three",
+          "retrieved_pages": [
+            1,
+            2,
+            4
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Delta workshop has three diagnostic bays.",
+          "cited_page": 1,
+          "correct": true,
+          "retrieval_ms": 15.336,
+          "answer_ms": 1.158,
+          "literal_quote": true
+        },
+        {
+          "id": "W2",
+          "expected_page": 2,
+          "expected_answer": "500 rupees",
+          "retrieved_pages": [
+            2,
+            4,
+            1
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Amber workshop inspection fee is 500 rupees.",
+          "cited_page": 2,
+          "correct": true,
+          "retrieval_ms": 14.12,
+          "answer_ms": 1.161,
+          "literal_quote": true
+        },
+        {
+          "id": "W3",
+          "expected_page": 3,
+          "expected_answer": "07:45",
+          "retrieved_pages": [
+            3,
+            4,
+            2
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Delta workshop technician shift starts at 07:45.",
+          "cited_page": 3,
+          "correct": true,
+          "retrieval_ms": 15.169,
+          "answer_ms": 1.63,
+          "literal_quote": true
+        },
+        {
+          "id": "W4",
+          "expected_page": 4,
+          "expected_answer": "16 June",
+          "retrieved_pages": [
+            4,
+            2,
+            3
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Delta workshop order deadline is 16 June.",
+          "cited_page": 4,
+          "correct": true,
+          "retrieval_ms": 14.435,
+          "answer_ms": 1.276,
+          "literal_quote": true
+        },
+        {
+          "id": "W5",
+          "expected_page": 4,
+          "expected_answer": "16 June",
+          "retrieved_pages": [
+            4,
+            2,
+            3
+          ],
+          "rank": 1,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": false,
+          "retrieval_ms": 16.833,
+          "answer_ms": 1.233,
+          "literal_quote": true
+        },
+        {
+          "id": "W6",
+          "expected_page": null,
+          "expected_answer": null,
+          "retrieved_pages": [
+            2,
+            4,
+            1
+          ],
+          "rank": null,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 14.964,
+          "answer_ms": 1.346,
+          "literal_quote": true
+        },
+        {
+          "id": "W7",
+          "expected_page": null,
+          "expected_answer": null,
+          "retrieved_pages": [
+            2,
+            4,
+            1
+          ],
+          "rank": null,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 16.558,
+          "answer_ms": 1.206,
+          "literal_quote": true
+        },
+        {
+          "id": "R1",
+          "expected_page": 1,
+          "expected_answer": "radar telescope",
+          "retrieved_pages": [
+            1,
+            2,
+            3
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Cedar glacier survey used a radar telescope.",
+          "cited_page": 1,
+          "correct": true,
+          "retrieval_ms": 16.085,
+          "answer_ms": 1.335,
+          "literal_quote": true
+        },
+        {
+          "id": "R2",
+          "expected_page": 2,
+          "expected_answer": "180 readings",
+          "retrieved_pages": [
+            2,
+            1,
+            3
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Cedar glacier survey collected 180 readings.",
+          "cited_page": 2,
+          "correct": true,
+          "retrieval_ms": 15.268,
+          "answer_ms": 1.293,
+          "literal_quote": true
+        },
+        {
+          "id": "R3",
+          "expected_page": 3,
+          "expected_answer": "0.70",
+          "retrieved_pages": [
+            3,
+            2,
+            1
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Birch glacier survey accuracy threshold was 0.70.",
+          "cited_page": 3,
+          "correct": true,
+          "retrieval_ms": 15.262,
+          "answer_ms": 1.317,
+          "literal_quote": true
+        },
+        {
+          "id": "R4",
+          "expected_page": 4,
+          "expected_answer": "12 March",
+          "retrieved_pages": [
+            4,
+            2,
+            1
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Cedar glacier survey started on 12 March.",
+          "cited_page": 4,
+          "correct": true,
+          "retrieval_ms": 14.602,
+          "answer_ms": 1.274,
+          "literal_quote": true
+        },
+        {
+          "id": "R5",
+          "expected_page": 2,
+          "expected_answer": "180 readings",
+          "retrieved_pages": [
+            1,
+            2,
+            4
+          ],
+          "rank": 2,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": false,
+          "retrieval_ms": 15.638,
+          "answer_ms": 1.594,
+          "literal_quote": true
+        },
+        {
+          "id": "R6",
+          "expected_page": null,
+          "expected_answer": null,
+          "retrieved_pages": [
+            2,
+            1,
+            4
+          ],
+          "rank": null,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 25.181,
+          "answer_ms": 1.353,
+          "literal_quote": true
+        },
+        {
+          "id": "R7",
+          "expected_page": null,
+          "expected_answer": null,
+          "retrieved_pages": [
+            4,
+            2,
+            1
+          ],
+          "rank": null,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 16.222,
+          "answer_ms": 1.229,
+          "literal_quote": true
+        },
+        {
+          "id": "F1",
+          "expected_page": 1,
+          "expected_answer": "48 kilowatt-hours",
+          "retrieved_pages": [
+            1,
+            2,
+            3
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Nimbus shuttle has a battery capacity of 48 kilowatt-hours.",
+          "cited_page": 1,
+          "correct": true,
+          "retrieval_ms": 16.07,
+          "answer_ms": 1.549,
+          "literal_quote": true
+        },
+        {
+          "id": "F2",
+          "expected_page": 2,
+          "expected_answer": "sixty minutes",
+          "retrieved_pages": [
+            2,
+            4,
+            1
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Cirrus shuttle charging duration is sixty minutes.",
+          "cited_page": 2,
+          "correct": true,
+          "retrieval_ms": 16.965,
+          "answer_ms": 1.244,
+          "literal_quote": true
+        },
+        {
+          "id": "F3",
+          "expected_page": 3,
+          "expected_answer": "112 kilometers",
+          "retrieved_pages": [
+            3,
+            2,
+            4
+          ],
+          "rank": 1,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": false,
+          "retrieval_ms": 15.675,
+          "answer_ms": 1.228,
+          "literal_quote": true
+        },
+        {
+          "id": "F4",
+          "expected_page": 4,
+          "expected_answer": "six months",
+          "retrieved_pages": [
+            4,
+            3,
+            2
+          ],
+          "rank": 1,
+          "status": "evidence",
+          "answer": "The Nimbus shuttle maintenance interval is six months.",
+          "cited_page": 4,
+          "correct": true,
+          "retrieval_ms": 15.427,
+          "answer_ms": 1.376,
+          "literal_quote": true
+        },
+        {
+          "id": "F5",
+          "expected_page": 4,
+          "expected_answer": "six months",
+          "retrieved_pages": [
+            2,
+            4,
+            3
+          ],
+          "rank": 2,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": false,
+          "retrieval_ms": 13.79,
+          "answer_ms": 1.236,
+          "literal_quote": true
+        },
+        {
+          "id": "F6",
+          "expected_page": null,
+          "expected_answer": null,
+          "retrieved_pages": [
+            3,
+            2,
+            4
+          ],
+          "rank": null,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 14.801,
+          "answer_ms": 1.202,
+          "literal_quote": true
+        },
+        {
+          "id": "F7",
+          "expected_page": null,
+          "expected_answer": null,
+          "retrieved_pages": [
+            3,
+            1,
+            2
+          ],
+          "rank": null,
+          "status": "abstained",
+          "answer": "No sufficiently matching passage found. Try a more specific question.",
+          "cited_page": null,
+          "correct": true,
+          "retrieval_ms": 13.717,
+          "answer_ms": 1.339,
+          "literal_quote": true
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,649 @@
+{
+  "source": "https://science.nasa.gov/wp-content/uploads/2024/03/45585_mars_2020_landing_press_kit.pdf",
+  "sha256": "ebf82bfe195b328c01a173ac27ca2c0f8e1589ad0af534fc674be14dfd4e52e2",
+  "cases_sha256": "b186fd14a829183cd9cec2e784ad40dc71ff8887f4829188a2ab9f92540efd3c",
+  "source_kind": "real_public_pdf_hand_labelled",
+  "pages": 72,
+  "chunks": 130,
+  "index_build_ms": 12950.874,
+  "model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "packages": {
+    "numpy": "2.3.5",
+    "pypdf": "6.21.4",
+    "reportlab": "4.4.10",
+    "nltk": "3.9.2",
+    "torch": "2.7.1+cpu",
+    "sentence-transformers": "4.1.0",
+    "faiss-cpu": "1.11.0",
+    "transformers": "4.52.4"
+  },
+  "methods": {
+    "lexical": {
+      "recall_at_1": 0.9,
+      "recall_at_3": 0.9,
+      "mrr_at_3": 0.9,
+      "answerable_correct": 6,
+      "answerable": 10,
+      "unsupported_abstained": 3,
+      "unsupported": 3,
+      "returned_correct": 6,
+      "returned_answers": 7,
+      "median_query_ms": 7.101,
+      "rows": [
+        {
+          "case": "N1",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            38,
+            38,
+            21
+          ],
+          "status": "evidence",
+          "cited_page": 38,
+          "correct": true,
+          "literal_quote": true,
+          "latency_ms": 6.597
+        },
+        {
+          "case": "N2",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            40,
+            41,
+            13
+          ],
+          "status": "evidence",
+          "cited_page": 40,
+          "correct": true,
+          "literal_quote": true,
+          "latency_ms": 7.467
+        },
+        {
+          "case": "N3",
+          "answerable": true,
+          "rank": null,
+          "retrieved_pages": [
+            41,
+            57,
+            29
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal_quote": true,
+          "latency_ms": 5.119
+        },
+        {
+          "case": "N4",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            58,
+            4,
+            60
+          ],
+          "status": "evidence",
+          "cited_page": 58,
+          "correct": true,
+          "literal_quote": true,
+          "latency_ms": 7.914
+        },
+        {
+          "case": "N5",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            65,
+            62,
+            49
+          ],
+          "status": "evidence",
+          "cited_page": 65,
+          "correct": true,
+          "literal_quote": true,
+          "latency_ms": 6.132
+        },
+        {
+          "case": "N6",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            69,
+            69,
+            70
+          ],
+          "status": "evidence",
+          "cited_page": 70,
+          "correct": false,
+          "literal_quote": true,
+          "latency_ms": 7.101
+        },
+        {
+          "case": "N7",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            35,
+            35,
+            6
+          ],
+          "status": "evidence",
+          "cited_page": 35,
+          "correct": true,
+          "literal_quote": true,
+          "latency_ms": 5.86
+        },
+        {
+          "case": "N8",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            14,
+            15,
+            25
+          ],
+          "status": "evidence",
+          "cited_page": 15,
+          "correct": true,
+          "literal_quote": true,
+          "latency_ms": 4.798
+        },
+        {
+          "case": "N9",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            14,
+            16,
+            14
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal_quote": true,
+          "latency_ms": 4.943
+        },
+        {
+          "case": "N10",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            5,
+            26,
+            26
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal_quote": true,
+          "latency_ms": 7.902
+        },
+        {
+          "case": "N11",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            67,
+            28,
+            12
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal_quote": true,
+          "latency_ms": 13.242
+        },
+        {
+          "case": "N12",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            5,
+            72,
+            17
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal_quote": true,
+          "latency_ms": 11.375
+        },
+        {
+          "case": "N13",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            46,
+            20,
+            41
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal_quote": true,
+          "latency_ms": 9.595
+        }
+      ]
+    },
+    "dense": {
+      "recall_at_1": 0.8,
+      "recall_at_3": 0.9,
+      "mrr_at_3": 0.85,
+      "answerable_correct": 7,
+      "answerable": 10,
+      "unsupported_abstained": 3,
+      "unsupported": 3,
+      "returned_correct": 7,
+      "returned_answers": 8,
+      "median_query_ms": 27.534,
+      "rows": [
+        {
+          "case": "N1",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            21,
+            38,
+            20
+          ],
+          "status": "evidence",
+          "cited_page": 21,
+          "correct": true,
+          "literal_quote": true,
+          "latency_ms": 26.611
+        },
+        {
+          "case": "N2",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            40,
+            41,
+            41
+          ],
+          "status": "evidence",
+          "cited_page": 40,
+          "correct": true,
+          "literal_quote": true,
+          "latency_ms": 29.579
+        },
+        {
+          "case": "N3",
+          "answerable": true,
+          "rank": 2,
+          "retrieved_pages": [
+            57,
+            50,
+            29
+          ],
+          "status": "evidence",
+          "cited_page": 50,
+          "correct": true,
+          "literal_quote": true,
+          "latency_ms": 25.246
+        },
+        {
+          "case": "N4",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            58,
+            60,
+            61
+          ],
+          "status": "evidence",
+          "cited_page": 58,
+          "correct": true,
+          "literal_quote": true,
+          "latency_ms": 34.474
+        },
+        {
+          "case": "N5",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            65,
+            2,
+            62
+          ],
+          "status": "evidence",
+          "cited_page": 65,
+          "correct": true,
+          "literal_quote": true,
+          "latency_ms": 31.304
+        },
+        {
+          "case": "N6",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            69,
+            34,
+            70
+          ],
+          "status": "evidence",
+          "cited_page": 69,
+          "correct": false,
+          "literal_quote": true,
+          "latency_ms": 26.619
+        },
+        {
+          "case": "N7",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            35,
+            28,
+            26
+          ],
+          "status": "evidence",
+          "cited_page": 35,
+          "correct": true,
+          "literal_quote": true,
+          "latency_ms": 32.571
+        },
+        {
+          "case": "N8",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            15,
+            14,
+            70
+          ],
+          "status": "evidence",
+          "cited_page": 15,
+          "correct": true,
+          "literal_quote": true,
+          "latency_ms": 26.37
+        },
+        {
+          "case": "N9",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            14,
+            20,
+            17
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal_quote": true,
+          "latency_ms": 88.621
+        },
+        {
+          "case": "N10",
+          "answerable": true,
+          "rank": null,
+          "retrieved_pages": [
+            70,
+            69,
+            15
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal_quote": true,
+          "latency_ms": 42.721
+        },
+        {
+          "case": "N11",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            26,
+            28,
+            41
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal_quote": true,
+          "latency_ms": 27.534
+        },
+        {
+          "case": "N12",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            71,
+            1,
+            19
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal_quote": true,
+          "latency_ms": 21.181
+        },
+        {
+          "case": "N13",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            28,
+            12,
+            11
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal_quote": true,
+          "latency_ms": 26.023
+        }
+      ]
+    },
+    "hybrid": {
+      "recall_at_1": 0.9,
+      "recall_at_3": 0.9,
+      "mrr_at_3": 0.9,
+      "answerable_correct": 6,
+      "answerable": 10,
+      "unsupported_abstained": 3,
+      "unsupported": 3,
+      "returned_correct": 6,
+      "returned_answers": 7,
+      "median_query_ms": 26.971,
+      "rows": [
+        {
+          "case": "N1",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            38,
+            21,
+            38
+          ],
+          "status": "evidence",
+          "cited_page": 38,
+          "correct": true,
+          "literal_quote": true,
+          "latency_ms": 27.301
+        },
+        {
+          "case": "N2",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            40,
+            41,
+            41
+          ],
+          "status": "evidence",
+          "cited_page": 40,
+          "correct": true,
+          "literal_quote": true,
+          "latency_ms": 28.746
+        },
+        {
+          "case": "N3",
+          "answerable": true,
+          "rank": null,
+          "retrieved_pages": [
+            57,
+            41,
+            29
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal_quote": true,
+          "latency_ms": 23.226
+        },
+        {
+          "case": "N4",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            58,
+            60,
+            4
+          ],
+          "status": "evidence",
+          "cited_page": 58,
+          "correct": true,
+          "literal_quote": true,
+          "latency_ms": 26.762
+        },
+        {
+          "case": "N5",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            65,
+            62,
+            12
+          ],
+          "status": "evidence",
+          "cited_page": 65,
+          "correct": true,
+          "literal_quote": true,
+          "latency_ms": 22.35
+        },
+        {
+          "case": "N6",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            69,
+            69,
+            70
+          ],
+          "status": "evidence",
+          "cited_page": 69,
+          "correct": false,
+          "literal_quote": true,
+          "latency_ms": 29.095
+        },
+        {
+          "case": "N7",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            35,
+            6,
+            26
+          ],
+          "status": "evidence",
+          "cited_page": 35,
+          "correct": true,
+          "literal_quote": true,
+          "latency_ms": 26.096
+        },
+        {
+          "case": "N8",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            14,
+            15,
+            25
+          ],
+          "status": "evidence",
+          "cited_page": 15,
+          "correct": true,
+          "literal_quote": true,
+          "latency_ms": 26.971
+        },
+        {
+          "case": "N9",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            14,
+            14,
+            17
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal_quote": true,
+          "latency_ms": 26.232
+        },
+        {
+          "case": "N10",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            5,
+            18,
+            18
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal_quote": true,
+          "latency_ms": 34.301
+        },
+        {
+          "case": "N11",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            28,
+            41,
+            30
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal_quote": true,
+          "latency_ms": 26.75
+        },
+        {
+          "case": "N12",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            72,
+            5,
+            36
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal_quote": true,
+          "latency_ms": 75.288
+        },
+        {
+          "case": "N13",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            28,
+            12,
+            11
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal_quote": true,
+          "latency_ms": 62.139
+        }
+      ]
+    }
+  }
+}

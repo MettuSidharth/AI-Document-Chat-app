@@ -3,3 +3,7 @@ __pycache__/
 *.pyc
 .env
 data/
+
+.venv/
+.cache/
+benchmark_runs/
