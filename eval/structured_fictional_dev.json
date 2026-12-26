@@ -1,0 +1,2195 @@
+{
+  "cases_sha256": "e011f883c4ec4d89701c354f911346b1d4259392b436609cf02cf933a62c843e",
+  "model": "deepset/minilm-uncased-squad2",
+  "revision": "934656cdda79824eabf503ed56e15c01ddbdbe3f",
+  "packages": {
+    "numpy": "2.3.5",
+    "pypdf": "6.21.4",
+    "reportlab": "4.4.10",
+    "nltk": "3.9.2",
+    "torch": "2.7.1+cpu",
+    "sentence-transformers": "4.1.0",
+    "faiss-cpu": "1.11.0",
+    "transformers": "4.52.4"
+  },
+  "documents": [
+    {
+      "id": "library",
+      "source": null,
+      "sha256": "fc8e2b93f38f4312cd22ad7024fede56d761e687fd151fb667a6e56f4ba5cc13",
+      "pages": 4,
+      "chunks": 4,
+      "structured_chunks": 4,
+      "build_ms": 253.359
+    },
+    {
+      "id": "workshop",
+      "source": null,
+      "sha256": "67a3eab929af258e56508653dcfb4ef6755477ff1d915a660cb028f41da094f7",
+      "pages": 4,
+      "chunks": 4,
+      "structured_chunks": 4,
+      "build_ms": 117.146
+    },
+    {
+      "id": "research",
+      "source": null,
+      "sha256": "71d9950ba34955994d0fe7b582a8b588cf0fea65fc26c3b86bef7eff7e16a609",
+      "pages": 4,
+      "chunks": 4,
+      "structured_chunks": 4,
+      "build_ms": 86.582
+    },
+    {
+      "id": "fleet",
+      "source": null,
+      "sha256": "ff958c8e32ec66878980f7bd68e3f19b6ee87f07714805e358a6d2e9831f3a6f",
+      "pages": 4,
+      "chunks": 4,
+      "structured_chunks": 4,
+      "build_ms": 158.337
+    }
+  ],
+  "methods": {
+    "baseline_hybrid3": {
+      "overall": {
+        "answerable": 20,
+        "correct": 14,
+        "unsupported": 8,
+        "unsupported_abstained": 8,
+        "returned": 14,
+        "returned_correct": 14,
+        "page_recall_at_3": 1.0,
+        "page_recall_at_5": null,
+        "literal_returns": 14,
+        "median_ms": 18.051
+      },
+      "per_document": {
+        "library": {
+          "answerable": 5,
+          "correct": 3,
+          "unsupported": 2,
+          "unsupported_abstained": 2,
+          "returned": 3,
+          "returned_correct": 3,
+          "page_recall_at_3": 1.0,
+          "page_recall_at_5": null,
+          "literal_returns": 3,
+          "median_ms": 18.136
+        },
+        "workshop": {
+          "answerable": 5,
+          "correct": 4,
+          "unsupported": 2,
+          "unsupported_abstained": 2,
+          "returned": 4,
+          "returned_correct": 4,
+          "page_recall_at_3": 1.0,
+          "page_recall_at_5": null,
+          "literal_returns": 4,
+          "median_ms": 17.351
+        },
+        "research": {
+          "answerable": 5,
+          "correct": 4,
+          "unsupported": 2,
+          "unsupported_abstained": 2,
+          "returned": 4,
+          "returned_correct": 4,
+          "page_recall_at_3": 1.0,
+          "page_recall_at_5": null,
+          "literal_returns": 4,
+          "median_ms": 19.266
+        },
+        "fleet": {
+          "answerable": 5,
+          "correct": 3,
+          "unsupported": 2,
+          "unsupported_abstained": 2,
+          "returned": 3,
+          "returned_correct": 3,
+          "page_recall_at_3": 1.0,
+          "page_recall_at_5": null,
+          "literal_returns": 3,
+          "median_ms": 18.303
+        }
+      },
+      "rows": [
+        {
+          "doc": "library",
+          "id": "L1",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            1,
+            4,
+            3
+          ],
+          "status": "evidence",
+          "cited_page": 1,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 18.4
+        },
+        {
+          "doc": "library",
+          "id": "L2",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            2,
+            1,
+            3
+          ],
+          "status": "evidence",
+          "cited_page": 2,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 17.681
+        },
+        {
+          "doc": "library",
+          "id": "L3",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            3,
+            1,
+            2
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 17.068
+        },
+        {
+          "doc": "library",
+          "id": "L4",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            4,
+            1,
+            3
+          ],
+          "status": "evidence",
+          "cited_page": 4,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 18.136
+        },
+        {
+          "doc": "library",
+          "id": "L5",
+          "answerable": true,
+          "rank": 3,
+          "retrieved_pages": [
+            1,
+            3,
+            2
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 17.647
+        },
+        {
+          "doc": "library",
+          "id": "L6",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            1,
+            2,
+            4
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 19.267
+        },
+        {
+          "doc": "library",
+          "id": "L7",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            4,
+            2,
+            3
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 19.106
+        },
+        {
+          "doc": "workshop",
+          "id": "W1",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            1,
+            2,
+            4
+          ],
+          "status": "evidence",
+          "cited_page": 1,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 18.833
+        },
+        {
+          "doc": "workshop",
+          "id": "W2",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            2,
+            4,
+            1
+          ],
+          "status": "evidence",
+          "cited_page": 2,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 16.694
+        },
+        {
+          "doc": "workshop",
+          "id": "W3",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            3,
+            4,
+            2
+          ],
+          "status": "evidence",
+          "cited_page": 3,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 17.391
+        },
+        {
+          "doc": "workshop",
+          "id": "W4",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            4,
+            2,
+            3
+          ],
+          "status": "evidence",
+          "cited_page": 4,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 17.333
+        },
+        {
+          "doc": "workshop",
+          "id": "W5",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            4,
+            2,
+            3
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 17.351
+        },
+        {
+          "doc": "workshop",
+          "id": "W6",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            2,
+            4,
+            1
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 17.324
+        },
+        {
+          "doc": "workshop",
+          "id": "W7",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            2,
+            4,
+            1
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 17.416
+        },
+        {
+          "doc": "research",
+          "id": "R1",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            1,
+            2,
+            3
+          ],
+          "status": "evidence",
+          "cited_page": 1,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 17.966
+        },
+        {
+          "doc": "research",
+          "id": "R2",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            2,
+            1,
+            3
+          ],
+          "status": "evidence",
+          "cited_page": 2,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 19.266
+        },
+        {
+          "doc": "research",
+          "id": "R3",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            3,
+            2,
+            1
+          ],
+          "status": "evidence",
+          "cited_page": 3,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 19.032
+        },
+        {
+          "doc": "research",
+          "id": "R4",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            4,
+            2,
+            1
+          ],
+          "status": "evidence",
+          "cited_page": 4,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 21.752
+        },
+        {
+          "doc": "research",
+          "id": "R5",
+          "answerable": true,
+          "rank": 2,
+          "retrieved_pages": [
+            1,
+            2,
+            4
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 17.669
+        },
+        {
+          "doc": "research",
+          "id": "R6",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            2,
+            1,
+            4
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 24.285
+        },
+        {
+          "doc": "research",
+          "id": "R7",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            4,
+            2,
+            1
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 22.726
+        },
+        {
+          "doc": "fleet",
+          "id": "F1",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            1,
+            2,
+            3
+          ],
+          "status": "evidence",
+          "cited_page": 1,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 20.503
+        },
+        {
+          "doc": "fleet",
+          "id": "F2",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            2,
+            4,
+            1
+          ],
+          "status": "evidence",
+          "cited_page": 2,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 18.303
+        },
+        {
+          "doc": "fleet",
+          "id": "F3",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            3,
+            2,
+            4
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 19.086
+        },
+        {
+          "doc": "fleet",
+          "id": "F4",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            4,
+            3,
+            2
+          ],
+          "status": "evidence",
+          "cited_page": 4,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 18.933
+        },
+        {
+          "doc": "fleet",
+          "id": "F5",
+          "answerable": true,
+          "rank": 2,
+          "retrieved_pages": [
+            2,
+            4,
+            3
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 16.6
+        },
+        {
+          "doc": "fleet",
+          "id": "F6",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            3,
+            2,
+            4
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 17.033
+        },
+        {
+          "doc": "fleet",
+          "id": "F7",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            3,
+            1,
+            2
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 16.15
+        }
+      ]
+    },
+    "structured_hybrid5": {
+      "overall": {
+        "answerable": 20,
+        "correct": 14,
+        "unsupported": 8,
+        "unsupported_abstained": 8,
+        "returned": 14,
+        "returned_correct": 14,
+        "page_recall_at_3": 1.0,
+        "page_recall_at_5": 1.0,
+        "literal_returns": 14,
+        "median_ms": 18.628
+      },
+      "per_document": {
+        "library": {
+          "answerable": 5,
+          "correct": 3,
+          "unsupported": 2,
+          "unsupported_abstained": 2,
+          "returned": 3,
+          "returned_correct": 3,
+          "page_recall_at_3": 1.0,
+          "page_recall_at_5": 1.0,
+          "literal_returns": 3,
+          "median_ms": 19.047
+        },
+        "workshop": {
+          "answerable": 5,
+          "correct": 4,
+          "unsupported": 2,
+          "unsupported_abstained": 2,
+          "returned": 4,
+          "returned_correct": 4,
+          "page_recall_at_3": 1.0,
+          "page_recall_at_5": 1.0,
+          "literal_returns": 4,
+          "median_ms": 18.083
+        },
+        "research": {
+          "answerable": 5,
+          "correct": 4,
+          "unsupported": 2,
+          "unsupported_abstained": 2,
+          "returned": 4,
+          "returned_correct": 4,
+          "page_recall_at_3": 1.0,
+          "page_recall_at_5": 1.0,
+          "literal_returns": 4,
+          "median_ms": 19.048
+        },
+        "fleet": {
+          "answerable": 5,
+          "correct": 3,
+          "unsupported": 2,
+          "unsupported_abstained": 2,
+          "returned": 3,
+          "returned_correct": 3,
+          "page_recall_at_3": 1.0,
+          "page_recall_at_5": 1.0,
+          "literal_returns": 3,
+          "median_ms": 18.563
+        }
+      },
+      "rows": [
+        {
+          "doc": "library",
+          "id": "L1",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            1,
+            4,
+            3,
+            2
+          ],
+          "status": "evidence",
+          "cited_page": 1,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 24.827
+        },
+        {
+          "doc": "library",
+          "id": "L2",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            2,
+            1,
+            3,
+            4
+          ],
+          "status": "evidence",
+          "cited_page": 2,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 17.452
+        },
+        {
+          "doc": "library",
+          "id": "L3",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            3,
+            1,
+            2,
+            4
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 18.153
+        },
+        {
+          "doc": "library",
+          "id": "L4",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            4,
+            1,
+            3,
+            2
+          ],
+          "status": "evidence",
+          "cited_page": 4,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 19.047
+        },
+        {
+          "doc": "library",
+          "id": "L5",
+          "answerable": true,
+          "rank": 3,
+          "retrieved_pages": [
+            1,
+            3,
+            2,
+            4
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 22.406
+        },
+        {
+          "doc": "library",
+          "id": "L6",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            1,
+            2,
+            4,
+            3
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 19.466
+        },
+        {
+          "doc": "library",
+          "id": "L7",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            4,
+            2,
+            3,
+            1
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 18.923
+        },
+        {
+          "doc": "workshop",
+          "id": "W1",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            1,
+            2,
+            4,
+            3
+          ],
+          "status": "evidence",
+          "cited_page": 1,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 18.583
+        },
+        {
+          "doc": "workshop",
+          "id": "W2",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            2,
+            4,
+            1,
+            3
+          ],
+          "status": "evidence",
+          "cited_page": 2,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 17.077
+        },
+        {
+          "doc": "workshop",
+          "id": "W3",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            3,
+            4,
+            2,
+            1
+          ],
+          "status": "evidence",
+          "cited_page": 3,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 18.054
+        },
+        {
+          "doc": "workshop",
+          "id": "W4",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            4,
+            2,
+            3,
+            1
+          ],
+          "status": "evidence",
+          "cited_page": 4,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 18.174
+        },
+        {
+          "doc": "workshop",
+          "id": "W5",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            4,
+            2,
+            3,
+            1
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 23.175
+        },
+        {
+          "doc": "workshop",
+          "id": "W6",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            2,
+            4,
+            1,
+            3
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 16.817
+        },
+        {
+          "doc": "workshop",
+          "id": "W7",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            2,
+            4,
+            1,
+            3
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 18.083
+        },
+        {
+          "doc": "research",
+          "id": "R1",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "evidence",
+          "cited_page": 1,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 18.674
+        },
+        {
+          "doc": "research",
+          "id": "R2",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            2,
+            1,
+            3,
+            4
+          ],
+          "status": "evidence",
+          "cited_page": 2,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 19.048
+        },
+        {
+          "doc": "research",
+          "id": "R3",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            3,
+            2,
+            1,
+            4
+          ],
+          "status": "evidence",
+          "cited_page": 3,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 17.942
+        },
+        {
+          "doc": "research",
+          "id": "R4",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            4,
+            2,
+            1,
+            3
+          ],
+          "status": "evidence",
+          "cited_page": 4,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 23.346
+        },
+        {
+          "doc": "research",
+          "id": "R5",
+          "answerable": true,
+          "rank": 2,
+          "retrieved_pages": [
+            1,
+            2,
+            4,
+            3
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 17.358
+        },
+        {
+          "doc": "research",
+          "id": "R6",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            2,
+            1,
+            4,
+            3
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 19.704
+        },
+        {
+          "doc": "research",
+          "id": "R7",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            4,
+            2,
+            1,
+            3
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 23.379
+        },
+        {
+          "doc": "fleet",
+          "id": "F1",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "evidence",
+          "cited_page": 1,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 20.662
+        },
+        {
+          "doc": "fleet",
+          "id": "F2",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            2,
+            4,
+            1,
+            3
+          ],
+          "status": "evidence",
+          "cited_page": 2,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 20.926
+        },
+        {
+          "doc": "fleet",
+          "id": "F3",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            3,
+            2,
+            4,
+            1
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 18.563
+        },
+        {
+          "doc": "fleet",
+          "id": "F4",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            4,
+            3,
+            2,
+            1
+          ],
+          "status": "evidence",
+          "cited_page": 4,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 19.391
+        },
+        {
+          "doc": "fleet",
+          "id": "F5",
+          "answerable": true,
+          "rank": 2,
+          "retrieved_pages": [
+            2,
+            4,
+            3,
+            1
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 16.822
+        },
+        {
+          "doc": "fleet",
+          "id": "F6",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            3,
+            2,
+            4,
+            1
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 17.509
+        },
+        {
+          "doc": "fleet",
+          "id": "F7",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            3,
+            1,
+            2,
+            4
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 16.278
+        }
+      ]
+    },
+    "contextual_margin_8": {
+      "overall": {
+        "answerable": 20,
+        "correct": 16,
+        "unsupported": 8,
+        "unsupported_abstained": 8,
+        "returned": 16,
+        "returned_correct": 16,
+        "page_recall_at_3": 1.0,
+        "page_recall_at_5": 1.0,
+        "literal_returns": 16,
+        "median_ms": 158.591
+      },
+      "per_document": {
+        "library": {
+          "answerable": 5,
+          "correct": 4,
+          "unsupported": 2,
+          "unsupported_abstained": 2,
+          "returned": 4,
+          "returned_correct": 4,
+          "page_recall_at_3": 1.0,
+          "page_recall_at_5": 1.0,
+          "literal_returns": 4,
+          "median_ms": 169.577
+        },
+        "workshop": {
+          "answerable": 5,
+          "correct": 5,
+          "unsupported": 2,
+          "unsupported_abstained": 2,
+          "returned": 5,
+          "returned_correct": 5,
+          "page_recall_at_3": 1.0,
+          "page_recall_at_5": 1.0,
+          "literal_returns": 5,
+          "median_ms": 144.236
+        },
+        "research": {
+          "answerable": 5,
+          "correct": 3,
+          "unsupported": 2,
+          "unsupported_abstained": 2,
+          "returned": 3,
+          "returned_correct": 3,
+          "page_recall_at_3": 1.0,
+          "page_recall_at_5": 1.0,
+          "literal_returns": 3,
+          "median_ms": 164.668
+        },
+        "fleet": {
+          "answerable": 5,
+          "correct": 4,
+          "unsupported": 2,
+          "unsupported_abstained": 2,
+          "returned": 4,
+          "returned_correct": 4,
+          "page_recall_at_3": 1.0,
+          "page_recall_at_5": 1.0,
+          "literal_returns": 4,
+          "median_ms": 177.428
+        }
+      },
+      "rows": [
+        {
+          "doc": "library",
+          "id": "L1",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            1,
+            4,
+            3,
+            2
+          ],
+          "status": "evidence",
+          "cited_page": 1,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 173.781
+        },
+        {
+          "doc": "library",
+          "id": "L2",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            2,
+            1,
+            3,
+            4
+          ],
+          "status": "evidence",
+          "cited_page": 2,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 146.96
+        },
+        {
+          "doc": "library",
+          "id": "L3",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            3,
+            1,
+            2,
+            4
+          ],
+          "status": "evidence",
+          "cited_page": 3,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 147.692
+        },
+        {
+          "doc": "library",
+          "id": "L4",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            4,
+            1,
+            3,
+            2
+          ],
+          "status": "evidence",
+          "cited_page": 4,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 172.134
+        },
+        {
+          "doc": "library",
+          "id": "L5",
+          "answerable": true,
+          "rank": 3,
+          "retrieved_pages": [
+            1,
+            3,
+            2,
+            4
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 182.726
+        },
+        {
+          "doc": "library",
+          "id": "L6",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            1,
+            2,
+            4,
+            3
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 169.577
+        },
+        {
+          "doc": "library",
+          "id": "L7",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            4,
+            2,
+            3,
+            1
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 157.933
+        },
+        {
+          "doc": "workshop",
+          "id": "W1",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            1,
+            2,
+            4,
+            3
+          ],
+          "status": "evidence",
+          "cited_page": 1,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 142.969
+        },
+        {
+          "doc": "workshop",
+          "id": "W2",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            2,
+            4,
+            1,
+            3
+          ],
+          "status": "evidence",
+          "cited_page": 2,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 140.612
+        },
+        {
+          "doc": "workshop",
+          "id": "W3",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            3,
+            4,
+            2,
+            1
+          ],
+          "status": "evidence",
+          "cited_page": 3,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 148.014
+        },
+        {
+          "doc": "workshop",
+          "id": "W4",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            4,
+            2,
+            3,
+            1
+          ],
+          "status": "evidence",
+          "cited_page": 4,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 153.108
+        },
+        {
+          "doc": "workshop",
+          "id": "W5",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            4,
+            2,
+            3,
+            1
+          ],
+          "status": "evidence",
+          "cited_page": 4,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 144.236
+        },
+        {
+          "doc": "workshop",
+          "id": "W6",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            2,
+            4,
+            1,
+            3
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 136.613
+        },
+        {
+          "doc": "workshop",
+          "id": "W7",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            2,
+            4,
+            1,
+            3
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 145.367
+        },
+        {
+          "doc": "research",
+          "id": "R1",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "evidence",
+          "cited_page": 1,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 164.668
+        },
+        {
+          "doc": "research",
+          "id": "R2",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            2,
+            1,
+            3,
+            4
+          ],
+          "status": "evidence",
+          "cited_page": 2,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 175.924
+        },
+        {
+          "doc": "research",
+          "id": "R3",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            3,
+            2,
+            1,
+            4
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 192.924
+        },
+        {
+          "doc": "research",
+          "id": "R4",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            4,
+            2,
+            1,
+            3
+          ],
+          "status": "evidence",
+          "cited_page": 4,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 164.913
+        },
+        {
+          "doc": "research",
+          "id": "R5",
+          "answerable": true,
+          "rank": 2,
+          "retrieved_pages": [
+            1,
+            2,
+            4,
+            3
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 147.393
+        },
+        {
+          "doc": "research",
+          "id": "R6",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            2,
+            1,
+            4,
+            3
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 158.822
+        },
+        {
+          "doc": "research",
+          "id": "R7",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            4,
+            2,
+            1,
+            3
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 158.359
+        },
+        {
+          "doc": "fleet",
+          "id": "F1",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "evidence",
+          "cited_page": 1,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 183.481
+        },
+        {
+          "doc": "fleet",
+          "id": "F2",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            2,
+            4,
+            1,
+            3
+          ],
+          "status": "evidence",
+          "cited_page": 2,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 178.979
+        },
+        {
+          "doc": "fleet",
+          "id": "F3",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            3,
+            2,
+            4,
+            1
+          ],
+          "status": "evidence",
+          "cited_page": 3,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 177.428
+        },
+        {
+          "doc": "fleet",
+          "id": "F4",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            4,
+            3,
+            2,
+            1
+          ],
+          "status": "evidence",
+          "cited_page": 4,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 202.267
+        },
+        {
+          "doc": "fleet",
+          "id": "F5",
+          "answerable": true,
+          "rank": 2,
+          "retrieved_pages": [
+            2,
+            4,
+            3,
+            1
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 156.982
+        },
+        {
+          "doc": "fleet",
+          "id": "F6",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            3,
+            2,
+            4,
+            1
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 161.75
+        },
+        {
+          "doc": "fleet",
+          "id": "F7",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            3,
+            1,
+            2,
+            4
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 151.68
+        }
+      ]
+    },
+    "structured_fallback_8": {
+      "overall": {
+        "answerable": 20,
+        "correct": 17,
+        "unsupported": 8,
+        "unsupported_abstained": 8,
+        "returned": 17,
+        "returned_correct": 17,
+        "page_recall_at_3": 1.0,
+        "page_recall_at_5": 1.0,
+        "literal_returns": 17,
+        "median_ms": 80.72
+      },
+      "per_document": {
+        "library": {
+          "answerable": 5,
+          "correct": 4,
+          "unsupported": 2,
+          "unsupported_abstained": 2,
+          "returned": 4,
+          "returned_correct": 4,
+          "page_recall_at_3": 1.0,
+          "page_recall_at_5": 1.0,
+          "literal_returns": 4,
+          "median_ms": 147.692
+        },
+        "workshop": {
+          "answerable": 5,
+          "correct": 5,
+          "unsupported": 2,
+          "unsupported_abstained": 2,
+          "returned": 5,
+          "returned_correct": 5,
+          "page_recall_at_3": 1.0,
+          "page_recall_at_5": 1.0,
+          "literal_returns": 5,
+          "median_ms": 18.583
+        },
+        "research": {
+          "answerable": 5,
+          "correct": 4,
+          "unsupported": 2,
+          "unsupported_abstained": 2,
+          "returned": 4,
+          "returned_correct": 4,
+          "page_recall_at_3": 1.0,
+          "page_recall_at_5": 1.0,
+          "literal_returns": 4,
+          "median_ms": 23.346
+        },
+        "fleet": {
+          "answerable": 5,
+          "correct": 4,
+          "unsupported": 2,
+          "unsupported_abstained": 2,
+          "returned": 4,
+          "returned_correct": 4,
+          "page_recall_at_3": 1.0,
+          "page_recall_at_5": 1.0,
+          "literal_returns": 4,
+          "median_ms": 151.68
+        }
+      },
+      "rows": [
+        {
+          "doc": "library",
+          "id": "L1",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            1,
+            4,
+            3,
+            2
+          ],
+          "status": "evidence",
+          "cited_page": 1,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 24.827
+        },
+        {
+          "doc": "library",
+          "id": "L2",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            2,
+            1,
+            3,
+            4
+          ],
+          "status": "evidence",
+          "cited_page": 2,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 17.452
+        },
+        {
+          "doc": "library",
+          "id": "L3",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            3,
+            1,
+            2,
+            4
+          ],
+          "status": "evidence",
+          "cited_page": 3,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 147.692
+        },
+        {
+          "doc": "library",
+          "id": "L4",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            4,
+            1,
+            3,
+            2
+          ],
+          "status": "evidence",
+          "cited_page": 4,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 19.047
+        },
+        {
+          "doc": "library",
+          "id": "L5",
+          "answerable": true,
+          "rank": 3,
+          "retrieved_pages": [
+            1,
+            3,
+            2,
+            4
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 182.726
+        },
+        {
+          "doc": "library",
+          "id": "L6",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            1,
+            2,
+            4,
+            3
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 169.577
+        },
+        {
+          "doc": "library",
+          "id": "L7",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            4,
+            2,
+            3,
+            1
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 157.933
+        },
+        {
+          "doc": "workshop",
+          "id": "W1",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            1,
+            2,
+            4,
+            3
+          ],
+          "status": "evidence",
+          "cited_page": 1,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 18.583
+        },
+        {
+          "doc": "workshop",
+          "id": "W2",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            2,
+            4,
+            1,
+            3
+          ],
+          "status": "evidence",
+          "cited_page": 2,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 17.077
+        },
+        {
+          "doc": "workshop",
+          "id": "W3",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            3,
+            4,
+            2,
+            1
+          ],
+          "status": "evidence",
+          "cited_page": 3,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 18.054
+        },
+        {
+          "doc": "workshop",
+          "id": "W4",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            4,
+            2,
+            3,
+            1
+          ],
+          "status": "evidence",
+          "cited_page": 4,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 18.174
+        },
+        {
+          "doc": "workshop",
+          "id": "W5",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            4,
+            2,
+            3,
+            1
+          ],
+          "status": "evidence",
+          "cited_page": 4,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 144.236
+        },
+        {
+          "doc": "workshop",
+          "id": "W6",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            2,
+            4,
+            1,
+            3
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 136.613
+        },
+        {
+          "doc": "workshop",
+          "id": "W7",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            2,
+            4,
+            1,
+            3
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 145.367
+        },
+        {
+          "doc": "research",
+          "id": "R1",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "evidence",
+          "cited_page": 1,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 18.674
+        },
+        {
+          "doc": "research",
+          "id": "R2",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            2,
+            1,
+            3,
+            4
+          ],
+          "status": "evidence",
+          "cited_page": 2,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 19.048
+        },
+        {
+          "doc": "research",
+          "id": "R3",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            3,
+            2,
+            1,
+            4
+          ],
+          "status": "evidence",
+          "cited_page": 3,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 17.942
+        },
+        {
+          "doc": "research",
+          "id": "R4",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            4,
+            2,
+            1,
+            3
+          ],
+          "status": "evidence",
+          "cited_page": 4,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 23.346
+        },
+        {
+          "doc": "research",
+          "id": "R5",
+          "answerable": true,
+          "rank": 2,
+          "retrieved_pages": [
+            1,
+            2,
+            4,
+            3
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 147.393
+        },
+        {
+          "doc": "research",
+          "id": "R6",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            2,
+            1,
+            4,
+            3
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 158.822
+        },
+        {
+          "doc": "research",
+          "id": "R7",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            4,
+            2,
+            1,
+            3
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 158.359
+        },
+        {
+          "doc": "fleet",
+          "id": "F1",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "evidence",
+          "cited_page": 1,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 20.662
+        },
+        {
+          "doc": "fleet",
+          "id": "F2",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            2,
+            4,
+            1,
+            3
+          ],
+          "status": "evidence",
+          "cited_page": 2,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 20.926
+        },
+        {
+          "doc": "fleet",
+          "id": "F3",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            3,
+            2,
+            4,
+            1
+          ],
+          "status": "evidence",
+          "cited_page": 3,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 177.428
+        },
+        {
+          "doc": "fleet",
+          "id": "F4",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            4,
+            3,
+            2,
+            1
+          ],
+          "status": "evidence",
+          "cited_page": 4,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 19.391
+        },
+        {
+          "doc": "fleet",
+          "id": "F5",
+          "answerable": true,
+          "rank": 2,
+          "retrieved_pages": [
+            2,
+            4,
+            3,
+            1
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 156.982
+        },
+        {
+          "doc": "fleet",
+          "id": "F6",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            3,
+            2,
+            4,
+            1
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 161.75
+        },
+        {
+          "doc": "fleet",
+          "id": "F7",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            3,
+            1,
+            2,
+            4
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 151.68
+        }
+      ]
+    }
+  }
+}

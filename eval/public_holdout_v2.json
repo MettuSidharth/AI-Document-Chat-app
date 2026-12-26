@@ -1,0 +1,265 @@
+{
+  "description": "Two public PDFs, labels authored before candidate inference. Page numbers are physical one-based PDF positions. Positive questions require cited page and span; near-miss questions are intentionally unsupported by the document, not necessarily the world.",
+  "documents": [
+    {
+      "id": "nist",
+      "source": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+      "sha256": "7576edb531d9848825814ee88e28b1795d3a84b435b4b797d3670eafdc4a89f1",
+      "cases": [
+        {
+          "id": "A1",
+          "question": "By what year is the AI RMF formal community review expected?",
+          "pages": [
+            3
+          ],
+          "answers": [
+            "2028"
+          ]
+        },
+        {
+          "id": "A2",
+          "question": "How often will comments on the AI RMF Playbook be integrated?",
+          "pages": [
+            3
+          ],
+          "answers": [
+            "semi-annual basis"
+          ]
+        },
+        {
+          "id": "A3",
+          "question": "Is adoption of the AI RMF intended to be mandatory or voluntary?",
+          "pages": [
+            7,
+            26
+          ],
+          "answers": [
+            "voluntary"
+          ]
+        },
+        {
+          "id": "A4",
+          "question": "Which function applies across all stages of risk management?",
+          "pages": [
+            8,
+            25,
+            27
+          ],
+          "answers": [
+            "GOVERN",
+            "Governance"
+          ]
+        },
+        {
+          "id": "A5",
+          "question": "Which technical specification is cited in the definition of robustness?",
+          "pages": [
+            19
+          ],
+          "answers": [
+            "ISO /IEC TS 5723:2022",
+            "ISO/IEC TS 5723:2022"
+          ]
+        },
+        {
+          "id": "A6",
+          "question": "Which trustworthiness characteristic answers what happened in a system?",
+          "pages": [
+            22
+          ],
+          "answers": [
+            "Transparency"
+          ]
+        },
+        {
+          "id": "A7",
+          "question": "Which two data minimizing methods are offered as examples for privacy-enhanced AI?",
+          "pages": [
+            22
+          ],
+          "answers": [
+            "de-identification and aggregation"
+          ]
+        },
+        {
+          "id": "A8",
+          "question": "What category of bias stems from errors due to non-representative samples?",
+          "pages": [
+            23
+          ],
+          "answers": [
+            "Computational and statistical"
+          ]
+        },
+        {
+          "id": "A9",
+          "question": "After instituting outcomes in GOVERN, which core function would most users start with?",
+          "pages": [
+            26
+          ],
+          "answers": [
+            "MAP"
+          ]
+        },
+        {
+          "id": "A10",
+          "question": "Which MEASURE subcategory requires test sets, metrics and details of TEVV tools to be documented?",
+          "pages": [
+            34
+          ],
+          "answers": [
+            "MEASURE 2.1",
+            "2.1"
+          ]
+        },
+        {
+          "id": "A11",
+          "question": "What exact dollar fee must an organization pay NIST for AI RMF certification?",
+          "pages": [],
+          "answers": []
+        },
+        {
+          "id": "A12",
+          "question": "How many months of mandatory AI RMF compliance training does NIST require?",
+          "pages": [],
+          "answers": []
+        },
+        {
+          "id": "A13",
+          "question": "What numerical accuracy threshold does the AI RMF impose on every AI system?",
+          "pages": [],
+          "answers": []
+        },
+        {
+          "id": "A14",
+          "question": "Which exact commercial software product is mandated for implementing the GOVERN function?",
+          "pages": [],
+          "answers": []
+        },
+        {
+          "id": "A15",
+          "question": "What exact date in 2028 will NIST hold the formal community review?",
+          "pages": [],
+          "answers": []
+        }
+      ]
+    },
+    {
+      "id": "hurricane",
+      "source": "https://www.weather.gov/media/safety/hurricane-safety_flyer.pdf",
+      "sha256": "cc1c0cb8a89159f58d6ace1f6cc2fa00a658bc27144949bca3567a1dd42f8970",
+      "cases": [
+        {
+          "id": "H1",
+          "question": "How many hours in advance is a hurricane watch issued?",
+          "pages": [
+            1
+          ],
+          "answers": [
+            "48 hours"
+          ]
+        },
+        {
+          "id": "H2",
+          "question": "How many hours in advance is a hurricane warning issued?",
+          "pages": [
+            1
+          ],
+          "answers": [
+            "36 hours"
+          ]
+        },
+        {
+          "id": "H3",
+          "question": "What outdoor drainage components should be cleared before hurricane season?",
+          "pages": [
+            1
+          ],
+          "answers": [
+            "rain gutters and downspouts"
+          ]
+        },
+        {
+          "id": "H4",
+          "question": "Besides friends and relatives, what kind of motel is recommended if evacuating?",
+          "pages": [
+            1
+          ],
+          "answers": [
+            "low-rise inland motel"
+          ]
+        },
+        {
+          "id": "H5",
+          "question": "If staying in a home, what is the recommended refrigerator setting?",
+          "pages": [
+            2
+          ],
+          "answers": [
+            "maximum cold"
+          ]
+        },
+        {
+          "id": "H6",
+          "question": "How many inches of moving water can sweep you off your feet?",
+          "pages": [
+            2
+          ],
+          "answers": [
+            "6 inches"
+          ]
+        },
+        {
+          "id": "H7",
+          "question": "What light source should be used to inspect for damage after the storm?",
+          "pages": [
+            2
+          ],
+          "answers": [
+            "flashlight"
+          ]
+        },
+        {
+          "id": "H8",
+          "question": "What weather phenomenon is often spawned by hurricanes?",
+          "pages": [
+            2
+          ],
+          "answers": [
+            "Tornadoes"
+          ]
+        },
+        {
+          "id": "H9",
+          "question": "What exact hurricane category is forecast to make landfall in Miami tomorrow?",
+          "pages": [],
+          "answers": []
+        },
+        {
+          "id": "H10",
+          "question": "What is the price in dollars of the NOAA Weather Radio mentioned in this flyer?",
+          "pages": [],
+          "answers": []
+        },
+        {
+          "id": "H11",
+          "question": "What is the exact address of the official hurricane shelter in Tampa?",
+          "pages": [],
+          "answers": []
+        },
+        {
+          "id": "H12",
+          "question": "How many gallons of drinking water per person per day does this flyer specify?",
+          "pages": [],
+          "answers": []
+        },
+        {
+          "id": "H13",
+          "question": "What generator wattage does this flyer require for a refrigerator?",
+          "pages": [],
+          "answers": []
+        }
+      ]
+    }
+  ]
+}

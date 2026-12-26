@@ -1,0 +1,1732 @@
+{
+  "cases_sha256": "b7344b17860ab3dbda5ee1549ac541090734c635ee698e1a08596353d0188fe3",
+  "model": "deepset/minilm-uncased-squad2",
+  "revision": "934656cdda79824eabf503ed56e15c01ddbdbe3f",
+  "packages": {
+    "numpy": "2.3.5",
+    "pypdf": "6.21.4",
+    "reportlab": "4.4.10",
+    "nltk": "3.9.2",
+    "torch": "2.7.1+cpu",
+    "sentence-transformers": "4.1.0",
+    "faiss-cpu": "1.11.0",
+    "transformers": "4.52.4"
+  },
+  "documents": [
+    {
+      "id": "event",
+      "source": null,
+      "sha256": "58eed33b73dd9a4232d25de8f1225c36d06605e07700aea4f726dc2ba07ea48e",
+      "pages": 5,
+      "chunks": 5,
+      "structured_chunks": 5,
+      "build_ms": 127.359
+    },
+    {
+      "id": "energy",
+      "source": null,
+      "sha256": "6e5a1199c16daafe7e697e6ab7d4988be0be1fd659c1d7341fba6ed723827d3d",
+      "pages": 5,
+      "chunks": 5,
+      "structured_chunks": 5,
+      "build_ms": 166.585
+    },
+    {
+      "id": "course",
+      "source": null,
+      "sha256": "a62a3c734a9bcedf2abaec206c9b243e5001bf5be8999c1f650796f2fe394972",
+      "pages": 5,
+      "chunks": 5,
+      "structured_chunks": 5,
+      "build_ms": 89.984
+    }
+  ],
+  "methods": {
+    "baseline_hybrid3": {
+      "overall": {
+        "answerable": 15,
+        "correct": 11,
+        "unsupported": 6,
+        "unsupported_abstained": 6,
+        "returned": 11,
+        "returned_correct": 11,
+        "page_recall_at_3": 1.0,
+        "page_recall_at_5": null,
+        "literal_returns": 11,
+        "median_ms": 19.036
+      },
+      "per_document": {
+        "event": {
+          "answerable": 5,
+          "correct": 5,
+          "unsupported": 2,
+          "unsupported_abstained": 2,
+          "returned": 5,
+          "returned_correct": 5,
+          "page_recall_at_3": 1.0,
+          "page_recall_at_5": null,
+          "literal_returns": 5,
+          "median_ms": 18.62
+        },
+        "energy": {
+          "answerable": 5,
+          "correct": 3,
+          "unsupported": 2,
+          "unsupported_abstained": 2,
+          "returned": 3,
+          "returned_correct": 3,
+          "page_recall_at_3": 1.0,
+          "page_recall_at_5": null,
+          "literal_returns": 3,
+          "median_ms": 19.511
+        },
+        "course": {
+          "answerable": 5,
+          "correct": 3,
+          "unsupported": 2,
+          "unsupported_abstained": 2,
+          "returned": 3,
+          "returned_correct": 3,
+          "page_recall_at_3": 1.0,
+          "page_recall_at_5": null,
+          "literal_returns": 3,
+          "median_ms": 19.036
+        }
+      },
+      "rows": [
+        {
+          "doc": "event",
+          "id": "E1",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            1,
+            5,
+            3
+          ],
+          "status": "evidence",
+          "cited_page": 1,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 15.759
+        },
+        {
+          "doc": "event",
+          "id": "E2",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            2,
+            5,
+            3
+          ],
+          "status": "evidence",
+          "cited_page": 2,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 18.62
+        },
+        {
+          "doc": "event",
+          "id": "E3",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            3,
+            4,
+            1
+          ],
+          "status": "evidence",
+          "cited_page": 3,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 22.184
+        },
+        {
+          "doc": "event",
+          "id": "E4",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            4,
+            5,
+            3
+          ],
+          "status": "evidence",
+          "cited_page": 4,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 16.957
+        },
+        {
+          "doc": "event",
+          "id": "E5",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            5,
+            2,
+            1
+          ],
+          "status": "evidence",
+          "cited_page": 5,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 15.96
+        },
+        {
+          "doc": "event",
+          "id": "E6",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            1,
+            2,
+            5
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 21.617
+        },
+        {
+          "doc": "event",
+          "id": "E7",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            4,
+            2,
+            5
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 19.855
+        },
+        {
+          "doc": "energy",
+          "id": "S1",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            1,
+            4,
+            2
+          ],
+          "status": "evidence",
+          "cited_page": 1,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 26.551
+        },
+        {
+          "doc": "energy",
+          "id": "S2",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            2,
+            3,
+            1
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 22.335
+        },
+        {
+          "doc": "energy",
+          "id": "S3",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            3,
+            4,
+            1
+          ],
+          "status": "evidence",
+          "cited_page": 3,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 17.516
+        },
+        {
+          "doc": "energy",
+          "id": "S4",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            4,
+            3,
+            1
+          ],
+          "status": "evidence",
+          "cited_page": 4,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 18.535
+        },
+        {
+          "doc": "energy",
+          "id": "S5",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            5,
+            3,
+            4
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 17.274
+        },
+        {
+          "doc": "energy",
+          "id": "S6",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            4,
+            5,
+            3
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 19.511
+        },
+        {
+          "doc": "energy",
+          "id": "S7",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            1,
+            2,
+            3
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 27.572
+        },
+        {
+          "doc": "course",
+          "id": "C1",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            1,
+            4,
+            5
+          ],
+          "status": "evidence",
+          "cited_page": 1,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 18.691
+        },
+        {
+          "doc": "course",
+          "id": "C2",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            2,
+            5,
+            4
+          ],
+          "status": "evidence",
+          "cited_page": 2,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 52.223
+        },
+        {
+          "doc": "course",
+          "id": "C3",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            3,
+            1,
+            2
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 50.099
+        },
+        {
+          "doc": "course",
+          "id": "C4",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            4,
+            5,
+            2
+          ],
+          "status": "evidence",
+          "cited_page": 4,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 18.703
+        },
+        {
+          "doc": "course",
+          "id": "C5",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            5,
+            1,
+            2
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 19.839
+        },
+        {
+          "doc": "course",
+          "id": "C6",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            1,
+            5,
+            2
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 19.036
+        },
+        {
+          "doc": "course",
+          "id": "C7",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            1,
+            4,
+            5
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 18.242
+        }
+      ]
+    },
+    "structured_hybrid5": {
+      "overall": {
+        "answerable": 15,
+        "correct": 11,
+        "unsupported": 6,
+        "unsupported_abstained": 6,
+        "returned": 11,
+        "returned_correct": 11,
+        "page_recall_at_3": 1.0,
+        "page_recall_at_5": 1.0,
+        "literal_returns": 11,
+        "median_ms": 21.135
+      },
+      "per_document": {
+        "event": {
+          "answerable": 5,
+          "correct": 5,
+          "unsupported": 2,
+          "unsupported_abstained": 2,
+          "returned": 5,
+          "returned_correct": 5,
+          "page_recall_at_3": 1.0,
+          "page_recall_at_5": 1.0,
+          "literal_returns": 5,
+          "median_ms": 22.717
+        },
+        "energy": {
+          "answerable": 5,
+          "correct": 3,
+          "unsupported": 2,
+          "unsupported_abstained": 2,
+          "returned": 3,
+          "returned_correct": 3,
+          "page_recall_at_3": 1.0,
+          "page_recall_at_5": 1.0,
+          "literal_returns": 3,
+          "median_ms": 21.135
+        },
+        "course": {
+          "answerable": 5,
+          "correct": 3,
+          "unsupported": 2,
+          "unsupported_abstained": 2,
+          "returned": 3,
+          "returned_correct": 3,
+          "page_recall_at_3": 1.0,
+          "page_recall_at_5": 1.0,
+          "literal_returns": 3,
+          "median_ms": 20.993
+        }
+      },
+      "rows": [
+        {
+          "doc": "event",
+          "id": "E1",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            1,
+            5,
+            3,
+            4,
+            2
+          ],
+          "status": "evidence",
+          "cited_page": 1,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 16.063
+        },
+        {
+          "doc": "event",
+          "id": "E2",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            2,
+            5,
+            3,
+            1,
+            4
+          ],
+          "status": "evidence",
+          "cited_page": 2,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 27.01
+        },
+        {
+          "doc": "event",
+          "id": "E3",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            3,
+            4,
+            1,
+            5,
+            2
+          ],
+          "status": "evidence",
+          "cited_page": 3,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 23.402
+        },
+        {
+          "doc": "event",
+          "id": "E4",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            4,
+            5,
+            3,
+            2,
+            1
+          ],
+          "status": "evidence",
+          "cited_page": 4,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 22.717
+        },
+        {
+          "doc": "event",
+          "id": "E5",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            5,
+            2,
+            1,
+            4,
+            3
+          ],
+          "status": "evidence",
+          "cited_page": 5,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 20.61
+        },
+        {
+          "doc": "event",
+          "id": "E6",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            1,
+            2,
+            5,
+            4,
+            3
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 24.135
+        },
+        {
+          "doc": "event",
+          "id": "E7",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            4,
+            2,
+            5,
+            1,
+            3
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 19.931
+        },
+        {
+          "doc": "energy",
+          "id": "S1",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            1,
+            4,
+            2,
+            3,
+            5
+          ],
+          "status": "evidence",
+          "cited_page": 1,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 32.29
+        },
+        {
+          "doc": "energy",
+          "id": "S2",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            2,
+            3,
+            1,
+            4,
+            5
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 23.142
+        },
+        {
+          "doc": "energy",
+          "id": "S3",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            3,
+            4,
+            1,
+            2,
+            5
+          ],
+          "status": "evidence",
+          "cited_page": 3,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 18.478
+        },
+        {
+          "doc": "energy",
+          "id": "S4",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            4,
+            3,
+            1,
+            2,
+            5
+          ],
+          "status": "evidence",
+          "cited_page": 4,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 19.419
+        },
+        {
+          "doc": "energy",
+          "id": "S5",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            5,
+            3,
+            4,
+            1,
+            2
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 21.135
+        },
+        {
+          "doc": "energy",
+          "id": "S6",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            4,
+            5,
+            3,
+            1,
+            2
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 19.014
+        },
+        {
+          "doc": "energy",
+          "id": "S7",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 24.687
+        },
+        {
+          "doc": "course",
+          "id": "C1",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            1,
+            4,
+            5,
+            2,
+            3
+          ],
+          "status": "evidence",
+          "cited_page": 1,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 18.942
+        },
+        {
+          "doc": "course",
+          "id": "C2",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            2,
+            5,
+            4,
+            3,
+            1
+          ],
+          "status": "evidence",
+          "cited_page": 2,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 45.728
+        },
+        {
+          "doc": "course",
+          "id": "C3",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            3,
+            1,
+            2,
+            5,
+            4
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 55.506
+        },
+        {
+          "doc": "course",
+          "id": "C4",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            4,
+            5,
+            2,
+            3,
+            1
+          ],
+          "status": "evidence",
+          "cited_page": 4,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 23.269
+        },
+        {
+          "doc": "course",
+          "id": "C5",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            5,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 19.786
+        },
+        {
+          "doc": "course",
+          "id": "C6",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            1,
+            5,
+            2,
+            3,
+            4
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 19.152
+        },
+        {
+          "doc": "course",
+          "id": "C7",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            1,
+            4,
+            5,
+            2,
+            3
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 20.993
+        }
+      ]
+    },
+    "contextual_margin_8": {
+      "overall": {
+        "answerable": 15,
+        "correct": 13,
+        "unsupported": 6,
+        "unsupported_abstained": 6,
+        "returned": 13,
+        "returned_correct": 13,
+        "page_recall_at_3": 1.0,
+        "page_recall_at_5": 1.0,
+        "literal_returns": 13,
+        "median_ms": 194.472
+      },
+      "per_document": {
+        "event": {
+          "answerable": 5,
+          "correct": 5,
+          "unsupported": 2,
+          "unsupported_abstained": 2,
+          "returned": 5,
+          "returned_correct": 5,
+          "page_recall_at_3": 1.0,
+          "page_recall_at_5": 1.0,
+          "literal_returns": 5,
+          "median_ms": 155.753
+        },
+        "energy": {
+          "answerable": 5,
+          "correct": 3,
+          "unsupported": 2,
+          "unsupported_abstained": 2,
+          "returned": 3,
+          "returned_correct": 3,
+          "page_recall_at_3": 1.0,
+          "page_recall_at_5": 1.0,
+          "literal_returns": 3,
+          "median_ms": 204.244
+        },
+        "course": {
+          "answerable": 5,
+          "correct": 5,
+          "unsupported": 2,
+          "unsupported_abstained": 2,
+          "returned": 5,
+          "returned_correct": 5,
+          "page_recall_at_3": 1.0,
+          "page_recall_at_5": 1.0,
+          "literal_returns": 5,
+          "median_ms": 188.645
+        }
+      },
+      "rows": [
+        {
+          "doc": "event",
+          "id": "E1",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            1,
+            5,
+            3,
+            4,
+            2
+          ],
+          "status": "evidence",
+          "cited_page": 1,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 140.644
+        },
+        {
+          "doc": "event",
+          "id": "E2",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            2,
+            5,
+            3,
+            1,
+            4
+          ],
+          "status": "evidence",
+          "cited_page": 2,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 198.957
+        },
+        {
+          "doc": "event",
+          "id": "E3",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            3,
+            4,
+            1,
+            5,
+            2
+          ],
+          "status": "evidence",
+          "cited_page": 3,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 155.753
+        },
+        {
+          "doc": "event",
+          "id": "E4",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            4,
+            5,
+            3,
+            2,
+            1
+          ],
+          "status": "evidence",
+          "cited_page": 4,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 152.924
+        },
+        {
+          "doc": "event",
+          "id": "E5",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            5,
+            2,
+            1,
+            4,
+            3
+          ],
+          "status": "evidence",
+          "cited_page": 5,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 140.344
+        },
+        {
+          "doc": "event",
+          "id": "E6",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            1,
+            2,
+            5,
+            4,
+            3
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 206.544
+        },
+        {
+          "doc": "event",
+          "id": "E7",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            4,
+            2,
+            5,
+            1,
+            3
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 232.551
+        },
+        {
+          "doc": "energy",
+          "id": "S1",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            1,
+            4,
+            2,
+            3,
+            5
+          ],
+          "status": "evidence",
+          "cited_page": 1,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 225.774
+        },
+        {
+          "doc": "energy",
+          "id": "S2",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            2,
+            3,
+            1,
+            4,
+            5
+          ],
+          "status": "evidence",
+          "cited_page": 2,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 204.244
+        },
+        {
+          "doc": "energy",
+          "id": "S3",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            3,
+            4,
+            1,
+            2,
+            5
+          ],
+          "status": "evidence",
+          "cited_page": 3,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 238.016
+        },
+        {
+          "doc": "energy",
+          "id": "S4",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            4,
+            3,
+            1,
+            2,
+            5
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 239.57
+        },
+        {
+          "doc": "energy",
+          "id": "S5",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            5,
+            3,
+            4,
+            1,
+            2
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 189.559
+        },
+        {
+          "doc": "energy",
+          "id": "S6",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            4,
+            5,
+            3,
+            1,
+            2
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 193.757
+        },
+        {
+          "doc": "energy",
+          "id": "S7",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 194.472
+        },
+        {
+          "doc": "course",
+          "id": "C1",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            1,
+            4,
+            5,
+            2,
+            3
+          ],
+          "status": "evidence",
+          "cited_page": 1,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 188.645
+        },
+        {
+          "doc": "course",
+          "id": "C2",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            2,
+            5,
+            4,
+            3,
+            1
+          ],
+          "status": "evidence",
+          "cited_page": 2,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 386.42
+        },
+        {
+          "doc": "course",
+          "id": "C3",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            3,
+            1,
+            2,
+            5,
+            4
+          ],
+          "status": "evidence",
+          "cited_page": 3,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 243.797
+        },
+        {
+          "doc": "course",
+          "id": "C4",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            4,
+            5,
+            2,
+            3,
+            1
+          ],
+          "status": "evidence",
+          "cited_page": 4,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 174.019
+        },
+        {
+          "doc": "course",
+          "id": "C5",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            5,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "evidence",
+          "cited_page": 5,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 180.077
+        },
+        {
+          "doc": "course",
+          "id": "C6",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            1,
+            5,
+            2,
+            3,
+            4
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 167.392
+        },
+        {
+          "doc": "course",
+          "id": "C7",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            1,
+            4,
+            5,
+            2,
+            3
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 223.886
+        }
+      ]
+    },
+    "structured_fallback_8": {
+      "overall": {
+        "answerable": 15,
+        "correct": 14,
+        "unsupported": 6,
+        "unsupported_abstained": 6,
+        "returned": 14,
+        "returned_correct": 14,
+        "page_recall_at_3": 1.0,
+        "page_recall_at_5": 1.0,
+        "literal_returns": 14,
+        "median_ms": 45.728
+      },
+      "per_document": {
+        "event": {
+          "answerable": 5,
+          "correct": 5,
+          "unsupported": 2,
+          "unsupported_abstained": 2,
+          "returned": 5,
+          "returned_correct": 5,
+          "page_recall_at_3": 1.0,
+          "page_recall_at_5": 1.0,
+          "literal_returns": 5,
+          "median_ms": 23.402
+        },
+        "energy": {
+          "answerable": 5,
+          "correct": 4,
+          "unsupported": 2,
+          "unsupported_abstained": 2,
+          "returned": 4,
+          "returned_correct": 4,
+          "page_recall_at_3": 1.0,
+          "page_recall_at_5": 1.0,
+          "literal_returns": 4,
+          "median_ms": 189.559
+        },
+        "course": {
+          "answerable": 5,
+          "correct": 5,
+          "unsupported": 2,
+          "unsupported_abstained": 2,
+          "returned": 5,
+          "returned_correct": 5,
+          "page_recall_at_3": 1.0,
+          "page_recall_at_5": 1.0,
+          "literal_returns": 5,
+          "median_ms": 167.392
+        }
+      },
+      "rows": [
+        {
+          "doc": "event",
+          "id": "E1",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            1,
+            5,
+            3,
+            4,
+            2
+          ],
+          "status": "evidence",
+          "cited_page": 1,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 16.063
+        },
+        {
+          "doc": "event",
+          "id": "E2",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            2,
+            5,
+            3,
+            1,
+            4
+          ],
+          "status": "evidence",
+          "cited_page": 2,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 27.01
+        },
+        {
+          "doc": "event",
+          "id": "E3",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            3,
+            4,
+            1,
+            5,
+            2
+          ],
+          "status": "evidence",
+          "cited_page": 3,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 23.402
+        },
+        {
+          "doc": "event",
+          "id": "E4",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            4,
+            5,
+            3,
+            2,
+            1
+          ],
+          "status": "evidence",
+          "cited_page": 4,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 22.717
+        },
+        {
+          "doc": "event",
+          "id": "E5",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            5,
+            2,
+            1,
+            4,
+            3
+          ],
+          "status": "evidence",
+          "cited_page": 5,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 20.61
+        },
+        {
+          "doc": "event",
+          "id": "E6",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            1,
+            2,
+            5,
+            4,
+            3
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 206.544
+        },
+        {
+          "doc": "event",
+          "id": "E7",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            4,
+            2,
+            5,
+            1,
+            3
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 232.551
+        },
+        {
+          "doc": "energy",
+          "id": "S1",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            1,
+            4,
+            2,
+            3,
+            5
+          ],
+          "status": "evidence",
+          "cited_page": 1,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 32.29
+        },
+        {
+          "doc": "energy",
+          "id": "S2",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            2,
+            3,
+            1,
+            4,
+            5
+          ],
+          "status": "evidence",
+          "cited_page": 2,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 204.244
+        },
+        {
+          "doc": "energy",
+          "id": "S3",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            3,
+            4,
+            1,
+            2,
+            5
+          ],
+          "status": "evidence",
+          "cited_page": 3,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 18.478
+        },
+        {
+          "doc": "energy",
+          "id": "S4",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            4,
+            3,
+            1,
+            2,
+            5
+          ],
+          "status": "evidence",
+          "cited_page": 4,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 19.419
+        },
+        {
+          "doc": "energy",
+          "id": "S5",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            5,
+            3,
+            4,
+            1,
+            2
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 189.559
+        },
+        {
+          "doc": "energy",
+          "id": "S6",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            4,
+            5,
+            3,
+            1,
+            2
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 193.757
+        },
+        {
+          "doc": "energy",
+          "id": "S7",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 194.472
+        },
+        {
+          "doc": "course",
+          "id": "C1",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            1,
+            4,
+            5,
+            2,
+            3
+          ],
+          "status": "evidence",
+          "cited_page": 1,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 18.942
+        },
+        {
+          "doc": "course",
+          "id": "C2",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            2,
+            5,
+            4,
+            3,
+            1
+          ],
+          "status": "evidence",
+          "cited_page": 2,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 45.728
+        },
+        {
+          "doc": "course",
+          "id": "C3",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            3,
+            1,
+            2,
+            5,
+            4
+          ],
+          "status": "evidence",
+          "cited_page": 3,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 243.797
+        },
+        {
+          "doc": "course",
+          "id": "C4",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            4,
+            5,
+            2,
+            3,
+            1
+          ],
+          "status": "evidence",
+          "cited_page": 4,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 23.269
+        },
+        {
+          "doc": "course",
+          "id": "C5",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            5,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "evidence",
+          "cited_page": 5,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 180.077
+        },
+        {
+          "doc": "course",
+          "id": "C6",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            1,
+            5,
+            2,
+            3,
+            4
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 167.392
+        },
+        {
+          "doc": "course",
+          "id": "C7",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            1,
+            4,
+            5,
+            2,
+            3
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 223.886
+        }
+      ]
+    }
+  }
+}
