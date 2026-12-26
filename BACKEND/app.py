@@ -11,8 +11,11 @@ from .retrieval import (DocumentIndex,DenseEmbedder,extract_pdf,chunk_pages,
                         answer_from_evidence,InvalidPDF,MAX_BYTES)
 from .structured import extract_structured_pdf, structured_chunks, StemmedIndex, structured_answer
 from .span_qa import SpanReader, contextual_span
-app=FastAPI(title="PDF Evidence Assistant",version="2.1")
+from .multi import possible_differences
+from typing import Annotated
+app=FastAPI(title="PDF Evidence Assistant",version="2.2")
 MAX_DOCUMENTS=12
+MAX_QUERY_DOCUMENTS=8
 TTL_SECONDS=3600
 store=OrderedDict()
 lock=RLock()
@@ -51,6 +54,12 @@ def lookup(doc_id):
         store.move_to_end(doc_id)
         return store[doc_id][0]
 
+def safe_filename(filename):
+    # Display-only metadata; never a filesystem path. Strip control/bidi characters.
+    name=(filename or "Uploaded PDF").replace("\\", "/").rsplit("/",1)[-1]
+    name="".join(c for c in name if c.isprintable())[:180].strip()
+    return name or "Uploaded PDF"
+
 def read_upload(file,structured=False):
     try:
         data=file.file.read(MAX_BYTES+1)
@@ -71,27 +80,38 @@ def index_pdf(file:UploadFile=File(...)):
         with lock:
             idx=(StemmedIndex if mode!="legacy" else DocumentIndex)(chunks,get_embedder())
             idx.answer_mode=mode
+            idx.document_name=safe_filename(file.filename)
     except Exception as err:raise HTTPException(503,"Retrieval model unavailable. Check local model setup or explicitly select lexical mode.") from err
     doc_id=uuid4().hex
     with lock:
         purge()
         while len(store)>=MAX_DOCUMENTS:store.popitem(last=False)
         store[doc_id]=(idx,time.monotonic())
-    return {"document_id":doc_id,"total_chunks":len(chunks),"pages":len(pages),"retrieval":"hybrid" if idx.dense is not None else "lexical","answer_mode":mode}
+    return {"document_id":doc_id,"filename":idx.document_name,"total_chunks":len(chunks),"pages":len(pages),"retrieval":"hybrid" if idx.dense is not None else "lexical","answer_mode":mode}
 
 class QueryRequest(BaseModel):
     document_id:str=Field(min_length=32,max_length=32,pattern=r"^[0-9a-f]+$")
     question:str=Field(min_length=2,max_length=500)
     top_k:int|None=Field(default=None,ge=1,le=10)
 
+DocumentId=Annotated[str,Field(min_length=32,max_length=32,pattern=r"^[0-9a-f]+$")]
+
+class MultiQueryRequest(BaseModel):
+    document_ids:list[DocumentId]=Field(min_length=1,max_length=MAX_QUERY_DOCUMENTS)
+    question:str=Field(min_length=2,max_length=500)
+    top_k:int|None=Field(default=None,ge=1,le=10)
+
+def retrieve_index(index,question,top_k,for_answer=False):
+    mode=getattr(index,"answer_mode","legacy")
+    k=top_k if top_k is not None else (5 if for_answer and mode!="legacy" else 3)
+    with lock:results=index.rank(question,k)
+    return results,mode
+
 def retrieve(query,for_answer=False):
     question=query.question.strip()
     if len(question)<2:raise HTTPException(422,"Question must contain text.")
     index=lookup(query.document_id)
-    # Prevent simultaneous model inference on a shared CPU model.
-    mode=getattr(index,"answer_mode","legacy")
-    k=query.top_k if query.top_k is not None else (5 if for_answer and mode!="legacy" else 3)
-    with lock:results=index.rank(question,k)
+    results,mode=retrieve_index(index,question,query.top_k,for_answer)
     return question,results,mode
 
 @app.post("/search")
@@ -103,12 +123,60 @@ def search_document(query:QueryRequest):
 def ask_document(query:QueryRequest):
     start=time.perf_counter()
     q,result,mode=retrieve(query,for_answer=True)
+    answer=answer_results(q,result,mode)
+    return {"question":q,**answer,"answer_mode":mode,"latency_ms":round((time.perf_counter()-start)*1000,3)}
+
+def answer_results(q,result,mode):
     answer=(answer_from_evidence if mode=="legacy" else structured_answer)(q,result)
     if mode=="span_fallback" and answer["status"]=="abstained" and result:
         try:
             with lock:answer=contextual_span(q,get_span_reader().candidates(q,result),8.0)
         except Exception as err:raise HTTPException(503,"Experimental QA reader unavailable; use structured mode or check the model cache.") from err
-    return {"question":q,**answer,"answer_mode":mode,"latency_ms":round((time.perf_counter()-start)*1000,3)}
+    return answer
+
+def selected_indexes(query):
+    q=query.question.strip()
+    if len(q)<2:raise HTTPException(422,"Question must contain text.")
+    ids=query.document_ids
+    if len(set(ids))!=len(ids):raise HTTPException(422,"Select each document only once.")
+    # Validate the entire selection before retrieving any evidence; absent or
+    # expired IDs must not produce a misleading partial result.
+    with lock:
+        purge()
+        if any(doc_id not in store for doc_id in ids):
+            raise HTTPException(404,"One or more selected documents expired or were removed. Re-upload and retry.")
+        selected=[(doc_id,store[doc_id][0]) for doc_id in ids]
+        for doc_id in ids:store.move_to_end(doc_id)
+    return q,selected
+
+def provenance(doc_id,index):
+    return {"document_id":doc_id,"filename":getattr(index,"document_name","Uploaded PDF")}
+
+@app.post("/search_many")
+def search_many(query:MultiQueryRequest):
+    q,selected=selected_indexes(query)
+    groups=[]
+    for doc_id,index in selected:
+        meta=provenance(doc_id,index)
+        results,mode=retrieve_index(index,q,query.top_k)
+        groups.append({**meta,"answer_mode":mode,"results":[{**r,**meta} for r in results]})
+    return {"query":q,"documents":groups,"ranking":"per_document","top_k_scope":"per_document"}
+
+@app.post("/ask_many")
+def ask_many(query:MultiQueryRequest):
+    start=time.perf_counter()
+    q,selected=selected_indexes(query)
+    groups=[]
+    for doc_id,index in selected:
+        meta=provenance(doc_id,index)
+        results,mode=retrieve_index(index,q,query.top_k,True)
+        answer=answer_results(q,results,mode)
+        groups.append({**answer,**meta,"answer_mode":mode,"sources":[{**s,**meta} for s in answer["sources"]]})
+    count=sum(g["status"]=="evidence" for g in groups)
+    return {"question":q,"status":"evidence" if count else "abstained",
+            "documents":groups,"documents_with_evidence":count,"documents_searched":len(groups),
+            "comparison_flags":possible_differences(groups),"ranking":"per_document",
+            "latency_ms":round((time.perf_counter()-start)*1000,3)}
 
 @app.delete("/documents/{doc_id}")
 def remove_document(doc_id:str):
