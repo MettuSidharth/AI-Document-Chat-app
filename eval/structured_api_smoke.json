@@ -1,0 +1,30 @@
+{
+  "entrypoint": "FastAPI TestClient with actual pinned local models and real NASA PDF; not HTTP network timing",
+  "mode": "span_fallback",
+  "pages": 72,
+  "chunks": 165,
+  "rows": [
+    {
+      "question": "What time EDT was the Mars 2020 launch?",
+      "status": "evidence",
+      "page": 14,
+      "correct": true,
+      "latency_ms": 1146.25
+    },
+    {
+      "question": "How many photos did Mariner 4 return?",
+      "status": "evidence",
+      "page": 69,
+      "correct": true,
+      "latency_ms": 50.094
+    },
+    {
+      "question": "What is the Wi-Fi password for the Perseverance rover?",
+      "status": "abstained",
+      "page": null,
+      "correct": true,
+      "latency_ms": 1009.682
+    }
+  ],
+  "lookup_after_delete_404": true
+}

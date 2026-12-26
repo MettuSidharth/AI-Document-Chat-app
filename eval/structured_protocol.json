@@ -1,0 +1,7 @@
+{
+  "development": "NASA 13 known diagnostic cases; not a fresh test. Experimented with margins 2,5,8 on NASA. Freeze the highest identical-performing margin 8 before running NIST and NWS holdout.",
+  "frozen_holdout_sha256": "c3970a7f6a86d8349061b6c0d13cd0072e23b08fd7b7d44f4e39d831a492a1a7",
+  "candidate": "Stemmed BM25 + MiniLM RRF top 5; structure-aware sentence/row quote with original rare-anchor screen, optionally contextual span fallback using fixed margin 8. Published default will be selected conservatively by comparative correctness, unsupported false answers and latency; no further tuning on new holdout.",
+  "score": "Same physical page and normalized labelled span contained in returned contextual quote (not exact QA span correctness or entailment); unsupported questions must abstain. Report every method including rejected ones. Top-3 page recall for all; use top-5 only for candidate methods.",
+  "excluded_pdf": "Europa Clipper press kit exceeded existing 15 MiB upload limit; not admitted to benchmark."
+}

@@ -1,0 +1,2165 @@
+{
+  "cases_sha256": "c3970a7f6a86d8349061b6c0d13cd0072e23b08fd7b7d44f4e39d831a492a1a7",
+  "model": "deepset/minilm-uncased-squad2",
+  "revision": "934656cdda79824eabf503ed56e15c01ddbdbe3f",
+  "packages": {
+    "numpy": "2.3.5",
+    "pypdf": "6.21.4",
+    "reportlab": "4.4.10",
+    "nltk": "3.9.2",
+    "torch": "2.7.1+cpu",
+    "sentence-transformers": "4.1.0",
+    "faiss-cpu": "1.11.0",
+    "transformers": "4.52.4"
+  },
+  "documents": [
+    {
+      "id": "nist",
+      "source": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+      "sha256": "7576edb531d9848825814ee88e28b1795d3a84b435b4b797d3670eafdc4a89f1",
+      "pages": 48,
+      "chunks": 120,
+      "structured_chunks": 164,
+      "build_ms": 13850.05
+    },
+    {
+      "id": "hurricane",
+      "source": "https://www.weather.gov/media/safety/hurricane-safety_flyer.pdf",
+      "sha256": "cc1c0cb8a89159f58d6ace1f6cc2fa00a658bc27144949bca3567a1dd42f8970",
+      "pages": 2,
+      "chunks": 7,
+      "structured_chunks": 8,
+      "build_ms": 883.006
+    }
+  ],
+  "methods": {
+    "baseline_hybrid3": {
+      "overall": {
+        "answerable": 18,
+        "correct": 6,
+        "unsupported": 10,
+        "unsupported_abstained": 10,
+        "returned": 6,
+        "returned_correct": 6,
+        "page_recall_at_3": 0.9444444444444444,
+        "page_recall_at_5": null,
+        "literal_returns": 6,
+        "median_ms": 33.928
+      },
+      "per_document": {
+        "nist": {
+          "answerable": 10,
+          "correct": 3,
+          "unsupported": 5,
+          "unsupported_abstained": 5,
+          "returned": 3,
+          "returned_correct": 3,
+          "page_recall_at_3": 0.9,
+          "page_recall_at_5": null,
+          "literal_returns": 3,
+          "median_ms": 37.148
+        },
+        "hurricane": {
+          "answerable": 8,
+          "correct": 3,
+          "unsupported": 5,
+          "unsupported_abstained": 5,
+          "returned": 3,
+          "returned_correct": 3,
+          "page_recall_at_3": 1.0,
+          "page_recall_at_5": null,
+          "literal_returns": 3,
+          "median_ms": 30.182
+        }
+      },
+      "rows": [
+        {
+          "doc": "nist",
+          "id": "A1",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            3,
+            24,
+            8
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 86.675
+        },
+        {
+          "doc": "nist",
+          "id": "A2",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            3,
+            26,
+            38
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 107.992
+        },
+        {
+          "doc": "nist",
+          "id": "A3",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            7,
+            7,
+            47
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 73.115
+        },
+        {
+          "doc": "nist",
+          "id": "A4",
+          "answerable": true,
+          "rank": 2,
+          "retrieved_pages": [
+            26,
+            27,
+            37
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 37.148
+        },
+        {
+          "doc": "nist",
+          "id": "A5",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            19,
+            19,
+            20
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 272.1
+        },
+        {
+          "doc": "nist",
+          "id": "A6",
+          "answerable": true,
+          "rank": null,
+          "retrieved_pages": [
+            17,
+            17,
+            18
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 40.885
+        },
+        {
+          "doc": "nist",
+          "id": "A7",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            22,
+            17,
+            22
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 61.36
+        },
+        {
+          "doc": "nist",
+          "id": "A8",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            23,
+            23,
+            22
+          ],
+          "status": "evidence",
+          "cited_page": 23,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 26.676
+        },
+        {
+          "doc": "nist",
+          "id": "A9",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            26,
+            25,
+            27
+          ],
+          "status": "evidence",
+          "cited_page": 26,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 39.579
+        },
+        {
+          "doc": "nist",
+          "id": "A10",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            34,
+            33,
+            41
+          ],
+          "status": "evidence",
+          "cited_page": 34,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 30.707
+        },
+        {
+          "doc": "nist",
+          "id": "A11",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            26,
+            24,
+            47
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 29.639
+        },
+        {
+          "doc": "nist",
+          "id": "A12",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            41,
+            28,
+            14
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 27.761
+        },
+        {
+          "doc": "nist",
+          "id": "A13",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            19,
+            24,
+            8
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 26.829
+        },
+        {
+          "doc": "nist",
+          "id": "A14",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            4,
+            29,
+            26
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 24.945
+        },
+        {
+          "doc": "nist",
+          "id": "A15",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            3,
+            8,
+            3
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 25.901
+        },
+        {
+          "doc": "hurricane",
+          "id": "H1",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            1,
+            1,
+            2
+          ],
+          "status": "evidence",
+          "cited_page": 1,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 26.131
+        },
+        {
+          "doc": "hurricane",
+          "id": "H2",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            1,
+            1,
+            1
+          ],
+          "status": "evidence",
+          "cited_page": 1,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 26.342
+        },
+        {
+          "doc": "hurricane",
+          "id": "H3",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            1,
+            2,
+            2
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 67.967
+        },
+        {
+          "doc": "hurricane",
+          "id": "H4",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            1,
+            1,
+            2
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 28.812
+        },
+        {
+          "doc": "hurricane",
+          "id": "H5",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            2,
+            2,
+            1
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 28.837
+        },
+        {
+          "doc": "hurricane",
+          "id": "H6",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            2,
+            2,
+            1
+          ],
+          "status": "evidence",
+          "cited_page": 2,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 70.769
+        },
+        {
+          "doc": "hurricane",
+          "id": "H7",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            2,
+            2,
+            1
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 30.182
+        },
+        {
+          "doc": "hurricane",
+          "id": "H8",
+          "answerable": true,
+          "rank": 2,
+          "retrieved_pages": [
+            1,
+            2,
+            1
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 26.895
+        },
+        {
+          "doc": "hurricane",
+          "id": "H9",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            1,
+            2,
+            1
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 315.009
+        },
+        {
+          "doc": "hurricane",
+          "id": "H10",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            2,
+            2,
+            1
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 39.367
+        },
+        {
+          "doc": "hurricane",
+          "id": "H11",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            1,
+            2,
+            1
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 111.123
+        },
+        {
+          "doc": "hurricane",
+          "id": "H12",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            2,
+            2,
+            1
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 135.893
+        },
+        {
+          "doc": "hurricane",
+          "id": "H13",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            2,
+            2,
+            1
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 24.186
+        }
+      ]
+    },
+    "structured_hybrid5": {
+      "overall": {
+        "answerable": 18,
+        "correct": 7,
+        "unsupported": 10,
+        "unsupported_abstained": 10,
+        "returned": 7,
+        "returned_correct": 7,
+        "page_recall_at_3": 0.9444444444444444,
+        "page_recall_at_5": 0.9444444444444444,
+        "literal_returns": 7,
+        "median_ms": 48.947
+      },
+      "per_document": {
+        "nist": {
+          "answerable": 10,
+          "correct": 4,
+          "unsupported": 5,
+          "unsupported_abstained": 5,
+          "returned": 4,
+          "returned_correct": 4,
+          "page_recall_at_3": 0.9,
+          "page_recall_at_5": 0.9,
+          "literal_returns": 4,
+          "median_ms": 51.051
+        },
+        "hurricane": {
+          "answerable": 8,
+          "correct": 3,
+          "unsupported": 5,
+          "unsupported_abstained": 5,
+          "returned": 3,
+          "returned_correct": 3,
+          "page_recall_at_3": 1.0,
+          "page_recall_at_5": 1.0,
+          "literal_returns": 3,
+          "median_ms": 34.997
+        }
+      },
+      "rows": [
+        {
+          "doc": "nist",
+          "id": "A1",
+          "answerable": true,
+          "rank": 3,
+          "retrieved_pages": [
+            8,
+            8,
+            3,
+            24,
+            3
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 47.181
+        },
+        {
+          "doc": "nist",
+          "id": "A2",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            3,
+            26,
+            8,
+            26,
+            8
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 51.051
+        },
+        {
+          "doc": "nist",
+          "id": "A3",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            7,
+            7,
+            47,
+            7,
+            7
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 80.87
+        },
+        {
+          "doc": "nist",
+          "id": "A4",
+          "answerable": true,
+          "rank": 2,
+          "retrieved_pages": [
+            26,
+            8,
+            26,
+            37,
+            8
+          ],
+          "status": "evidence",
+          "cited_page": 8,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 103.768
+        },
+        {
+          "doc": "nist",
+          "id": "A5",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            19,
+            19,
+            20,
+            35,
+            12
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 122.669
+        },
+        {
+          "doc": "nist",
+          "id": "A6",
+          "answerable": true,
+          "rank": null,
+          "retrieved_pages": [
+            17,
+            18,
+            17,
+            17,
+            18
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 69.988
+        },
+        {
+          "doc": "nist",
+          "id": "A7",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            22,
+            22,
+            17,
+            22,
+            44
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 72.095
+        },
+        {
+          "doc": "nist",
+          "id": "A8",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            23,
+            45,
+            32,
+            23,
+            45
+          ],
+          "status": "evidence",
+          "cited_page": 23,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 33.352
+        },
+        {
+          "doc": "nist",
+          "id": "A9",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            26,
+            26,
+            25,
+            27,
+            25
+          ],
+          "status": "evidence",
+          "cited_page": 26,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 49.062
+        },
+        {
+          "doc": "nist",
+          "id": "A10",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            34,
+            33,
+            35,
+            33,
+            41
+          ],
+          "status": "evidence",
+          "cited_page": 34,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 178.64
+        },
+        {
+          "doc": "nist",
+          "id": "A11",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            47,
+            26,
+            24,
+            7,
+            8
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 42.718
+        },
+        {
+          "doc": "nist",
+          "id": "A12",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            41,
+            8,
+            12,
+            24,
+            1
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 27.761
+        },
+        {
+          "doc": "nist",
+          "id": "A13",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            19,
+            24,
+            8,
+            6,
+            25
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 30.534
+        },
+        {
+          "doc": "nist",
+          "id": "A14",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            29,
+            26,
+            27,
+            29,
+            46
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 32.127
+        },
+        {
+          "doc": "nist",
+          "id": "A15",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            3,
+            3,
+            8,
+            8,
+            28
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 52.376
+        },
+        {
+          "doc": "hurricane",
+          "id": "H1",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            1,
+            1,
+            2,
+            2,
+            1
+          ],
+          "status": "evidence",
+          "cited_page": 1,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 31.61
+        },
+        {
+          "doc": "hurricane",
+          "id": "H2",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            1,
+            1,
+            1,
+            2,
+            2
+          ],
+          "status": "evidence",
+          "cited_page": 1,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 29.352
+        },
+        {
+          "doc": "hurricane",
+          "id": "H3",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            1,
+            2,
+            2,
+            2,
+            1
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 56.437
+        },
+        {
+          "doc": "hurricane",
+          "id": "H4",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            1,
+            2,
+            1,
+            1,
+            2
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 33.599
+        },
+        {
+          "doc": "hurricane",
+          "id": "H5",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            2,
+            2,
+            1,
+            2,
+            1
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 33.144
+        },
+        {
+          "doc": "hurricane",
+          "id": "H6",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            2,
+            2,
+            1,
+            1,
+            1
+          ],
+          "status": "evidence",
+          "cited_page": 2,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 48.832
+        },
+        {
+          "doc": "hurricane",
+          "id": "H7",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            2,
+            1,
+            2,
+            1,
+            2
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 32.861
+        },
+        {
+          "doc": "hurricane",
+          "id": "H8",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            2,
+            1,
+            1,
+            2,
+            1
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 29.031
+        },
+        {
+          "doc": "hurricane",
+          "id": "H9",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            1,
+            2,
+            1,
+            2,
+            1
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 231.376
+        },
+        {
+          "doc": "hurricane",
+          "id": "H10",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            2,
+            1,
+            2,
+            1,
+            1
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 73.151
+        },
+        {
+          "doc": "hurricane",
+          "id": "H11",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            1,
+            1,
+            2,
+            2,
+            1
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 230.544
+        },
+        {
+          "doc": "hurricane",
+          "id": "H12",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            2,
+            2,
+            2,
+            1,
+            1
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 170.193
+        },
+        {
+          "doc": "hurricane",
+          "id": "H13",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            2,
+            2,
+            2,
+            1,
+            1
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 34.997
+        }
+      ]
+    },
+    "contextual_margin_8": {
+      "overall": {
+        "answerable": 18,
+        "correct": 11,
+        "unsupported": 10,
+        "unsupported_abstained": 10,
+        "returned": 11,
+        "returned_correct": 11,
+        "page_recall_at_3": 0.9444444444444444,
+        "page_recall_at_5": 0.9444444444444444,
+        "literal_returns": 11,
+        "median_ms": 980.145
+      },
+      "per_document": {
+        "nist": {
+          "answerable": 10,
+          "correct": 7,
+          "unsupported": 5,
+          "unsupported_abstained": 5,
+          "returned": 7,
+          "returned_correct": 7,
+          "page_recall_at_3": 0.9,
+          "page_recall_at_5": 0.9,
+          "literal_returns": 7,
+          "median_ms": 1118.093
+        },
+        "hurricane": {
+          "answerable": 8,
+          "correct": 4,
+          "unsupported": 5,
+          "unsupported_abstained": 5,
+          "returned": 4,
+          "returned_correct": 4,
+          "page_recall_at_3": 1.0,
+          "page_recall_at_5": 1.0,
+          "literal_returns": 4,
+          "median_ms": 939.611
+        }
+      },
+      "rows": [
+        {
+          "doc": "nist",
+          "id": "A1",
+          "answerable": true,
+          "rank": 3,
+          "retrieved_pages": [
+            8,
+            8,
+            3,
+            24,
+            3
+          ],
+          "status": "evidence",
+          "cited_page": 3,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 1993.671
+        },
+        {
+          "doc": "nist",
+          "id": "A2",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            3,
+            26,
+            8,
+            26,
+            8
+          ],
+          "status": "evidence",
+          "cited_page": 3,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 1125.95
+        },
+        {
+          "doc": "nist",
+          "id": "A3",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            7,
+            7,
+            47,
+            7,
+            7
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 1427.961
+        },
+        {
+          "doc": "nist",
+          "id": "A4",
+          "answerable": true,
+          "rank": 2,
+          "retrieved_pages": [
+            26,
+            8,
+            26,
+            37,
+            8
+          ],
+          "status": "evidence",
+          "cited_page": 8,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 985.035
+        },
+        {
+          "doc": "nist",
+          "id": "A5",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            19,
+            19,
+            20,
+            35,
+            12
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 1852.562
+        },
+        {
+          "doc": "nist",
+          "id": "A6",
+          "answerable": true,
+          "rank": null,
+          "retrieved_pages": [
+            17,
+            18,
+            17,
+            17,
+            18
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 893.681
+        },
+        {
+          "doc": "nist",
+          "id": "A7",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            22,
+            22,
+            17,
+            22,
+            44
+          ],
+          "status": "evidence",
+          "cited_page": 22,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 919.158
+        },
+        {
+          "doc": "nist",
+          "id": "A8",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            23,
+            45,
+            32,
+            23,
+            45
+          ],
+          "status": "evidence",
+          "cited_page": 23,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 1022.436
+        },
+        {
+          "doc": "nist",
+          "id": "A9",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            26,
+            26,
+            25,
+            27,
+            25
+          ],
+          "status": "evidence",
+          "cited_page": 26,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 1276.562
+        },
+        {
+          "doc": "nist",
+          "id": "A10",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            34,
+            33,
+            35,
+            33,
+            41
+          ],
+          "status": "evidence",
+          "cited_page": 34,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 1909.208
+        },
+        {
+          "doc": "nist",
+          "id": "A11",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            47,
+            26,
+            24,
+            7,
+            8
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 1118.093
+        },
+        {
+          "doc": "nist",
+          "id": "A12",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            41,
+            8,
+            12,
+            24,
+            1
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 826.638
+        },
+        {
+          "doc": "nist",
+          "id": "A13",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            19,
+            24,
+            8,
+            6,
+            25
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 846.681
+        },
+        {
+          "doc": "nist",
+          "id": "A14",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            29,
+            26,
+            27,
+            29,
+            46
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 795.875
+        },
+        {
+          "doc": "nist",
+          "id": "A15",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            3,
+            3,
+            8,
+            8,
+            28
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 1192.398
+        },
+        {
+          "doc": "hurricane",
+          "id": "H1",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            1,
+            1,
+            2,
+            2,
+            1
+          ],
+          "status": "evidence",
+          "cited_page": 1,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 968.644
+        },
+        {
+          "doc": "hurricane",
+          "id": "H2",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            1,
+            1,
+            1,
+            2,
+            2
+          ],
+          "status": "evidence",
+          "cited_page": 1,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 881.431
+        },
+        {
+          "doc": "hurricane",
+          "id": "H3",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            1,
+            2,
+            2,
+            2,
+            1
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 975.255
+        },
+        {
+          "doc": "hurricane",
+          "id": "H4",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            1,
+            2,
+            1,
+            1,
+            2
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 778.155
+        },
+        {
+          "doc": "hurricane",
+          "id": "H5",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            2,
+            2,
+            1,
+            2,
+            1
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 1349.368
+        },
+        {
+          "doc": "hurricane",
+          "id": "H6",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            2,
+            2,
+            1,
+            1,
+            1
+          ],
+          "status": "evidence",
+          "cited_page": 2,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 727.628
+        },
+        {
+          "doc": "hurricane",
+          "id": "H7",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            2,
+            1,
+            2,
+            1,
+            2
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 821.769
+        },
+        {
+          "doc": "hurricane",
+          "id": "H8",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            2,
+            1,
+            1,
+            2,
+            1
+          ],
+          "status": "evidence",
+          "cited_page": 2,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 939.611
+        },
+        {
+          "doc": "hurricane",
+          "id": "H9",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            1,
+            2,
+            1,
+            2,
+            1
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 1394.579
+        },
+        {
+          "doc": "hurricane",
+          "id": "H10",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            2,
+            1,
+            2,
+            1,
+            1
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 1250.849
+        },
+        {
+          "doc": "hurricane",
+          "id": "H11",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            1,
+            1,
+            2,
+            2,
+            1
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 2045.612
+        },
+        {
+          "doc": "hurricane",
+          "id": "H12",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            2,
+            2,
+            2,
+            1,
+            1
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 790.642
+        },
+        {
+          "doc": "hurricane",
+          "id": "H13",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            2,
+            2,
+            2,
+            1,
+            1
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 724.993
+        }
+      ]
+    },
+    "structured_fallback_8": {
+      "overall": {
+        "answerable": 18,
+        "correct": 11,
+        "unsupported": 10,
+        "unsupported_abstained": 10,
+        "returned": 11,
+        "returned_correct": 11,
+        "page_recall_at_3": 0.9444444444444444,
+        "page_recall_at_5": 0.9444444444444444,
+        "literal_returns": 11,
+        "median_ms": 870.181
+      },
+      "per_document": {
+        "nist": {
+          "answerable": 10,
+          "correct": 7,
+          "unsupported": 5,
+          "unsupported_abstained": 5,
+          "returned": 7,
+          "returned_correct": 7,
+          "page_recall_at_3": 0.9,
+          "page_recall_at_5": 0.9,
+          "literal_returns": 7,
+          "median_ms": 893.681
+        },
+        "hurricane": {
+          "answerable": 8,
+          "correct": 4,
+          "unsupported": 5,
+          "unsupported_abstained": 5,
+          "returned": 4,
+          "returned_correct": 4,
+          "page_recall_at_3": 1.0,
+          "page_recall_at_5": 1.0,
+          "literal_returns": 4,
+          "median_ms": 821.769
+        }
+      },
+      "rows": [
+        {
+          "doc": "nist",
+          "id": "A1",
+          "answerable": true,
+          "rank": 3,
+          "retrieved_pages": [
+            8,
+            8,
+            3,
+            24,
+            3
+          ],
+          "status": "evidence",
+          "cited_page": 3,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 1993.671
+        },
+        {
+          "doc": "nist",
+          "id": "A2",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            3,
+            26,
+            8,
+            26,
+            8
+          ],
+          "status": "evidence",
+          "cited_page": 3,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 1125.95
+        },
+        {
+          "doc": "nist",
+          "id": "A3",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            7,
+            7,
+            47,
+            7,
+            7
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 1427.961
+        },
+        {
+          "doc": "nist",
+          "id": "A4",
+          "answerable": true,
+          "rank": 2,
+          "retrieved_pages": [
+            26,
+            8,
+            26,
+            37,
+            8
+          ],
+          "status": "evidence",
+          "cited_page": 8,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 103.768
+        },
+        {
+          "doc": "nist",
+          "id": "A5",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            19,
+            19,
+            20,
+            35,
+            12
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 1852.562
+        },
+        {
+          "doc": "nist",
+          "id": "A6",
+          "answerable": true,
+          "rank": null,
+          "retrieved_pages": [
+            17,
+            18,
+            17,
+            17,
+            18
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 893.681
+        },
+        {
+          "doc": "nist",
+          "id": "A7",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            22,
+            22,
+            17,
+            22,
+            44
+          ],
+          "status": "evidence",
+          "cited_page": 22,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 919.158
+        },
+        {
+          "doc": "nist",
+          "id": "A8",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            23,
+            45,
+            32,
+            23,
+            45
+          ],
+          "status": "evidence",
+          "cited_page": 23,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 33.352
+        },
+        {
+          "doc": "nist",
+          "id": "A9",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            26,
+            26,
+            25,
+            27,
+            25
+          ],
+          "status": "evidence",
+          "cited_page": 26,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 49.062
+        },
+        {
+          "doc": "nist",
+          "id": "A10",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            34,
+            33,
+            35,
+            33,
+            41
+          ],
+          "status": "evidence",
+          "cited_page": 34,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 178.64
+        },
+        {
+          "doc": "nist",
+          "id": "A11",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            47,
+            26,
+            24,
+            7,
+            8
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 1118.093
+        },
+        {
+          "doc": "nist",
+          "id": "A12",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            41,
+            8,
+            12,
+            24,
+            1
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 826.638
+        },
+        {
+          "doc": "nist",
+          "id": "A13",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            19,
+            24,
+            8,
+            6,
+            25
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 846.681
+        },
+        {
+          "doc": "nist",
+          "id": "A14",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            29,
+            26,
+            27,
+            29,
+            46
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 795.875
+        },
+        {
+          "doc": "nist",
+          "id": "A15",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            3,
+            3,
+            8,
+            8,
+            28
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 1192.398
+        },
+        {
+          "doc": "hurricane",
+          "id": "H1",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            1,
+            1,
+            2,
+            2,
+            1
+          ],
+          "status": "evidence",
+          "cited_page": 1,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 31.61
+        },
+        {
+          "doc": "hurricane",
+          "id": "H2",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            1,
+            1,
+            1,
+            2,
+            2
+          ],
+          "status": "evidence",
+          "cited_page": 1,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 29.352
+        },
+        {
+          "doc": "hurricane",
+          "id": "H3",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            1,
+            2,
+            2,
+            2,
+            1
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 975.255
+        },
+        {
+          "doc": "hurricane",
+          "id": "H4",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            1,
+            2,
+            1,
+            1,
+            2
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 778.155
+        },
+        {
+          "doc": "hurricane",
+          "id": "H5",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            2,
+            2,
+            1,
+            2,
+            1
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 1349.368
+        },
+        {
+          "doc": "hurricane",
+          "id": "H6",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            2,
+            2,
+            1,
+            1,
+            1
+          ],
+          "status": "evidence",
+          "cited_page": 2,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 48.832
+        },
+        {
+          "doc": "hurricane",
+          "id": "H7",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            2,
+            1,
+            2,
+            1,
+            2
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 821.769
+        },
+        {
+          "doc": "hurricane",
+          "id": "H8",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            2,
+            1,
+            1,
+            2,
+            1
+          ],
+          "status": "evidence",
+          "cited_page": 2,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 939.611
+        },
+        {
+          "doc": "hurricane",
+          "id": "H9",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            1,
+            2,
+            1,
+            2,
+            1
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 1394.579
+        },
+        {
+          "doc": "hurricane",
+          "id": "H10",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            2,
+            1,
+            2,
+            1,
+            1
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 1250.849
+        },
+        {
+          "doc": "hurricane",
+          "id": "H11",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            1,
+            1,
+            2,
+            2,
+            1
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 2045.612
+        },
+        {
+          "doc": "hurricane",
+          "id": "H12",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            2,
+            2,
+            2,
+            1,
+            1
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 790.642
+        },
+        {
+          "doc": "hurricane",
+          "id": "H13",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            2,
+            2,
+            2,
+            1,
+            1
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 724.993
+        }
+      ]
+    }
+  }
+}

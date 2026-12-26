@@ -1,0 +1,2114 @@
+{
+  "cases_sha256": "b186fd14a829183cd9cec2e784ad40dc71ff8887f4829188a2ab9f92540efd3c",
+  "model": "deepset/minilm-uncased-squad2",
+  "revision": "934656cdda79824eabf503ed56e15c01ddbdbe3f",
+  "packages": {
+    "numpy": "2.3.5",
+    "pypdf": "6.21.4",
+    "reportlab": "4.4.10",
+    "nltk": "3.9.2",
+    "torch": "2.7.1+cpu",
+    "sentence-transformers": "4.1.0",
+    "faiss-cpu": "1.11.0",
+    "transformers": "4.52.4"
+  },
+  "documents": [
+    {
+      "id": "nasa",
+      "source": "https://science.nasa.gov/wp-content/uploads/2024/03/45585_mars_2020_landing_press_kit.pdf",
+      "sha256": "ebf82bfe195b328c01a173ac27ca2c0f8e1589ad0af534fc674be14dfd4e52e2",
+      "pages": 72,
+      "chunks": 130,
+      "structured_chunks": 165,
+      "build_ms": 26238.447
+    }
+  ],
+  "methods": {
+    "baseline_hybrid3": {
+      "overall": {
+        "answerable": 10,
+        "correct": 6,
+        "unsupported": 3,
+        "unsupported_abstained": 3,
+        "returned": 7,
+        "returned_correct": 6,
+        "page_recall_at_3": 0.9,
+        "page_recall_at_5": null,
+        "literal_returns": 7,
+        "median_ms": 24.305
+      },
+      "per_document": {
+        "nasa": {
+          "answerable": 10,
+          "correct": 6,
+          "unsupported": 3,
+          "unsupported_abstained": 3,
+          "returned": 7,
+          "returned_correct": 6,
+          "page_recall_at_3": 0.9,
+          "page_recall_at_5": null,
+          "literal_returns": 7,
+          "median_ms": 24.305
+        }
+      },
+      "rows": [
+        {
+          "doc": "nasa",
+          "id": "N1",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            38,
+            21,
+            38
+          ],
+          "status": "evidence",
+          "cited_page": 38,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 32.428
+        },
+        {
+          "doc": "nasa",
+          "id": "N2",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            40,
+            41,
+            41
+          ],
+          "status": "evidence",
+          "cited_page": 40,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 26.997
+        },
+        {
+          "doc": "nasa",
+          "id": "N3",
+          "answerable": true,
+          "rank": null,
+          "retrieved_pages": [
+            57,
+            41,
+            29
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 22.783
+        },
+        {
+          "doc": "nasa",
+          "id": "N4",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            58,
+            60,
+            4
+          ],
+          "status": "evidence",
+          "cited_page": 58,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 23.091
+        },
+        {
+          "doc": "nasa",
+          "id": "N5",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            65,
+            62,
+            12
+          ],
+          "status": "evidence",
+          "cited_page": 65,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 25.643
+        },
+        {
+          "doc": "nasa",
+          "id": "N6",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            69,
+            69,
+            70
+          ],
+          "status": "evidence",
+          "cited_page": 69,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 25.444
+        },
+        {
+          "doc": "nasa",
+          "id": "N7",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            35,
+            6,
+            26
+          ],
+          "status": "evidence",
+          "cited_page": 35,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 23.171
+        },
+        {
+          "doc": "nasa",
+          "id": "N8",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            14,
+            15,
+            25
+          ],
+          "status": "evidence",
+          "cited_page": 15,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 26.401
+        },
+        {
+          "doc": "nasa",
+          "id": "N9",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            14,
+            14,
+            17
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 23.492
+        },
+        {
+          "doc": "nasa",
+          "id": "N10",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            5,
+            18,
+            18
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 24.305
+        },
+        {
+          "doc": "nasa",
+          "id": "N11",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            28,
+            41,
+            30
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 24.091
+        },
+        {
+          "doc": "nasa",
+          "id": "N12",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            72,
+            5,
+            36
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 23.464
+        },
+        {
+          "doc": "nasa",
+          "id": "N13",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            28,
+            12,
+            11
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 24.672
+        }
+      ]
+    },
+    "structured_hybrid5": {
+      "overall": {
+        "answerable": 10,
+        "correct": 8,
+        "unsupported": 3,
+        "unsupported_abstained": 3,
+        "returned": 8,
+        "returned_correct": 8,
+        "page_recall_at_3": 1.0,
+        "page_recall_at_5": 1.0,
+        "literal_returns": 8,
+        "median_ms": 28.475
+      },
+      "per_document": {
+        "nasa": {
+          "answerable": 10,
+          "correct": 8,
+          "unsupported": 3,
+          "unsupported_abstained": 3,
+          "returned": 8,
+          "returned_correct": 8,
+          "page_recall_at_3": 1.0,
+          "page_recall_at_5": 1.0,
+          "literal_returns": 8,
+          "median_ms": 28.475
+        }
+      },
+      "rows": [
+        {
+          "doc": "nasa",
+          "id": "N1",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            21,
+            21,
+            38,
+            20,
+            38
+          ],
+          "status": "evidence",
+          "cited_page": 38,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 26.074
+        },
+        {
+          "doc": "nasa",
+          "id": "N2",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            40,
+            41,
+            57,
+            41,
+            41
+          ],
+          "status": "evidence",
+          "cited_page": 40,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 30.568
+        },
+        {
+          "doc": "nasa",
+          "id": "N3",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            50,
+            41,
+            29,
+            13,
+            57
+          ],
+          "status": "evidence",
+          "cited_page": 50,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 25.381
+        },
+        {
+          "doc": "nasa",
+          "id": "N4",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            58,
+            13,
+            4,
+            13,
+            60
+          ],
+          "status": "evidence",
+          "cited_page": 58,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 26.721
+        },
+        {
+          "doc": "nasa",
+          "id": "N5",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            65,
+            62,
+            2,
+            9,
+            12
+          ],
+          "status": "evidence",
+          "cited_page": 65,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 26.04
+        },
+        {
+          "doc": "nasa",
+          "id": "N6",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            69,
+            70,
+            69,
+            70,
+            66
+          ],
+          "status": "evidence",
+          "cited_page": 69,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 25.7
+        },
+        {
+          "doc": "nasa",
+          "id": "N7",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            35,
+            6,
+            6,
+            25,
+            26
+          ],
+          "status": "evidence",
+          "cited_page": 35,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 33.197
+        },
+        {
+          "doc": "nasa",
+          "id": "N8",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            15,
+            14,
+            25,
+            17,
+            16
+          ],
+          "status": "evidence",
+          "cited_page": 15,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 30.092
+        },
+        {
+          "doc": "nasa",
+          "id": "N9",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            14,
+            17,
+            17,
+            20,
+            14
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 28.599
+        },
+        {
+          "doc": "nasa",
+          "id": "N10",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            5,
+            18,
+            3,
+            3,
+            46
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 28.475
+        },
+        {
+          "doc": "nasa",
+          "id": "N11",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            28,
+            41,
+            25,
+            52,
+            67
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 30.469
+        },
+        {
+          "doc": "nasa",
+          "id": "N12",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            72,
+            72,
+            17,
+            17,
+            36
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 25.582
+        },
+        {
+          "doc": "nasa",
+          "id": "N13",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            28,
+            27,
+            12,
+            46,
+            29
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 29.308
+        }
+      ]
+    },
+    "contextual_margin_2": {
+      "overall": {
+        "answerable": 10,
+        "correct": 9,
+        "unsupported": 3,
+        "unsupported_abstained": 3,
+        "returned": 9,
+        "returned_correct": 9,
+        "page_recall_at_3": 1.0,
+        "page_recall_at_5": 1.0,
+        "literal_returns": 9,
+        "median_ms": 754.798
+      },
+      "per_document": {
+        "nasa": {
+          "answerable": 10,
+          "correct": 9,
+          "unsupported": 3,
+          "unsupported_abstained": 3,
+          "returned": 9,
+          "returned_correct": 9,
+          "page_recall_at_3": 1.0,
+          "page_recall_at_5": 1.0,
+          "literal_returns": 9,
+          "median_ms": 754.798
+        }
+      },
+      "rows": [
+        {
+          "doc": "nasa",
+          "id": "N1",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            21,
+            21,
+            38,
+            20,
+            38
+          ],
+          "status": "evidence",
+          "cited_page": 21,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 710.021
+        },
+        {
+          "doc": "nasa",
+          "id": "N2",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            40,
+            41,
+            57,
+            41,
+            41
+          ],
+          "status": "evidence",
+          "cited_page": 40,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 760.273
+        },
+        {
+          "doc": "nasa",
+          "id": "N3",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            50,
+            41,
+            29,
+            13,
+            57
+          ],
+          "status": "evidence",
+          "cited_page": 50,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 754.798
+        },
+        {
+          "doc": "nasa",
+          "id": "N4",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            58,
+            13,
+            4,
+            13,
+            60
+          ],
+          "status": "evidence",
+          "cited_page": 58,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 904.243
+        },
+        {
+          "doc": "nasa",
+          "id": "N5",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            65,
+            62,
+            2,
+            9,
+            12
+          ],
+          "status": "evidence",
+          "cited_page": 65,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 1781.164
+        },
+        {
+          "doc": "nasa",
+          "id": "N6",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            69,
+            70,
+            69,
+            70,
+            66
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 864.323
+        },
+        {
+          "doc": "nasa",
+          "id": "N7",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            35,
+            6,
+            6,
+            25,
+            26
+          ],
+          "status": "evidence",
+          "cited_page": 26,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 740.901
+        },
+        {
+          "doc": "nasa",
+          "id": "N8",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            15,
+            14,
+            25,
+            17,
+            16
+          ],
+          "status": "evidence",
+          "cited_page": 16,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 754.554
+        },
+        {
+          "doc": "nasa",
+          "id": "N9",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            14,
+            17,
+            17,
+            20,
+            14
+          ],
+          "status": "evidence",
+          "cited_page": 14,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 871.948
+        },
+        {
+          "doc": "nasa",
+          "id": "N10",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            5,
+            18,
+            3,
+            3,
+            46
+          ],
+          "status": "evidence",
+          "cited_page": 5,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 677.352
+        },
+        {
+          "doc": "nasa",
+          "id": "N11",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            28,
+            41,
+            25,
+            52,
+            67
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 834.041
+        },
+        {
+          "doc": "nasa",
+          "id": "N12",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            72,
+            72,
+            17,
+            17,
+            36
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 739.21
+        },
+        {
+          "doc": "nasa",
+          "id": "N13",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            28,
+            27,
+            12,
+            46,
+            29
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 733.843
+        }
+      ]
+    },
+    "structured_fallback_2": {
+      "overall": {
+        "answerable": 10,
+        "correct": 10,
+        "unsupported": 3,
+        "unsupported_abstained": 3,
+        "returned": 10,
+        "returned_correct": 10,
+        "page_recall_at_3": 1.0,
+        "page_recall_at_5": 1.0,
+        "literal_returns": 10,
+        "median_ms": 30.568
+      },
+      "per_document": {
+        "nasa": {
+          "answerable": 10,
+          "correct": 10,
+          "unsupported": 3,
+          "unsupported_abstained": 3,
+          "returned": 10,
+          "returned_correct": 10,
+          "page_recall_at_3": 1.0,
+          "page_recall_at_5": 1.0,
+          "literal_returns": 10,
+          "median_ms": 30.568
+        }
+      },
+      "rows": [
+        {
+          "doc": "nasa",
+          "id": "N1",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            21,
+            21,
+            38,
+            20,
+            38
+          ],
+          "status": "evidence",
+          "cited_page": 38,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 26.074
+        },
+        {
+          "doc": "nasa",
+          "id": "N2",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            40,
+            41,
+            57,
+            41,
+            41
+          ],
+          "status": "evidence",
+          "cited_page": 40,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 30.568
+        },
+        {
+          "doc": "nasa",
+          "id": "N3",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            50,
+            41,
+            29,
+            13,
+            57
+          ],
+          "status": "evidence",
+          "cited_page": 50,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 25.381
+        },
+        {
+          "doc": "nasa",
+          "id": "N4",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            58,
+            13,
+            4,
+            13,
+            60
+          ],
+          "status": "evidence",
+          "cited_page": 58,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 26.721
+        },
+        {
+          "doc": "nasa",
+          "id": "N5",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            65,
+            62,
+            2,
+            9,
+            12
+          ],
+          "status": "evidence",
+          "cited_page": 65,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 26.04
+        },
+        {
+          "doc": "nasa",
+          "id": "N6",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            69,
+            70,
+            69,
+            70,
+            66
+          ],
+          "status": "evidence",
+          "cited_page": 69,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 25.7
+        },
+        {
+          "doc": "nasa",
+          "id": "N7",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            35,
+            6,
+            6,
+            25,
+            26
+          ],
+          "status": "evidence",
+          "cited_page": 35,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 33.197
+        },
+        {
+          "doc": "nasa",
+          "id": "N8",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            15,
+            14,
+            25,
+            17,
+            16
+          ],
+          "status": "evidence",
+          "cited_page": 15,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 30.092
+        },
+        {
+          "doc": "nasa",
+          "id": "N9",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            14,
+            17,
+            17,
+            20,
+            14
+          ],
+          "status": "evidence",
+          "cited_page": 14,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 871.948
+        },
+        {
+          "doc": "nasa",
+          "id": "N10",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            5,
+            18,
+            3,
+            3,
+            46
+          ],
+          "status": "evidence",
+          "cited_page": 5,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 677.352
+        },
+        {
+          "doc": "nasa",
+          "id": "N11",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            28,
+            41,
+            25,
+            52,
+            67
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 834.041
+        },
+        {
+          "doc": "nasa",
+          "id": "N12",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            72,
+            72,
+            17,
+            17,
+            36
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 739.21
+        },
+        {
+          "doc": "nasa",
+          "id": "N13",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            28,
+            27,
+            12,
+            46,
+            29
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 733.843
+        }
+      ]
+    },
+    "contextual_margin_5": {
+      "overall": {
+        "answerable": 10,
+        "correct": 9,
+        "unsupported": 3,
+        "unsupported_abstained": 3,
+        "returned": 9,
+        "returned_correct": 9,
+        "page_recall_at_3": 1.0,
+        "page_recall_at_5": 1.0,
+        "literal_returns": 9,
+        "median_ms": 754.655
+      },
+      "per_document": {
+        "nasa": {
+          "answerable": 10,
+          "correct": 9,
+          "unsupported": 3,
+          "unsupported_abstained": 3,
+          "returned": 9,
+          "returned_correct": 9,
+          "page_recall_at_3": 1.0,
+          "page_recall_at_5": 1.0,
+          "literal_returns": 9,
+          "median_ms": 754.655
+        }
+      },
+      "rows": [
+        {
+          "doc": "nasa",
+          "id": "N1",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            21,
+            21,
+            38,
+            20,
+            38
+          ],
+          "status": "evidence",
+          "cited_page": 21,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 710.016
+        },
+        {
+          "doc": "nasa",
+          "id": "N2",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            40,
+            41,
+            57,
+            41,
+            41
+          ],
+          "status": "evidence",
+          "cited_page": 40,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 760.122
+        },
+        {
+          "doc": "nasa",
+          "id": "N3",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            50,
+            41,
+            29,
+            13,
+            57
+          ],
+          "status": "evidence",
+          "cited_page": 50,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 754.655
+        },
+        {
+          "doc": "nasa",
+          "id": "N4",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            58,
+            13,
+            4,
+            13,
+            60
+          ],
+          "status": "evidence",
+          "cited_page": 58,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 904.085
+        },
+        {
+          "doc": "nasa",
+          "id": "N5",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            65,
+            62,
+            2,
+            9,
+            12
+          ],
+          "status": "evidence",
+          "cited_page": 65,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 1780.538
+        },
+        {
+          "doc": "nasa",
+          "id": "N6",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            69,
+            70,
+            69,
+            70,
+            66
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 864.28
+        },
+        {
+          "doc": "nasa",
+          "id": "N7",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            35,
+            6,
+            6,
+            25,
+            26
+          ],
+          "status": "evidence",
+          "cited_page": 26,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 739.852
+        },
+        {
+          "doc": "nasa",
+          "id": "N8",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            15,
+            14,
+            25,
+            17,
+            16
+          ],
+          "status": "evidence",
+          "cited_page": 16,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 754.526
+        },
+        {
+          "doc": "nasa",
+          "id": "N9",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            14,
+            17,
+            17,
+            20,
+            14
+          ],
+          "status": "evidence",
+          "cited_page": 14,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 871.253
+        },
+        {
+          "doc": "nasa",
+          "id": "N10",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            5,
+            18,
+            3,
+            3,
+            46
+          ],
+          "status": "evidence",
+          "cited_page": 5,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 677.18
+        },
+        {
+          "doc": "nasa",
+          "id": "N11",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            28,
+            41,
+            25,
+            52,
+            67
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 834.002
+        },
+        {
+          "doc": "nasa",
+          "id": "N12",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            72,
+            72,
+            17,
+            17,
+            36
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 739.204
+        },
+        {
+          "doc": "nasa",
+          "id": "N13",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            28,
+            27,
+            12,
+            46,
+            29
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 733.783
+        }
+      ]
+    },
+    "structured_fallback_5": {
+      "overall": {
+        "answerable": 10,
+        "correct": 10,
+        "unsupported": 3,
+        "unsupported_abstained": 3,
+        "returned": 10,
+        "returned_correct": 10,
+        "page_recall_at_3": 1.0,
+        "page_recall_at_5": 1.0,
+        "literal_returns": 10,
+        "median_ms": 30.568
+      },
+      "per_document": {
+        "nasa": {
+          "answerable": 10,
+          "correct": 10,
+          "unsupported": 3,
+          "unsupported_abstained": 3,
+          "returned": 10,
+          "returned_correct": 10,
+          "page_recall_at_3": 1.0,
+          "page_recall_at_5": 1.0,
+          "literal_returns": 10,
+          "median_ms": 30.568
+        }
+      },
+      "rows": [
+        {
+          "doc": "nasa",
+          "id": "N1",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            21,
+            21,
+            38,
+            20,
+            38
+          ],
+          "status": "evidence",
+          "cited_page": 38,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 26.074
+        },
+        {
+          "doc": "nasa",
+          "id": "N2",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            40,
+            41,
+            57,
+            41,
+            41
+          ],
+          "status": "evidence",
+          "cited_page": 40,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 30.568
+        },
+        {
+          "doc": "nasa",
+          "id": "N3",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            50,
+            41,
+            29,
+            13,
+            57
+          ],
+          "status": "evidence",
+          "cited_page": 50,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 25.381
+        },
+        {
+          "doc": "nasa",
+          "id": "N4",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            58,
+            13,
+            4,
+            13,
+            60
+          ],
+          "status": "evidence",
+          "cited_page": 58,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 26.721
+        },
+        {
+          "doc": "nasa",
+          "id": "N5",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            65,
+            62,
+            2,
+            9,
+            12
+          ],
+          "status": "evidence",
+          "cited_page": 65,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 26.04
+        },
+        {
+          "doc": "nasa",
+          "id": "N6",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            69,
+            70,
+            69,
+            70,
+            66
+          ],
+          "status": "evidence",
+          "cited_page": 69,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 25.7
+        },
+        {
+          "doc": "nasa",
+          "id": "N7",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            35,
+            6,
+            6,
+            25,
+            26
+          ],
+          "status": "evidence",
+          "cited_page": 35,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 33.197
+        },
+        {
+          "doc": "nasa",
+          "id": "N8",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            15,
+            14,
+            25,
+            17,
+            16
+          ],
+          "status": "evidence",
+          "cited_page": 15,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 30.092
+        },
+        {
+          "doc": "nasa",
+          "id": "N9",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            14,
+            17,
+            17,
+            20,
+            14
+          ],
+          "status": "evidence",
+          "cited_page": 14,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 871.253
+        },
+        {
+          "doc": "nasa",
+          "id": "N10",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            5,
+            18,
+            3,
+            3,
+            46
+          ],
+          "status": "evidence",
+          "cited_page": 5,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 677.18
+        },
+        {
+          "doc": "nasa",
+          "id": "N11",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            28,
+            41,
+            25,
+            52,
+            67
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 834.002
+        },
+        {
+          "doc": "nasa",
+          "id": "N12",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            72,
+            72,
+            17,
+            17,
+            36
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 739.204
+        },
+        {
+          "doc": "nasa",
+          "id": "N13",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            28,
+            27,
+            12,
+            46,
+            29
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 733.783
+        }
+      ]
+    },
+    "contextual_margin_8": {
+      "overall": {
+        "answerable": 10,
+        "correct": 9,
+        "unsupported": 3,
+        "unsupported_abstained": 3,
+        "returned": 9,
+        "returned_correct": 9,
+        "page_recall_at_3": 1.0,
+        "page_recall_at_5": 1.0,
+        "literal_returns": 9,
+        "median_ms": 754.569
+      },
+      "per_document": {
+        "nasa": {
+          "answerable": 10,
+          "correct": 9,
+          "unsupported": 3,
+          "unsupported_abstained": 3,
+          "returned": 9,
+          "returned_correct": 9,
+          "page_recall_at_3": 1.0,
+          "page_recall_at_5": 1.0,
+          "literal_returns": 9,
+          "median_ms": 754.569
+        }
+      },
+      "rows": [
+        {
+          "doc": "nasa",
+          "id": "N1",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            21,
+            21,
+            38,
+            20,
+            38
+          ],
+          "status": "evidence",
+          "cited_page": 21,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 709.933
+        },
+        {
+          "doc": "nasa",
+          "id": "N2",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            40,
+            41,
+            57,
+            41,
+            41
+          ],
+          "status": "evidence",
+          "cited_page": 40,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 760.073
+        },
+        {
+          "doc": "nasa",
+          "id": "N3",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            50,
+            41,
+            29,
+            13,
+            57
+          ],
+          "status": "evidence",
+          "cited_page": 50,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 754.569
+        },
+        {
+          "doc": "nasa",
+          "id": "N4",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            58,
+            13,
+            4,
+            13,
+            60
+          ],
+          "status": "evidence",
+          "cited_page": 58,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 904.087
+        },
+        {
+          "doc": "nasa",
+          "id": "N5",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            65,
+            62,
+            2,
+            9,
+            12
+          ],
+          "status": "evidence",
+          "cited_page": 65,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 1780.497
+        },
+        {
+          "doc": "nasa",
+          "id": "N6",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            69,
+            70,
+            69,
+            70,
+            66
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": false,
+          "literal": true,
+          "latency_ms": 864.272
+        },
+        {
+          "doc": "nasa",
+          "id": "N7",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            35,
+            6,
+            6,
+            25,
+            26
+          ],
+          "status": "evidence",
+          "cited_page": 26,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 739.961
+        },
+        {
+          "doc": "nasa",
+          "id": "N8",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            15,
+            14,
+            25,
+            17,
+            16
+          ],
+          "status": "evidence",
+          "cited_page": 16,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 754.468
+        },
+        {
+          "doc": "nasa",
+          "id": "N9",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            14,
+            17,
+            17,
+            20,
+            14
+          ],
+          "status": "evidence",
+          "cited_page": 14,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 871.203
+        },
+        {
+          "doc": "nasa",
+          "id": "N10",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            5,
+            18,
+            3,
+            3,
+            46
+          ],
+          "status": "evidence",
+          "cited_page": 5,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 677.169
+        },
+        {
+          "doc": "nasa",
+          "id": "N11",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            28,
+            41,
+            25,
+            52,
+            67
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 833.993
+        },
+        {
+          "doc": "nasa",
+          "id": "N12",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            72,
+            72,
+            17,
+            17,
+            36
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 739.161
+        },
+        {
+          "doc": "nasa",
+          "id": "N13",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            28,
+            27,
+            12,
+            46,
+            29
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 733.841
+        }
+      ]
+    },
+    "structured_fallback_8": {
+      "overall": {
+        "answerable": 10,
+        "correct": 10,
+        "unsupported": 3,
+        "unsupported_abstained": 3,
+        "returned": 10,
+        "returned_correct": 10,
+        "page_recall_at_3": 1.0,
+        "page_recall_at_5": 1.0,
+        "literal_returns": 10,
+        "median_ms": 30.568
+      },
+      "per_document": {
+        "nasa": {
+          "answerable": 10,
+          "correct": 10,
+          "unsupported": 3,
+          "unsupported_abstained": 3,
+          "returned": 10,
+          "returned_correct": 10,
+          "page_recall_at_3": 1.0,
+          "page_recall_at_5": 1.0,
+          "literal_returns": 10,
+          "median_ms": 30.568
+        }
+      },
+      "rows": [
+        {
+          "doc": "nasa",
+          "id": "N1",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            21,
+            21,
+            38,
+            20,
+            38
+          ],
+          "status": "evidence",
+          "cited_page": 38,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 26.074
+        },
+        {
+          "doc": "nasa",
+          "id": "N2",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            40,
+            41,
+            57,
+            41,
+            41
+          ],
+          "status": "evidence",
+          "cited_page": 40,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 30.568
+        },
+        {
+          "doc": "nasa",
+          "id": "N3",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            50,
+            41,
+            29,
+            13,
+            57
+          ],
+          "status": "evidence",
+          "cited_page": 50,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 25.381
+        },
+        {
+          "doc": "nasa",
+          "id": "N4",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            58,
+            13,
+            4,
+            13,
+            60
+          ],
+          "status": "evidence",
+          "cited_page": 58,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 26.721
+        },
+        {
+          "doc": "nasa",
+          "id": "N5",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            65,
+            62,
+            2,
+            9,
+            12
+          ],
+          "status": "evidence",
+          "cited_page": 65,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 26.04
+        },
+        {
+          "doc": "nasa",
+          "id": "N6",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            69,
+            70,
+            69,
+            70,
+            66
+          ],
+          "status": "evidence",
+          "cited_page": 69,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 25.7
+        },
+        {
+          "doc": "nasa",
+          "id": "N7",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            35,
+            6,
+            6,
+            25,
+            26
+          ],
+          "status": "evidence",
+          "cited_page": 35,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 33.197
+        },
+        {
+          "doc": "nasa",
+          "id": "N8",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            15,
+            14,
+            25,
+            17,
+            16
+          ],
+          "status": "evidence",
+          "cited_page": 15,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 30.092
+        },
+        {
+          "doc": "nasa",
+          "id": "N9",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            14,
+            17,
+            17,
+            20,
+            14
+          ],
+          "status": "evidence",
+          "cited_page": 14,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 871.203
+        },
+        {
+          "doc": "nasa",
+          "id": "N10",
+          "answerable": true,
+          "rank": 1,
+          "retrieved_pages": [
+            5,
+            18,
+            3,
+            3,
+            46
+          ],
+          "status": "evidence",
+          "cited_page": 5,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 677.169
+        },
+        {
+          "doc": "nasa",
+          "id": "N11",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            28,
+            41,
+            25,
+            52,
+            67
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 833.993
+        },
+        {
+          "doc": "nasa",
+          "id": "N12",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            72,
+            72,
+            17,
+            17,
+            36
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 739.161
+        },
+        {
+          "doc": "nasa",
+          "id": "N13",
+          "answerable": false,
+          "rank": null,
+          "retrieved_pages": [
+            28,
+            27,
+            12,
+            46,
+            29
+          ],
+          "status": "abstained",
+          "cited_page": null,
+          "correct": true,
+          "literal": true,
+          "latency_ms": 733.841
+        }
+      ]
+    }
+  }
+}

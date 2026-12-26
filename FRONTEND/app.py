@@ -26,7 +26,7 @@ if uploaded_file:
             st.sidebar.error("Indexing failed. Check backend, file type and size, then retry.")
     if st.session_state.get("digest")==digest:
         info=st.session_state.info
-        st.sidebar.success(f"Indexed {info['pages']} pages ({info['retrieval']} retrieval).")
+        st.sidebar.success(f"Indexed {info['pages']} pages ({info['retrieval']} retrieval, {info.get('answer_mode','legacy')} answer mode).")
 else:
     st.session_state.pop("doc_id",None)
     st.session_state.pop("digest",None)
@@ -48,6 +48,7 @@ if st.button("Ask"):
                 data=response.json()
             st.subheader("Evidence" if data["status"]=="evidence" else "No answer")
             st.write(data["answer"])
+            if data.get("answer_span"):st.caption("Model-selected span: "+data["answer_span"])
             for source in data.get("sources",[]):
                 st.caption(f"Page {source['page']} · Chunk {source['chunk_id']}")
                 st.text(source["quote"])
