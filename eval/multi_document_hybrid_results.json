@@ -1,0 +1,350 @@
+{
+  "suite_sha256": "9e5ee44ec52d18675f1699607a13a7353e5d1b501fe0ffc1662e28f5ff7098a2",
+  "mode": "span_fallback",
+  "retrieval": "hybrid",
+  "queries": 12,
+  "answerable_correct": 13,
+  "answerable_total": 13,
+  "unsupported_refused": 12,
+  "unsupported_total": 12,
+  "flags_correct": 12,
+  "flags_total": 12,
+  "median_api_ms": 189.836,
+  "rows": [
+    {
+      "id": "M01",
+      "outcomes": [
+        {
+          "document": "current",
+          "expected": [
+            1,
+            "450 rupees"
+          ],
+          "status": "evidence",
+          "correct": true,
+          "page": 1,
+          "quote": "The Orion workshop inspection fee is 450 rupees."
+        },
+        {
+          "document": "revision",
+          "expected": [
+            1,
+            "600 rupees"
+          ],
+          "status": "evidence",
+          "correct": true,
+          "page": 1,
+          "quote": "The Orion workshop inspection fee is 600 rupees."
+        },
+        {
+          "document": "facilities",
+          "expected": null,
+          "status": "abstained",
+          "correct": true,
+          "page": null,
+          "quote": null
+        }
+      ],
+      "flag_expected": true,
+      "flag_detected": true,
+      "latency_ms": 218.675
+    },
+    {
+      "id": "M02",
+      "outcomes": [
+        {
+          "document": "current",
+          "expected": [
+            1,
+            "45 minutes"
+          ],
+          "status": "evidence",
+          "correct": true,
+          "page": 1,
+          "quote": "The Orion workshop safety induction lasts 45 minutes."
+        },
+        {
+          "document": "revision",
+          "expected": [
+            1,
+            "45 minutes"
+          ],
+          "status": "evidence",
+          "correct": true,
+          "page": 1,
+          "quote": "The Orion workshop safety induction lasts 45 minutes."
+        }
+      ],
+      "flag_expected": false,
+      "flag_detected": false,
+      "latency_ms": 397.583
+    },
+    {
+      "id": "M03",
+      "outcomes": [
+        {
+          "document": "revision",
+          "expected": [
+            2,
+            "20 April"
+          ],
+          "status": "evidence",
+          "correct": true,
+          "page": 2,
+          "quote": "The Orion workshop registration deadline is 20 April."
+        },
+        {
+          "document": "current",
+          "expected": [
+            2,
+            "18 April"
+          ],
+          "status": "evidence",
+          "correct": true,
+          "page": 2,
+          "quote": "The Orion workshop registration deadline is 18 April."
+        }
+      ],
+      "flag_expected": true,
+      "flag_detected": true,
+      "latency_ms": 87.448
+    },
+    {
+      "id": "M04",
+      "outcomes": [
+        {
+          "document": "current",
+          "expected": [
+            2,
+            "Mira Sen"
+          ],
+          "status": "evidence",
+          "correct": true,
+          "page": 2,
+          "quote": "The Orion workshop coordinator is Mira Sen."
+        },
+        {
+          "document": "facilities",
+          "expected": null,
+          "status": "abstained",
+          "correct": true,
+          "page": null,
+          "quote": null
+        }
+      ],
+      "flag_expected": false,
+      "flag_detected": false,
+      "latency_ms": 160.996
+    },
+    {
+      "id": "M05",
+      "outcomes": [
+        {
+          "document": "facilities",
+          "expected": [
+            1,
+            "12 service bays"
+          ],
+          "status": "evidence",
+          "correct": true,
+          "page": 1,
+          "quote": "The Orion workshop contains 12 service bays."
+        },
+        {
+          "document": "revision",
+          "expected": null,
+          "status": "abstained",
+          "correct": true,
+          "page": null,
+          "quote": null
+        }
+      ],
+      "flag_expected": false,
+      "flag_detected": false,
+      "latency_ms": 160.19
+    },
+    {
+      "id": "M06",
+      "outcomes": [
+        {
+          "document": "current",
+          "expected": null,
+          "status": "abstained",
+          "correct": true,
+          "page": null,
+          "quote": null
+        },
+        {
+          "document": "revision",
+          "expected": null,
+          "status": "abstained",
+          "correct": true,
+          "page": null,
+          "quote": null
+        },
+        {
+          "document": "facilities",
+          "expected": null,
+          "status": "abstained",
+          "correct": true,
+          "page": null,
+          "quote": null
+        }
+      ],
+      "flag_expected": false,
+      "flag_detected": false,
+      "latency_ms": 407.02
+    },
+    {
+      "id": "M07",
+      "outcomes": [
+        {
+          "document": "current",
+          "expected": null,
+          "status": "abstained",
+          "correct": true,
+          "page": null,
+          "quote": null
+        },
+        {
+          "document": "revision",
+          "expected": null,
+          "status": "abstained",
+          "correct": true,
+          "page": null,
+          "quote": null
+        }
+      ],
+      "flag_expected": false,
+      "flag_detected": false,
+      "latency_ms": 394.449
+    },
+    {
+      "id": "M08",
+      "outcomes": [
+        {
+          "document": "facilities",
+          "expected": [
+            1,
+            "Tuesday"
+          ],
+          "status": "evidence",
+          "correct": true,
+          "page": 1,
+          "quote": "The Orion workshop diagnostic station is open on Tuesday."
+        },
+        {
+          "document": "current",
+          "expected": null,
+          "status": "abstained",
+          "correct": true,
+          "page": null,
+          "quote": null
+        }
+      ],
+      "flag_expected": false,
+      "flag_detected": false,
+      "latency_ms": 381.495
+    },
+    {
+      "id": "M09",
+      "outcomes": [
+        {
+          "document": "unselected",
+          "expected": [
+            1,
+            "999 rupees"
+          ],
+          "status": "evidence",
+          "correct": true,
+          "page": 1,
+          "quote": "The Orion workshop inspection fee is 999 rupees."
+        },
+        {
+          "document": "current",
+          "expected": [
+            1,
+            "450 rupees"
+          ],
+          "status": "evidence",
+          "correct": true,
+          "page": 1,
+          "quote": "The Orion workshop inspection fee is 450 rupees."
+        }
+      ],
+      "flag_expected": true,
+      "flag_detected": true,
+      "latency_ms": 62.333
+    },
+    {
+      "id": "M10",
+      "outcomes": [
+        {
+          "document": "revision",
+          "expected": [
+            1,
+            "600 rupees"
+          ],
+          "status": "evidence",
+          "correct": true,
+          "page": 1,
+          "quote": "The Orion workshop inspection fee is 600 rupees."
+        }
+      ],
+      "flag_expected": false,
+      "flag_detected": false,
+      "latency_ms": 44.419
+    },
+    {
+      "id": "M11",
+      "outcomes": [
+        {
+          "document": "facilities",
+          "expected": [
+            2,
+            "80 visitors"
+          ],
+          "status": "evidence",
+          "correct": true,
+          "page": 2,
+          "quote": "The cafeteria can seat 80 visitors."
+        },
+        {
+          "document": "revision",
+          "expected": null,
+          "status": "abstained",
+          "correct": true,
+          "page": null,
+          "quote": null
+        }
+      ],
+      "flag_expected": false,
+      "flag_detected": false,
+      "latency_ms": 155.825
+    },
+    {
+      "id": "M12",
+      "outcomes": [
+        {
+          "document": "current",
+          "expected": null,
+          "status": "abstained",
+          "correct": true,
+          "page": null,
+          "quote": null
+        },
+        {
+          "document": "facilities",
+          "expected": null,
+          "status": "abstained",
+          "correct": true,
+          "page": null,
+          "quote": null
+        }
+      ],
+      "flag_expected": false,
+      "flag_detected": false,
+      "latency_ms": 233.153
+    }
+  ]
+}

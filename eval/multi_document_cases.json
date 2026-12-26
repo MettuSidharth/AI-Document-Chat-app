@@ -1,0 +1,23 @@
+{
+  "description": "Fictional controlled multi-PDF feature test; labels frozen before first inference. Not a real-world holdout or proof of general contradiction detection.",
+  "documents": {
+    "current": {"filename": "workshop.pdf", "pages": ["The Orion workshop inspection fee is 450 rupees. The Orion workshop safety induction lasts 45 minutes.", "The Orion workshop registration deadline is 18 April. The Orion workshop coordinator is Mira Sen."]},
+    "revision": {"filename": "workshop.pdf", "pages": ["The Orion workshop inspection fee is 600 rupees. The Orion workshop safety induction lasts 45 minutes.", "The Orion workshop registration deadline is 20 April. The Orion workshop coordinator is Mira Sen."]},
+    "facilities": {"filename": "facilities.pdf", "pages": ["The Orion workshop contains 12 service bays. The Orion workshop diagnostic station is open on Tuesday.", "The cafeteria can seat 80 visitors."]},
+    "unselected": {"filename": "unselected.pdf", "pages": ["The Orion workshop inspection fee is 999 rupees. The Orion workshop sponsor is Northwind Foundation."]}
+  },
+  "cases": [
+    {"id":"M01","selection":["current","revision","facilities"],"question":"What is the Orion workshop inspection fee?","answers":{"current":[1,"450 rupees"],"revision":[1,"600 rupees"],"facilities":null},"flag":true},
+    {"id":"M02","selection":["current","revision"],"question":"How long does the Orion workshop safety induction last?","answers":{"current":[1,"45 minutes"],"revision":[1,"45 minutes"]},"flag":false},
+    {"id":"M03","selection":["revision","current"],"question":"What is the Orion workshop registration deadline?","answers":{"revision":[2,"20 April"],"current":[2,"18 April"]},"flag":true},
+    {"id":"M04","selection":["current","facilities"],"question":"Who is the Orion workshop coordinator?","answers":{"current":[2,"Mira Sen"],"facilities":null},"flag":false},
+    {"id":"M05","selection":["facilities","revision"],"question":"How many Orion workshop service bays are there?","answers":{"facilities":[1,"12 service bays"],"revision":null},"flag":false},
+    {"id":"M06","selection":["current","revision","facilities"],"question":"Who is the Orion workshop sponsor?","answers":{"current":null,"revision":null,"facilities":null},"flag":false},
+    {"id":"M07","selection":["current","revision"],"question":"What is the cafeteria seating capacity?","answers":{"current":null,"revision":null},"flag":false},
+    {"id":"M08","selection":["facilities","current"],"question":"What day is the Orion workshop diagnostic station open?","answers":{"facilities":[1,"Tuesday"],"current":null},"flag":false},
+    {"id":"M09","selection":["unselected","current"],"question":"What is the Orion workshop inspection fee?","answers":{"unselected":[1,"999 rupees"],"current":[1,"450 rupees"]},"flag":true},
+    {"id":"M10","selection":["revision"],"question":"What is the Orion workshop inspection fee?","answers":{"revision":[1,"600 rupees"]},"flag":false},
+    {"id":"M11","selection":["facilities","revision"],"question":"How many visitors can the cafeteria seat?","answers":{"facilities":[2,"80 visitors"],"revision":null},"flag":false},
+    {"id":"M12","selection":["current","facilities"],"question":"What is the Orion workshop parking capacity?","answers":{"current":null,"facilities":null},"flag":false}
+  ]
+}
